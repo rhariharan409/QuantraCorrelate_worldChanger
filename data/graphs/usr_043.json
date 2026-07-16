@@ -1,0 +1,287 @@
+{
+  "layout": "hierarchical",
+  "nodes": [
+    {
+      "id": "usr_043",
+      "position": {
+        "x": 250,
+        "y": 50
+      },
+      "data": {
+        "label": "Diya Patel (43)\n(usr_043)",
+        "account_id": "usr_043",
+        "account_holder": "Diya Patel (43)",
+        "country": "India",
+        "bank": "Deutsche Bank",
+        "account_type": "Standard Checking",
+        "risk_score": 9,
+        "incoming_amount": 0,
+        "outgoing_amount": 74140,
+        "is_mule": false,
+        "is_shell": false,
+        "is_offshore": false,
+        "relationship": "Primary Account Holder"
+      },
+      "style": {
+        "background": "#1e1b4b",
+        "border": "2px solid #6366f1",
+        "color": "#fff",
+        "padding": "10px",
+        "borderRadius": "8px"
+      }
+    },
+    {
+      "id": "acc_usr_043_hop_1",
+      "position": {
+        "x": 250,
+        "y": 120
+      },
+      "data": {
+        "label": "acc_usr_043_hop_1\n$3707",
+        "account_id": "acc_usr_043_hop_1",
+        "account_holder": "Beneficiary Entity 1",
+        "country": "India",
+        "bank": "Deutsche Bank",
+        "account_type": "Retail Checking",
+        "risk_score": 23,
+        "incoming_amount": 3707,
+        "outgoing_amount": 3336,
+        "is_mule": false,
+        "is_shell": false,
+        "is_offshore": false,
+        "relationship": "Trusted Payee",
+        "last_activity": "2026-06-29T03:24:42.957Z"
+      },
+      "style": {
+        "background": "#022c22",
+        "border": "1px solid #10b981",
+        "color": "#fff",
+        "padding": "8px",
+        "borderRadius": "6px"
+      }
+    },
+    {
+      "id": "acc_usr_043_hop_2",
+      "position": {
+        "x": 400,
+        "y": 120
+      },
+      "data": {
+        "label": "acc_usr_043_hop_2\n$7414",
+        "account_id": "acc_usr_043_hop_2",
+        "account_holder": "Beneficiary Entity 2",
+        "country": "Cayman Islands",
+        "bank": "Citibank",
+        "account_type": "Retail Checking",
+        "risk_score": 62,
+        "incoming_amount": 7414,
+        "outgoing_amount": 6672,
+        "is_mule": false,
+        "is_shell": false,
+        "is_offshore": false,
+        "relationship": "High Risk Association",
+        "last_activity": "2026-05-30T04:19:38.181Z"
+      },
+      "style": {
+        "background": "#451a03",
+        "border": "1px solid #f97316",
+        "color": "#fff",
+        "padding": "8px",
+        "borderRadius": "6px"
+      }
+    },
+    {
+      "id": "acc_usr_043_hop_3",
+      "position": {
+        "x": 550,
+        "y": 120
+      },
+      "data": {
+        "label": "acc_usr_043_hop_3\n$11121",
+        "account_id": "acc_usr_043_hop_3",
+        "account_holder": "Beneficiary Entity 3",
+        "country": "India",
+        "bank": "State Bank of India",
+        "account_type": "Retail Checking",
+        "risk_score": 85,
+        "incoming_amount": 11121,
+        "outgoing_amount": 10008,
+        "is_mule": true,
+        "is_shell": false,
+        "is_offshore": false,
+        "relationship": "Flagged Mule Account",
+        "last_activity": "2026-05-17T13:32:47.529Z"
+      },
+      "style": {
+        "background": "#4c0519",
+        "border": "2px solid #ef4444",
+        "color": "#fff",
+        "padding": "8px",
+        "borderRadius": "6px"
+      }
+    },
+    {
+      "id": "acc_usr_043_hop_4",
+      "position": {
+        "x": 100,
+        "y": 220
+      },
+      "data": {
+        "label": "acc_usr_043_hop_4\n$14828",
+        "account_id": "acc_usr_043_hop_4",
+        "account_holder": "Beneficiary Entity 4",
+        "country": "Cayman Islands",
+        "bank": "HDFC Bank",
+        "account_type": "Shell Corporate",
+        "risk_score": 62,
+        "incoming_amount": 14828,
+        "outgoing_amount": 13345,
+        "is_mule": false,
+        "is_shell": true,
+        "is_offshore": false,
+        "relationship": "Registered Shell Company",
+        "last_activity": "2026-05-13T22:21:52.061Z"
+      },
+      "style": {
+        "background": "#311042",
+        "border": "1px solid #c084fc",
+        "color": "#fff",
+        "padding": "8px",
+        "borderRadius": "6px"
+      }
+    },
+    {
+      "id": "acc_usr_043_hop_5",
+      "position": {
+        "x": 250,
+        "y": 220
+      },
+      "data": {
+        "label": "acc_usr_043_hop_5\n$18535",
+        "account_id": "acc_usr_043_hop_5",
+        "account_holder": "Beneficiary Entity 5",
+        "country": "India",
+        "bank": "ICICI Bank",
+        "account_type": "Retail Checking",
+        "risk_score": 72,
+        "incoming_amount": 18535,
+        "outgoing_amount": 16681,
+        "is_mule": false,
+        "is_shell": false,
+        "is_offshore": true,
+        "relationship": "Offshore Tax Haven Entity",
+        "last_activity": "2026-04-22T03:21:51.696Z"
+      },
+      "style": {
+        "background": "#311042",
+        "border": "1px solid #c084fc",
+        "color": "#fff",
+        "padding": "8px",
+        "borderRadius": "6px"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-usr_043-acc_usr_043_hop_1",
+      "source": "usr_043",
+      "target": "acc_usr_043_hop_1",
+      "animated": false,
+      "label": "$4,337",
+      "style": {
+        "stroke": "#10b981",
+        "strokeWidth": 4
+      },
+      "data": {
+        "amount": 4337,
+        "time": "5/21/2026, 12:35:16 AM",
+        "transfer_id": "TX-5486678B",
+        "country": "India",
+        "bank": "Deutsche Bank",
+        "frequency": "Single wire",
+        "type": "SWIFT wire transfer"
+      }
+    },
+    {
+      "id": "edge-acc_usr_043_hop_1-acc_usr_043_hop_2",
+      "source": "acc_usr_043_hop_1",
+      "target": "acc_usr_043_hop_2",
+      "animated": true,
+      "label": "$4,225",
+      "style": {
+        "stroke": "#f97316",
+        "strokeWidth": 4
+      },
+      "data": {
+        "amount": 4225,
+        "time": "7/3/2026, 3:13:01 PM",
+        "transfer_id": "TX-C2C08536",
+        "country": "Cayman Islands",
+        "bank": "Citibank",
+        "frequency": "Single wire",
+        "type": "SWIFT wire transfer"
+      }
+    },
+    {
+      "id": "edge-acc_usr_043_hop_1-acc_usr_043_hop_3",
+      "source": "acc_usr_043_hop_1",
+      "target": "acc_usr_043_hop_3",
+      "animated": true,
+      "label": "$4,114",
+      "style": {
+        "stroke": "#ef4444",
+        "strokeWidth": 4
+      },
+      "data": {
+        "amount": 4114,
+        "time": "6/26/2026, 11:04:37 AM",
+        "transfer_id": "TX-C86419A2",
+        "country": "India",
+        "bank": "State Bank of India",
+        "frequency": "Daily recurring",
+        "type": "SWIFT wire transfer"
+      }
+    },
+    {
+      "id": "edge-acc_usr_043_hop_2-acc_usr_043_hop_4",
+      "source": "acc_usr_043_hop_2",
+      "target": "acc_usr_043_hop_4",
+      "animated": true,
+      "label": "$4,003",
+      "style": {
+        "stroke": "#f97316",
+        "strokeWidth": 4
+      },
+      "data": {
+        "amount": 4003,
+        "time": "6/22/2026, 6:25:09 AM",
+        "transfer_id": "TX-659322E0",
+        "country": "Cayman Islands",
+        "bank": "HDFC Bank",
+        "frequency": "Single wire",
+        "type": "SWIFT wire transfer"
+      }
+    },
+    {
+      "id": "edge-acc_usr_043_hop_2-acc_usr_043_hop_5",
+      "source": "acc_usr_043_hop_2",
+      "target": "acc_usr_043_hop_5",
+      "animated": true,
+      "label": "$3,892",
+      "style": {
+        "stroke": "#f97316",
+        "strokeWidth": 3
+      },
+      "data": {
+        "amount": 3892,
+        "time": "6/23/2026, 11:34:28 PM",
+        "transfer_id": "TX-13ADEA5D",
+        "country": "India",
+        "bank": "ICICI Bank",
+        "frequency": "Single wire",
+        "type": "SWIFT wire transfer"
+      }
+    }
+  ],
+  "muleDetected": false
+}

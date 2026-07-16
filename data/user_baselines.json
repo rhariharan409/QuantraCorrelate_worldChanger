@@ -1,0 +1,2802 @@
+[
+  {
+    "id": "7e8d2e3f-67a8-4a31-bd42-56bc9b28f7ca",
+    "user_id": "usr_001",
+    "avg_transaction_amount": 1991,
+    "common_locations": [
+      {
+        "location": "Delhi, India",
+        "count": 20
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_macbook_pro_16",
+        "count": 20
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "d22d49b6-072c-43a5-b289-f6631d1ad287",
+    "user_id": "usr_002",
+    "avg_transaction_amount": 1377,
+    "common_locations": [
+      {
+        "location": "Bengaluru, India",
+        "count": 13
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_pixel_8",
+        "count": 13
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "5240b97a-29f4-4227-8665-2720c2ad8117",
+    "user_id": "usr_003",
+    "avg_transaction_amount": 1367,
+    "common_locations": [
+      {
+        "location": "Chennai, India",
+        "count": 8
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_thinkpad_t14",
+        "count": 8
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "870b1d56-b396-49d1-bd8f-a579f9c8155b",
+    "user_id": "usr_004",
+    "avg_transaction_amount": 1215,
+    "common_locations": [
+      {
+        "location": "London, UK",
+        "count": 12
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_samsung_s24",
+        "count": 12
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "e0fb557b-f3aa-4875-b933-9799e77dc065",
+    "user_id": "usr_005",
+    "avg_transaction_amount": 1320,
+    "common_locations": [
+      {
+        "location": "New York, USA",
+        "count": 19
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_ipad_air",
+        "count": 19
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "462ad1e0-8d59-431e-8332-fac5b759331d",
+    "user_id": "usr_006",
+    "avg_transaction_amount": 1028,
+    "common_locations": [
+      {
+        "location": "Paris, France",
+        "count": 7
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_iphone_15",
+        "count": 7
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "471bdeb9-ca15-49fa-9df3-89191bfcfb6e",
+    "user_id": "usr_007",
+    "avg_transaction_amount": 391,
+    "common_locations": [
+      {
+        "location": "Tokyo, Japan",
+        "count": 13
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_macbook_pro_16",
+        "count": 13
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "bb5c9a5d-7f38-43a2-a7c9-409ae13b2b1c",
+    "user_id": "usr_008",
+    "avg_transaction_amount": 1428,
+    "common_locations": [
+      {
+        "location": "Sydney, Australia",
+        "count": 20
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_pixel_8",
+        "count": 20
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "61fd060b-1493-4a8e-a6ef-235438589dc4",
+    "user_id": "usr_009",
+    "avg_transaction_amount": 388,
+    "common_locations": [
+      {
+        "location": "Berlin, Germany",
+        "count": 10
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_thinkpad_t14",
+        "count": 10
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "f8ccdb02-f527-4aa3-a318-3df7e13175b2",
+    "user_id": "usr_010",
+    "avg_transaction_amount": 1974,
+    "common_locations": [
+      {
+        "location": "Mumbai, India",
+        "count": 16
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_samsung_s24",
+        "count": 16
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "2eba7674-d9a2-4a3d-81b6-e103d1e06459",
+    "user_id": "usr_011",
+    "avg_transaction_amount": 614,
+    "common_locations": [
+      {
+        "location": "Delhi, India",
+        "count": 18
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_ipad_air",
+        "count": 18
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "bdb43bb8-b4e6-4678-a489-fcb708baf222",
+    "user_id": "usr_012",
+    "avg_transaction_amount": 487,
+    "common_locations": [
+      {
+        "location": "Bengaluru, India",
+        "count": 7
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_iphone_15",
+        "count": 7
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "2570555f-14b0-4569-aa1d-18eabb602603",
+    "user_id": "usr_013",
+    "avg_transaction_amount": 752,
+    "common_locations": [
+      {
+        "location": "Chennai, India",
+        "count": 20
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_macbook_pro_16",
+        "count": 20
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "b7bc59b2-25e3-4045-a490-781215c128f9",
+    "user_id": "usr_014",
+    "avg_transaction_amount": 1500,
+    "common_locations": [
+      {
+        "location": "London, UK",
+        "count": 8
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_pixel_8",
+        "count": 8
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "7fc9500c-fd1f-4627-9e80-0b32e053ed02",
+    "user_id": "usr_015",
+    "avg_transaction_amount": 341,
+    "common_locations": [
+      {
+        "location": "New York, USA",
+        "count": 15
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_thinkpad_t14",
+        "count": 15
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "c3fd6e6d-906e-4732-98cd-7c064a4c7282",
+    "user_id": "usr_016",
+    "avg_transaction_amount": 359,
+    "common_locations": [
+      {
+        "location": "Paris, France",
+        "count": 13
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_samsung_s24",
+        "count": 13
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "a8a2c921-54a6-465a-9b3c-28089f3dc349",
+    "user_id": "usr_017",
+    "avg_transaction_amount": 1686,
+    "common_locations": [
+      {
+        "location": "Tokyo, Japan",
+        "count": 8
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_ipad_air",
+        "count": 8
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "421119e9-02a1-4e4b-b0d2-824d52737cfd",
+    "user_id": "usr_018",
+    "avg_transaction_amount": 1400,
+    "common_locations": [
+      {
+        "location": "Sydney, Australia",
+        "count": 16
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_iphone_15",
+        "count": 16
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "5436e8ea-e595-4c78-a6be-0546f735153c",
+    "user_id": "usr_019",
+    "avg_transaction_amount": 933,
+    "common_locations": [
+      {
+        "location": "Berlin, Germany",
+        "count": 13
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_macbook_pro_16",
+        "count": 13
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "0a797298-2218-4294-8ee0-e504d3ed90d4",
+    "user_id": "usr_020",
+    "avg_transaction_amount": 1303,
+    "common_locations": [
+      {
+        "location": "Mumbai, India",
+        "count": 7
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_pixel_8",
+        "count": 7
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "01f8c147-0772-492f-ba16-2a8b8384c621",
+    "user_id": "usr_021",
+    "avg_transaction_amount": 211,
+    "common_locations": [
+      {
+        "location": "Delhi, India",
+        "count": 12
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_thinkpad_t14",
+        "count": 12
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "6dd42bc7-cdd9-460d-9147-5e78d974690a",
+    "user_id": "usr_022",
+    "avg_transaction_amount": 1369,
+    "common_locations": [
+      {
+        "location": "Bengaluru, India",
+        "count": 11
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_samsung_s24",
+        "count": 11
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "5ab47904-a9c2-4d28-8292-b0919142f524",
+    "user_id": "usr_023",
+    "avg_transaction_amount": 685,
+    "common_locations": [
+      {
+        "location": "Chennai, India",
+        "count": 8
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_ipad_air",
+        "count": 8
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "671cb00a-e014-4411-bb42-ccde1c04ebb2",
+    "user_id": "usr_024",
+    "avg_transaction_amount": 242,
+    "common_locations": [
+      {
+        "location": "London, UK",
+        "count": 5
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_iphone_15",
+        "count": 5
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "5e3f59c0-da68-4f85-8897-4eeb7cd801e5",
+    "user_id": "usr_025",
+    "avg_transaction_amount": 1380,
+    "common_locations": [
+      {
+        "location": "New York, USA",
+        "count": 6
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_macbook_pro_16",
+        "count": 6
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "271a5865-8635-4954-bb17-5544bb1a574b",
+    "user_id": "usr_026",
+    "avg_transaction_amount": 1986,
+    "common_locations": [
+      {
+        "location": "Paris, France",
+        "count": 7
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_pixel_8",
+        "count": 7
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "b99b2c4c-a5e0-4825-8803-3563114939c3",
+    "user_id": "usr_027",
+    "avg_transaction_amount": 430,
+    "common_locations": [
+      {
+        "location": "Tokyo, Japan",
+        "count": 13
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_thinkpad_t14",
+        "count": 13
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "5790b056-3b47-4205-9d56-fc57e731d5ff",
+    "user_id": "usr_028",
+    "avg_transaction_amount": 1096,
+    "common_locations": [
+      {
+        "location": "Sydney, Australia",
+        "count": 9
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_samsung_s24",
+        "count": 9
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "77a05ac2-7924-4098-8273-6cd3b2bcb9bf",
+    "user_id": "usr_029",
+    "avg_transaction_amount": 1679,
+    "common_locations": [
+      {
+        "location": "Berlin, Germany",
+        "count": 16
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_ipad_air",
+        "count": 16
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "353cb6ca-1c1e-472f-a6b3-1d5e68c2fcfc",
+    "user_id": "usr_030",
+    "avg_transaction_amount": 746,
+    "common_locations": [
+      {
+        "location": "Mumbai, India",
+        "count": 17
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_iphone_15",
+        "count": 17
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "728e9bfc-2182-471b-a1a2-d0ab2f361125",
+    "user_id": "usr_031",
+    "avg_transaction_amount": 1164,
+    "common_locations": [
+      {
+        "location": "Delhi, India",
+        "count": 12
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_macbook_pro_16",
+        "count": 12
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "9c49f5aa-21e1-44fe-947f-3f6ec3c0e099",
+    "user_id": "usr_032",
+    "avg_transaction_amount": 1597,
+    "common_locations": [
+      {
+        "location": "Bengaluru, India",
+        "count": 11
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_pixel_8",
+        "count": 11
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "d55904b7-396e-49e5-9f80-189de640e1b5",
+    "user_id": "usr_033",
+    "avg_transaction_amount": 1856,
+    "common_locations": [
+      {
+        "location": "Chennai, India",
+        "count": 14
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_thinkpad_t14",
+        "count": 14
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "e904a069-e3f7-4c55-a286-7a8c9a07ed23",
+    "user_id": "usr_034",
+    "avg_transaction_amount": 722,
+    "common_locations": [
+      {
+        "location": "London, UK",
+        "count": 20
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_samsung_s24",
+        "count": 20
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "aff663ab-2547-4c16-8f1c-c3bbb7d6d9c5",
+    "user_id": "usr_035",
+    "avg_transaction_amount": 297,
+    "common_locations": [
+      {
+        "location": "New York, USA",
+        "count": 8
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_ipad_air",
+        "count": 8
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "7fe376e7-36ea-4447-875f-50d5a5a008f4",
+    "user_id": "usr_036",
+    "avg_transaction_amount": 516,
+    "common_locations": [
+      {
+        "location": "Paris, France",
+        "count": 14
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_iphone_15",
+        "count": 14
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "bc3026aa-0295-496c-8870-bbc4ca8a896c",
+    "user_id": "usr_037",
+    "avg_transaction_amount": 1329,
+    "common_locations": [
+      {
+        "location": "Tokyo, Japan",
+        "count": 5
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_macbook_pro_16",
+        "count": 5
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "a010eb6e-b04e-487d-b5c1-bebe42f985d7",
+    "user_id": "usr_038",
+    "avg_transaction_amount": 1272,
+    "common_locations": [
+      {
+        "location": "Sydney, Australia",
+        "count": 15
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_pixel_8",
+        "count": 15
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "1832e266-f5f3-415e-82d6-70ac17172299",
+    "user_id": "usr_039",
+    "avg_transaction_amount": 2036,
+    "common_locations": [
+      {
+        "location": "Berlin, Germany",
+        "count": 15
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_thinkpad_t14",
+        "count": 15
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "72370707-780e-4509-9c90-39fe9b64f351",
+    "user_id": "usr_040",
+    "avg_transaction_amount": 1926,
+    "common_locations": [
+      {
+        "location": "Mumbai, India",
+        "count": 6
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_samsung_s24",
+        "count": 6
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "ffdc058a-4397-49d8-84c6-0d9e4a8ae657",
+    "user_id": "usr_041",
+    "avg_transaction_amount": 1209,
+    "common_locations": [
+      {
+        "location": "Delhi, India",
+        "count": 19
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_ipad_air",
+        "count": 19
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "906fc8d7-c602-4100-9ad9-4956b028e04c",
+    "user_id": "usr_042",
+    "avg_transaction_amount": 1376,
+    "common_locations": [
+      {
+        "location": "Bengaluru, India",
+        "count": 6
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_iphone_15",
+        "count": 6
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "105773ee-357d-46eb-9764-f7859360f3fe",
+    "user_id": "usr_043",
+    "avg_transaction_amount": 1138,
+    "common_locations": [
+      {
+        "location": "Chennai, India",
+        "count": 8
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_macbook_pro_16",
+        "count": 8
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "c3bc286b-137c-46cd-bc4b-e7532ed6ed5d",
+    "user_id": "usr_044",
+    "avg_transaction_amount": 411,
+    "common_locations": [
+      {
+        "location": "London, UK",
+        "count": 9
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_pixel_8",
+        "count": 9
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "52947975-811e-45fc-9bca-68909ad73bb0",
+    "user_id": "usr_045",
+    "avg_transaction_amount": 1957,
+    "common_locations": [
+      {
+        "location": "New York, USA",
+        "count": 5
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_thinkpad_t14",
+        "count": 5
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "3dc68890-bc85-486c-a85f-3d5b76f6e010",
+    "user_id": "usr_046",
+    "avg_transaction_amount": 926,
+    "common_locations": [
+      {
+        "location": "Paris, France",
+        "count": 20
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_samsung_s24",
+        "count": 20
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "20821d10-92f9-436e-85eb-bc45cd7c47ee",
+    "user_id": "usr_047",
+    "avg_transaction_amount": 1048,
+    "common_locations": [
+      {
+        "location": "Tokyo, Japan",
+        "count": 13
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_ipad_air",
+        "count": 13
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "173deb5e-e061-4106-8ff7-e124298913c9",
+    "user_id": "usr_048",
+    "avg_transaction_amount": 783,
+    "common_locations": [
+      {
+        "location": "Sydney, Australia",
+        "count": 18
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_iphone_15",
+        "count": 18
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "3fb682c9-70e4-4bcf-ae70-09b1179e59ab",
+    "user_id": "usr_049",
+    "avg_transaction_amount": 497,
+    "common_locations": [
+      {
+        "location": "Berlin, Germany",
+        "count": 8
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_macbook_pro_16",
+        "count": 8
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "90d49392-e5e0-4fd9-b6a7-79ff493f3ab2",
+    "user_id": "usr_050",
+    "avg_transaction_amount": 2077,
+    "common_locations": [
+      {
+        "location": "Mumbai, India",
+        "count": 11
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_pixel_8",
+        "count": 11
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "ff3ac74a-852b-4027-a4a9-5322487a3d88",
+    "user_id": "usr_051",
+    "avg_transaction_amount": 281,
+    "common_locations": [
+      {
+        "location": "Delhi, India",
+        "count": 12
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_thinkpad_t14",
+        "count": 12
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "db23f5d8-7820-4b16-84e7-d3be92de4747",
+    "user_id": "usr_052",
+    "avg_transaction_amount": 104,
+    "common_locations": [
+      {
+        "location": "Bengaluru, India",
+        "count": 16
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_samsung_s24",
+        "count": 16
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "0fbc9b1a-e30c-4319-842e-100eedba87ed",
+    "user_id": "usr_053",
+    "avg_transaction_amount": 798,
+    "common_locations": [
+      {
+        "location": "Chennai, India",
+        "count": 6
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_ipad_air",
+        "count": 6
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "5e8f3de6-57f4-4053-907f-9484772f593a",
+    "user_id": "usr_054",
+    "avg_transaction_amount": 2050,
+    "common_locations": [
+      {
+        "location": "London, UK",
+        "count": 8
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_iphone_15",
+        "count": 8
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "e55cbfef-7b72-442b-9170-2bc79303ff69",
+    "user_id": "usr_055",
+    "avg_transaction_amount": 617,
+    "common_locations": [
+      {
+        "location": "New York, USA",
+        "count": 10
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_macbook_pro_16",
+        "count": 10
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "b412bb6e-bd07-4fe0-a394-e3d1c3f9bbde",
+    "user_id": "usr_056",
+    "avg_transaction_amount": 303,
+    "common_locations": [
+      {
+        "location": "Paris, France",
+        "count": 13
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_pixel_8",
+        "count": 13
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "8eb26fa4-0b7f-417d-be35-479d40a2b1e6",
+    "user_id": "usr_057",
+    "avg_transaction_amount": 808,
+    "common_locations": [
+      {
+        "location": "Tokyo, Japan",
+        "count": 18
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_thinkpad_t14",
+        "count": 18
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "ee7d4ff2-bcb8-4b64-9ed0-9f896dc87656",
+    "user_id": "usr_058",
+    "avg_transaction_amount": 618,
+    "common_locations": [
+      {
+        "location": "Sydney, Australia",
+        "count": 19
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_samsung_s24",
+        "count": 19
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "a2c17581-033f-4edd-a46b-7417b0374ab8",
+    "user_id": "usr_059",
+    "avg_transaction_amount": 1842,
+    "common_locations": [
+      {
+        "location": "Berlin, Germany",
+        "count": 19
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_ipad_air",
+        "count": 19
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "36ae2b34-379f-4e13-8677-0785d11c468a",
+    "user_id": "usr_060",
+    "avg_transaction_amount": 2087,
+    "common_locations": [
+      {
+        "location": "Mumbai, India",
+        "count": 8
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_iphone_15",
+        "count": 8
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "956ae19b-95a6-4270-b628-39cba929d8de",
+    "user_id": "usr_061",
+    "avg_transaction_amount": 1002,
+    "common_locations": [
+      {
+        "location": "Delhi, India",
+        "count": 13
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_macbook_pro_16",
+        "count": 13
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "8acee2cb-fdca-4b8d-8116-219f0e775b24",
+    "user_id": "usr_062",
+    "avg_transaction_amount": 851,
+    "common_locations": [
+      {
+        "location": "Bengaluru, India",
+        "count": 12
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_pixel_8",
+        "count": 12
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "ccd780dd-5456-404b-ade8-1e17f722c013",
+    "user_id": "usr_063",
+    "avg_transaction_amount": 1286,
+    "common_locations": [
+      {
+        "location": "Chennai, India",
+        "count": 9
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_thinkpad_t14",
+        "count": 9
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "88e3f1ab-f7f3-4909-bd10-1719198396fb",
+    "user_id": "usr_064",
+    "avg_transaction_amount": 1999,
+    "common_locations": [
+      {
+        "location": "London, UK",
+        "count": 15
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_samsung_s24",
+        "count": 15
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "c0fe0e02-7260-401d-b592-45c223d4b9cf",
+    "user_id": "usr_065",
+    "avg_transaction_amount": 1142,
+    "common_locations": [
+      {
+        "location": "New York, USA",
+        "count": 19
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_ipad_air",
+        "count": 19
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "4783bfb9-207d-4b1c-a5a3-6c3a84174694",
+    "user_id": "usr_066",
+    "avg_transaction_amount": 1337,
+    "common_locations": [
+      {
+        "location": "Paris, France",
+        "count": 11
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_iphone_15",
+        "count": 11
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "d1c4bc8f-a242-4ff3-9bb9-57577cd1f073",
+    "user_id": "usr_067",
+    "avg_transaction_amount": 1202,
+    "common_locations": [
+      {
+        "location": "Tokyo, Japan",
+        "count": 14
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_macbook_pro_16",
+        "count": 14
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "1926b923-45fd-4ed4-bb98-ebcb17685ef4",
+    "user_id": "usr_068",
+    "avg_transaction_amount": 1712,
+    "common_locations": [
+      {
+        "location": "Sydney, Australia",
+        "count": 14
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_pixel_8",
+        "count": 14
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "9fb136a7-09a0-44ef-a894-74cb8ec65058",
+    "user_id": "usr_069",
+    "avg_transaction_amount": 1705,
+    "common_locations": [
+      {
+        "location": "Berlin, Germany",
+        "count": 18
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_thinkpad_t14",
+        "count": 18
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "e7c7a5b9-aaf2-4a8d-a07d-3f7e0668785c",
+    "user_id": "usr_070",
+    "avg_transaction_amount": 1901,
+    "common_locations": [
+      {
+        "location": "Mumbai, India",
+        "count": 8
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_samsung_s24",
+        "count": 8
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "f1daa5fe-9a15-4ca5-853b-72db754b5d74",
+    "user_id": "usr_071",
+    "avg_transaction_amount": 1460,
+    "common_locations": [
+      {
+        "location": "Delhi, India",
+        "count": 18
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_ipad_air",
+        "count": 18
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "fd041f09-51df-4725-8a27-93319923b3cf",
+    "user_id": "usr_072",
+    "avg_transaction_amount": 2053,
+    "common_locations": [
+      {
+        "location": "Bengaluru, India",
+        "count": 7
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_iphone_15",
+        "count": 7
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "dda08cab-f7a2-476c-8ffc-a0e6a87de0e5",
+    "user_id": "usr_073",
+    "avg_transaction_amount": 988,
+    "common_locations": [
+      {
+        "location": "Chennai, India",
+        "count": 9
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_macbook_pro_16",
+        "count": 9
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "ea57d582-c5e1-4686-88dc-9b69727ae298",
+    "user_id": "usr_074",
+    "avg_transaction_amount": 637,
+    "common_locations": [
+      {
+        "location": "London, UK",
+        "count": 5
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_pixel_8",
+        "count": 5
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "cbad7b39-a322-467f-9440-21754d5ee452",
+    "user_id": "usr_075",
+    "avg_transaction_amount": 1401,
+    "common_locations": [
+      {
+        "location": "New York, USA",
+        "count": 8
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_thinkpad_t14",
+        "count": 8
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "5ff1aaea-5f5d-4bac-866e-5e79a6c6c872",
+    "user_id": "usr_076",
+    "avg_transaction_amount": 2088,
+    "common_locations": [
+      {
+        "location": "Paris, France",
+        "count": 18
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_samsung_s24",
+        "count": 18
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "5309b072-aca1-47fa-9793-47c402172ebf",
+    "user_id": "usr_077",
+    "avg_transaction_amount": 1772,
+    "common_locations": [
+      {
+        "location": "Tokyo, Japan",
+        "count": 18
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_ipad_air",
+        "count": 18
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "9287a9e0-e7e5-4995-9d86-71d8e384ceb6",
+    "user_id": "usr_078",
+    "avg_transaction_amount": 1006,
+    "common_locations": [
+      {
+        "location": "Sydney, Australia",
+        "count": 16
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_iphone_15",
+        "count": 16
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "30154b40-17e5-4c18-a466-b6ec130b8561",
+    "user_id": "usr_079",
+    "avg_transaction_amount": 2042,
+    "common_locations": [
+      {
+        "location": "Berlin, Germany",
+        "count": 12
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_macbook_pro_16",
+        "count": 12
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "ef80f8c6-9884-4438-9482-adf58abafe35",
+    "user_id": "usr_080",
+    "avg_transaction_amount": 1193,
+    "common_locations": [
+      {
+        "location": "Mumbai, India",
+        "count": 6
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_pixel_8",
+        "count": 6
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "edbd70be-c052-4f1e-8fa0-13e66c74670b",
+    "user_id": "usr_081",
+    "avg_transaction_amount": 227,
+    "common_locations": [
+      {
+        "location": "Delhi, India",
+        "count": 16
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_thinkpad_t14",
+        "count": 16
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "99a888a8-2dc1-4b1c-9827-1ef357c01d27",
+    "user_id": "usr_082",
+    "avg_transaction_amount": 137,
+    "common_locations": [
+      {
+        "location": "Bengaluru, India",
+        "count": 5
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_samsung_s24",
+        "count": 5
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "7642f58a-8722-49cf-bab9-a217df4388c7",
+    "user_id": "usr_083",
+    "avg_transaction_amount": 529,
+    "common_locations": [
+      {
+        "location": "Chennai, India",
+        "count": 20
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_ipad_air",
+        "count": 20
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "c197603a-bae7-4d8c-a70b-b8f997890674",
+    "user_id": "usr_084",
+    "avg_transaction_amount": 1329,
+    "common_locations": [
+      {
+        "location": "London, UK",
+        "count": 7
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_iphone_15",
+        "count": 7
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "aed16ec0-419a-4adc-8a23-9c38e7f8746e",
+    "user_id": "usr_085",
+    "avg_transaction_amount": 584,
+    "common_locations": [
+      {
+        "location": "New York, USA",
+        "count": 18
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_macbook_pro_16",
+        "count": 18
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "9964fab1-fcf8-484f-beee-68ec2c9aa789",
+    "user_id": "usr_086",
+    "avg_transaction_amount": 1231,
+    "common_locations": [
+      {
+        "location": "Paris, France",
+        "count": 17
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_pixel_8",
+        "count": 17
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "704b73a5-884b-41b5-88ea-cd063a2c9a98",
+    "user_id": "usr_087",
+    "avg_transaction_amount": 375,
+    "common_locations": [
+      {
+        "location": "Tokyo, Japan",
+        "count": 17
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_thinkpad_t14",
+        "count": 17
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "10f33a98-c9b9-4e5f-8f41-ac5d606b9059",
+    "user_id": "usr_088",
+    "avg_transaction_amount": 2043,
+    "common_locations": [
+      {
+        "location": "Sydney, Australia",
+        "count": 6
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_samsung_s24",
+        "count": 6
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "e743bc8e-18e6-4527-ad4d-b2e80c82ce49",
+    "user_id": "usr_089",
+    "avg_transaction_amount": 1204,
+    "common_locations": [
+      {
+        "location": "Berlin, Germany",
+        "count": 17
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_ipad_air",
+        "count": 17
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "f13f54cc-815a-460f-b7f3-3498adb3e9f6",
+    "user_id": "usr_090",
+    "avg_transaction_amount": 251,
+    "common_locations": [
+      {
+        "location": "Mumbai, India",
+        "count": 14
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_iphone_15",
+        "count": 14
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "692dd0e8-d02f-453e-966a-27d3ead4c15d",
+    "user_id": "usr_091",
+    "avg_transaction_amount": 1834,
+    "common_locations": [
+      {
+        "location": "Delhi, India",
+        "count": 19
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_macbook_pro_16",
+        "count": 19
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "8b539a09-d9ef-4dff-b4fb-ed47a82e1816",
+    "user_id": "usr_092",
+    "avg_transaction_amount": 1435,
+    "common_locations": [
+      {
+        "location": "Bengaluru, India",
+        "count": 6
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_pixel_8",
+        "count": 6
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "4149064e-c403-4133-9299-5181f5ad1193",
+    "user_id": "usr_093",
+    "avg_transaction_amount": 1531,
+    "common_locations": [
+      {
+        "location": "Chennai, India",
+        "count": 12
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_thinkpad_t14",
+        "count": 12
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "eb543bf8-f1cb-4081-b1c7-3383af779034",
+    "user_id": "usr_094",
+    "avg_transaction_amount": 1887,
+    "common_locations": [
+      {
+        "location": "London, UK",
+        "count": 10
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_samsung_s24",
+        "count": 10
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "a2167877-50d2-472b-bb64-f1b31e6a6d09",
+    "user_id": "usr_095",
+    "avg_transaction_amount": 125,
+    "common_locations": [
+      {
+        "location": "New York, USA",
+        "count": 7
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_ipad_air",
+        "count": 7
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "d6ebbfc9-d914-4b06-a4fa-7de006a2e68b",
+    "user_id": "usr_096",
+    "avg_transaction_amount": 1445,
+    "common_locations": [
+      {
+        "location": "Paris, France",
+        "count": 7
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_iphone_15",
+        "count": 7
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "d089f6ad-99fa-4b41-8bb0-2d5412bb872e",
+    "user_id": "usr_097",
+    "avg_transaction_amount": 430,
+    "common_locations": [
+      {
+        "location": "Tokyo, Japan",
+        "count": 9
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_macbook_pro_16",
+        "count": 9
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "efd8d931-cc2c-4a1b-92c4-7747e03aadd8",
+    "user_id": "usr_098",
+    "avg_transaction_amount": 635,
+    "common_locations": [
+      {
+        "location": "Sydney, Australia",
+        "count": 15
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_pixel_8",
+        "count": 15
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "2a70268d-c2ce-4f68-bf8b-564611fba5eb",
+    "user_id": "usr_099",
+    "avg_transaction_amount": 786,
+    "common_locations": [
+      {
+        "location": "Berlin, Germany",
+        "count": 15
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_thinkpad_t14",
+        "count": 15
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  },
+  {
+    "id": "1b62ae71-6f4f-497a-a0b3-596fb56e31c8",
+    "user_id": "usr_100",
+    "avg_transaction_amount": 889,
+    "common_locations": [
+      {
+        "location": "Mumbai, India",
+        "count": 16
+      }
+    ],
+    "common_devices": [
+      {
+        "device_id": "dev_samsung_s24",
+        "count": 16
+      }
+    ],
+    "typical_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "updated_at": "2026-07-16T08:28:14.682Z"
+  }
+]

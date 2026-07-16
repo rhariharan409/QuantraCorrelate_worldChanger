@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "437fe368-70b9-4771-ac2f-6cb00cecd741",
+    "decision_id": "ade0bda4-ee8c-4a09-835e-28db99818fe1",
+    "customer_confirmed": true,
+    "created_at": "2026-04-26T02:47:03.313Z"
+  },
+  {
+    "id": "082a8473-598d-4ed4-ad63-cbae302e6761",
+    "decision_id": "5d849d70-51e1-44ab-b940-6d658be27550",
+    "customer_confirmed": true,
+    "created_at": "2026-06-21T14:14:51.306Z"
+  },
+  {
+    "id": "8ca0615f-55ba-45b8-b352-38f89de1a581",
+    "decision_id": "3c1ac287-bbe6-46a5-a763-2a4302e72aea",
+    "customer_confirmed": false,
+    "created_at": "2026-05-29T06:22:30.271Z"
+  },
+  {
+    "id": "a166763d-f91d-4bc0-ae1e-05ef15d77c59",
+    "decision_id": "1ef5a62d-24db-44e5-8731-bff010116e47",
+    "customer_confirmed": true,
+    "created_at": "2026-05-11T11:18:13.044Z"
+  },
+  {
+    "id": "8ba71946-d9ab-45a4-b221-7b46f4a0a291",
+    "decision_id": "66cac002-9505-4edc-84b5-d8185155b35b",
+    "customer_confirmed": true,
+    "created_at": "2026-05-14T15:08:31.300Z"
+  },
+  {
+    "id": "bb82d63e-1cc8-428a-a7fd-b49de3ebbaa0",
+    "decision_id": "05dd9933-11a1-4a0f-a24b-533b6b87d778",
+    "customer_confirmed": true,
+    "created_at": "2026-07-05T10:04:18.397Z"
+  },
+  {
+    "id": "f0342c9c-8759-4454-8809-4c424b776baf",
+    "decision_id": "a00adf65-2d7b-426f-bda8-d7c5bc044b13",
+    "customer_confirmed": false,
+    "created_at": "2026-06-02T13:35:56.017Z"
+  },
+  {
+    "id": "0c7450d7-6d72-4530-bb33-f831cdb36dcb",
+    "decision_id": "578f1545-e80c-4990-8ba2-a41ba7230ecd",
+    "customer_confirmed": false,
+    "created_at": "2026-05-10T13:08:24.810Z"
+  },
+  {
+    "id": "56c93381-4706-44ec-b561-e9d7dd32ea9d",
+    "decision_id": "5dd86ef6-bddc-43e1-86c9-c31257b6edf0",
+    "customer_confirmed": false,
+    "created_at": "2026-07-08T05:45:00.277Z"
+  },
+  {
+    "id": "2ce6468e-bfe1-47bf-866d-576cd27ade75",
+    "decision_id": "d63f1d71-6bc0-43d3-97e3-c722150299b2",
+    "customer_confirmed": true,
+    "created_at": "2026-06-03T10:02:39.119Z"
+  },
+  {
+    "id": "5648df26-e3ea-4f2f-9e90-7aa179e47d7e",
+    "decision_id": "d3cb34bc-38f5-4b6c-84f6-4da3f5004ca2",
+    "customer_confirmed": true,
+    "created_at": "2026-05-10T17:50:29.033Z"
+  },
+  {
+    "id": "dfb95285-e29f-4d19-b691-e227607d5165",
+    "decision_id": "8ec5fb40-b2ef-4e07-aeac-d604026b78d7",
+    "customer_confirmed": true,
+    "created_at": "2026-06-13T04:01:47.647Z"
+  },
+  {
+    "id": "99790b7c-e1a2-4247-bfb5-6faacfa1d7b6",
+    "decision_id": "736477ab-23a5-4133-bd3b-ff37d1c89275",
+    "customer_confirmed": true,
+    "created_at": "2026-06-22T15:13:58.219Z"
+  },
+  {
+    "id": "a61b397e-206d-4b45-8794-a31a1b65bbda",
+    "decision_id": "8c0d994f-5be8-4837-a0e2-e99b6227980c",
+    "customer_confirmed": false,
+    "created_at": "2026-05-17T22:30:19.973Z"
+  },
+  {
+    "id": "f7500f03-79f5-4a7e-a52a-c8f5dfe20413",
+    "decision_id": "84af399a-79c0-4961-a2f2-166f69183f3e",
+    "customer_confirmed": true,
+    "created_at": "2026-07-15T02:15:59.652Z"
+  },
+  {
+    "id": "efd8cc76-7baf-450c-906d-0455c0e622de",
+    "decision_id": "fb5e4ced-43eb-48e2-b7a6-b6dcb16e6f33",
+    "customer_confirmed": false,
+    "created_at": "2026-07-10T13:55:54.956Z"
+  },
+  {
+    "id": "3ca9a1d4-1dc3-4f13-8c7f-39b17c56e47c",
+    "decision_id": "db00b07d-05d9-4403-985b-f1376da3814d",
+    "customer_confirmed": false,
+    "created_at": "2026-05-24T19:59:17.716Z"
+  },
+  {
+    "id": "ce5b0ad4-43bf-4bb6-840f-a110ebab39a0",
+    "decision_id": "55cf5d40-5494-41c6-a6a8-45f6da06f7fa",
+    "customer_confirmed": true,
+    "created_at": "2026-04-23T18:58:39.632Z"
+  },
+  {
+    "id": "92b4c84c-e310-4db7-860e-e4fd4ab47e3e",
+    "decision_id": "b6bf07d4-0448-47f8-b5a3-c0f7f4c53249",
+    "customer_confirmed": true,
+    "created_at": "2026-07-10T22:29:30.663Z"
+  },
+  {
+    "id": "2b38652b-8200-4c99-9bcd-a838970366e3",
+    "decision_id": "e50c65ae-1f72-408b-ae1c-539059dd8bf8",
+    "customer_confirmed": false,
+    "created_at": "2026-06-27T04:31:49.986Z"
+  },
+  {
+    "id": "0bceaa35-b42b-4f44-a281-a9bff2408b8d",
+    "decision_id": "4eef7367-1dec-440d-b88a-946013e90612",
+    "customer_confirmed": true,
+    "created_at": "2026-05-23T06:32:13.604Z"
+  },
+  {
+    "id": "428d1fa7-d4f8-4f85-a3d2-81cefbb0b87a",
+    "decision_id": "03cf0e65-7ae5-4933-bda5-f098aa72c7a1",
+    "customer_confirmed": true,
+    "created_at": "2026-07-06T15:28:26.681Z"
+  },
+  {
+    "id": "ad24effe-8584-4add-b4e5-16eb128364c1",
+    "decision_id": "c2646866-3ab0-43a7-b468-55f13bb81217",
+    "customer_confirmed": false,
+    "created_at": "2026-05-23T12:05:13.404Z"
+  },
+  {
+    "id": "ca965784-89d9-4b9d-89fe-da0b94c6b0b7",
+    "decision_id": "e41579c5-eab2-407e-a002-c5676889d116",
+    "customer_confirmed": true,
+    "created_at": "2026-05-23T23:18:56.556Z"
+  },
+  {
+    "id": "c05c4708-cd51-4167-b07d-750c7fb47856",
+    "decision_id": "49c9a895-5e68-4b31-946b-38ad74590791",
+    "customer_confirmed": true,
+    "created_at": "2026-07-02T15:20:14.391Z"
+  },
+  {
+    "id": "9e7bfc32-b7cc-4493-a706-2cd8b2ca2bbd",
+    "decision_id": "afc1ad35-00e5-4b8c-b65b-a6475592de21",
+    "customer_confirmed": false,
+    "created_at": "2026-06-22T23:24:46.528Z"
+  },
+  {
+    "id": "7999814d-ed36-4fb9-9d00-e2aa4020ba73",
+    "decision_id": "83239d6a-0edf-49ce-a2d4-e03b234b1a72",
+    "customer_confirmed": false,
+    "created_at": "2026-06-14T07:59:10.828Z"
+  },
+  {
+    "id": "fdb494da-e8ca-4c4b-b8c0-24563a96879a",
+    "decision_id": "47b4919b-cbf4-4ee7-87f2-68b45fd4d34f",
+    "customer_confirmed": true,
+    "created_at": "2026-07-03T21:37:13.098Z"
+  },
+  {
+    "id": "9c350b28-6361-4046-819e-1e1a03638d33",
+    "decision_id": "1073820e-9d72-4eb8-9767-98b26ebe1290",
+    "customer_confirmed": true,
+    "created_at": "2026-06-18T02:18:42.779Z"
+  },
+  {
+    "id": "3761faef-a6c6-4d40-808d-5c2397861861",
+    "decision_id": "bc7ee222-839f-468d-8e8a-4b088b1c0cc2",
+    "customer_confirmed": false,
+    "created_at": "2026-06-24T01:02:48.787Z"
+  },
+  {
+    "id": "d361a18a-0597-4ba8-98e0-4bafaf9da703",
+    "decision_id": "8b1fc020-52a4-4e74-8c22-9cd83c35450f",
+    "customer_confirmed": false,
+    "created_at": "2026-07-02T11:29:05.079Z"
+  },
+  {
+    "id": "cb051e4b-2220-40bc-8e62-ba87230c8b52",
+    "decision_id": "108390a5-4cc4-4b2f-a6f7-4daa85f6f5db",
+    "customer_confirmed": true,
+    "created_at": "2026-06-14T02:14:35.852Z"
+  },
+  {
+    "id": "ded1564a-4aad-4b82-88fe-c8f4dec5f8c2",
+    "decision_id": "a1cf7713-785c-412f-a3b4-036b2fd311be",
+    "customer_confirmed": false,
+    "created_at": "2026-07-05T10:38:21.553Z"
+  },
+  {
+    "id": "58b4f9ed-b6f8-46cc-b78e-4f81a173ed6a",
+    "decision_id": "dcf6a922-669e-4f31-b480-36cc4186e142",
+    "customer_confirmed": false,
+    "created_at": "2026-05-26T06:33:07.454Z"
+  },
+  {
+    "id": "6832e374-2bc2-484e-9732-766793de3d00",
+    "decision_id": "ecdac523-ff55-4390-9199-f568b9b64856",
+    "customer_confirmed": true,
+    "created_at": "2026-07-08T12:27:32.724Z"
+  },
+  {
+    "id": "1e2f9864-4f20-4b52-9174-4410dcdd1512",
+    "decision_id": "ac9111b8-160e-4e38-8af5-361d019f5985",
+    "customer_confirmed": true,
+    "created_at": "2026-06-19T16:07:31.779Z"
+  },
+  {
+    "id": "faddeb79-ed51-4606-a785-6a654a939d0f",
+    "decision_id": "6871f163-4122-4944-a16f-a38e546a09cb",
+    "customer_confirmed": false,
+    "created_at": "2026-05-13T15:45:21.145Z"
+  },
+  {
+    "id": "90f70bd5-0821-4c56-8d6e-be1a879fff1b",
+    "decision_id": "22bf5d14-d7db-4ac6-bbe1-a2e4ce1e7372",
+    "customer_confirmed": true,
+    "created_at": "2026-05-15T02:20:01.734Z"
+  },
+  {
+    "id": "1d165374-4a69-4b5e-b728-6089b83d407e",
+    "decision_id": "c1999c8a-e14e-447a-9cd0-5eb3c2a00fd8",
+    "customer_confirmed": true,
+    "created_at": "2026-05-25T16:21:46.400Z"
+  },
+  {
+    "id": "cd4aac36-45d1-407f-8675-1c29ca78a2de",
+    "decision_id": "ee8d51cc-d4b2-4ef1-8a84-c85731a503a0",
+    "customer_confirmed": true,
+    "created_at": "2026-04-23T00:08:35.520Z"
+  },
+  {
+    "id": "d884eb2c-7f39-4267-8709-ed07c276eda4",
+    "decision_id": "87a80fbf-c030-41ab-96e7-e941c3174a3e",
+    "customer_confirmed": true,
+    "created_at": "2026-07-13T03:48:01.551Z"
+  },
+  {
+    "id": "56cf8e8c-ed72-449d-84af-7963271a99c6",
+    "decision_id": "ed3ba9fe-8ed4-4ce7-9e59-f43d12ec9e46",
+    "customer_confirmed": true,
+    "created_at": "2026-06-03T14:40:52.228Z"
+  },
+  {
+    "id": "6210ecfa-553d-43f8-8df2-3ca158930448",
+    "decision_id": "b9030d47-18b1-4323-bffb-d4a98f8fa6c5",
+    "customer_confirmed": false,
+    "created_at": "2026-05-25T01:12:19.325Z"
+  },
+  {
+    "id": "a41c25c0-3632-4753-8809-0c356b0ce2d3",
+    "decision_id": "dd2093cb-998d-4696-8418-4716789d7aca",
+    "customer_confirmed": true,
+    "created_at": "2026-06-07T05:15:28.051Z"
+  },
+  {
+    "id": "6fd8d0a7-0f0d-4a56-ac34-51fbdb8c9099",
+    "decision_id": "a715f756-77b4-4d73-9599-93e40c9a7602",
+    "customer_confirmed": true,
+    "created_at": "2026-06-27T00:30:11.116Z"
+  },
+  {
+    "id": "38743087-5e16-4a66-8b83-2e5fed23afcf",
+    "decision_id": "3d1364fb-5ade-49f8-a676-d7b6fb6bd225",
+    "customer_confirmed": true,
+    "created_at": "2026-06-24T04:14:11.431Z"
+  },
+  {
+    "id": "8c2e7fcc-cd1a-4855-8e7a-c05998fb1081",
+    "decision_id": "377354e2-9b79-49db-9643-f665e86fe513",
+    "customer_confirmed": true,
+    "created_at": "2026-06-23T21:14:08.524Z"
+  },
+  {
+    "id": "3d6c12e5-6872-453f-b889-e38966a31a38",
+    "decision_id": "f58bb52e-cd38-4c2a-ab3a-88d865f537fd",
+    "customer_confirmed": true,
+    "created_at": "2026-06-29T20:35:40.057Z"
+  },
+  {
+    "id": "f8180581-582d-484b-9f43-fe4840f72df2",
+    "decision_id": "f6b60d0f-585a-4644-839d-6a5d6e4d6c08",
+    "customer_confirmed": false,
+    "created_at": "2026-06-08T08:12:45.728Z"
+  },
+  {
+    "id": "e1664332-290d-4e06-afa7-587121a36b73",
+    "decision_id": "9762398b-a412-435b-a9aa-cc04656a5304",
+    "customer_confirmed": true,
+    "created_at": "2026-06-29T03:57:37.672Z"
+  },
+  {
+    "id": "20214f95-6d2d-4f58-ac45-7bd256cd6a9f",
+    "decision_id": "4f37a458-513d-4d83-b499-6d8208374831",
+    "customer_confirmed": true,
+    "created_at": "2026-06-25T07:19:35.021Z"
+  },
+  {
+    "id": "387b141c-fdaa-45ae-a22a-ec2641afde2a",
+    "decision_id": "c89ffbe8-e208-4c03-8589-62190b57449a",
+    "customer_confirmed": true,
+    "created_at": "2026-06-20T18:00:13.663Z"
+  },
+  {
+    "id": "c13681e2-32e5-46d5-be44-39a8da3c383f",
+    "decision_id": "6ddd4c9f-b6c9-4ee0-b622-0f232c642a79",
+    "customer_confirmed": false,
+    "created_at": "2026-06-22T07:39:36.057Z"
+  },
+  {
+    "id": "8d8b80dc-de49-47ac-8b53-9362a4a6805a",
+    "decision_id": "0b2d3324-22a7-4367-90b6-3bdf3f44d121",
+    "customer_confirmed": true,
+    "created_at": "2026-07-11T02:15:38.567Z"
+  },
+  {
+    "id": "18a3f8b9-4315-405f-95dc-498d3bb9e09e",
+    "decision_id": "247f7c44-2379-4d5b-aa20-3b0ce5734828",
+    "customer_confirmed": true,
+    "created_at": "2026-04-21T06:03:18.362Z"
+  },
+  {
+    "id": "5ceceeaf-4410-40d7-b0d7-4c2871de8888",
+    "decision_id": "e2016ba9-666b-4e1a-a6ab-ebcbd52d3408",
+    "customer_confirmed": true,
+    "created_at": "2026-05-14T09:37:35.695Z"
+  },
+  {
+    "id": "a49b72ea-83f0-4131-9ee2-2078ee686435",
+    "decision_id": "4d85f980-8bbd-4886-a603-f9c440c953bc",
+    "customer_confirmed": false,
+    "created_at": "2026-04-29T23:37:56.174Z"
+  },
+  {
+    "id": "bb87f11c-b4b4-4ab7-8b06-1b6bcabe9806",
+    "decision_id": "6deaf9b3-49ce-4662-b014-b311daf020b7",
+    "customer_confirmed": true,
+    "created_at": "2026-06-23T21:37:32.274Z"
+  },
+  {
+    "id": "5c92d730-7663-45fb-aa75-63e117ea4c48",
+    "decision_id": "76cb79bb-cd5e-422e-ac03-2e624ce2b3bb",
+    "customer_confirmed": false,
+    "created_at": "2026-06-17T07:12:33.412Z"
+  },
+  {
+    "id": "1c5fef71-4019-4241-9803-1986f34eabbb",
+    "decision_id": "85940cbb-916a-4a4d-9caa-eeb5d64b5ec1",
+    "customer_confirmed": false,
+    "created_at": "2026-04-25T11:33:22.630Z"
+  },
+  {
+    "id": "fc0e62e4-3ece-40cb-a0e6-0edb9b00ece0",
+    "decision_id": "78e24ea7-1d7a-450c-b2fa-f27e8ab88149",
+    "customer_confirmed": true,
+    "created_at": "2026-06-30T06:24:21.947Z"
+  },
+  {
+    "id": "04916b0a-9f96-4d4a-bb38-b76bf6c61780",
+    "decision_id": "fd453adb-702f-47b9-bc90-38ac639905a9",
+    "customer_confirmed": true,
+    "created_at": "2026-05-07T11:02:28.005Z"
+  },
+  {
+    "id": "dfb11956-1d73-43d1-ae7b-899ba63857a2",
+    "decision_id": "e9527bb0-a0ea-4c53-bfd2-88ffe2e83776",
+    "customer_confirmed": true,
+    "created_at": "2026-06-15T01:43:23.031Z"
+  },
+  {
+    "id": "0cd93315-52b9-4b44-8c7b-a655e8b56c7b",
+    "decision_id": "f8c9e3cd-7837-469d-a97d-38089d579b20",
+    "customer_confirmed": true,
+    "created_at": "2026-07-10T01:57:59.352Z"
+  },
+  {
+    "id": "534395e8-b318-4862-a996-f89e53d0bdc1",
+    "decision_id": "c12ff912-7bc0-47a9-860b-92012c29987d",
+    "customer_confirmed": true,
+    "created_at": "2026-06-21T15:40:25.812Z"
+  },
+  {
+    "id": "22b3164a-26fe-4b2d-9861-15ebf47b0874",
+    "decision_id": "d850b1c5-5763-492b-a605-7ae3284d17ef",
+    "customer_confirmed": false,
+    "created_at": "2026-05-19T00:10:14.233Z"
+  },
+  {
+    "id": "e437a950-8ba9-4023-851d-e09f98a4b337",
+    "decision_id": "494b5a78-bec2-4aa1-bf76-d269c246ff4d",
+    "customer_confirmed": true,
+    "created_at": "2026-07-06T02:03:52.961Z"
+  },
+  {
+    "id": "27d99e66-ca93-481c-a762-f8f92d1985c1",
+    "decision_id": "b40c8e27-ce4a-481c-bacd-5bd2f431cf3a",
+    "customer_confirmed": false,
+    "created_at": "2026-06-08T22:33:37.246Z"
+  },
+  {
+    "id": "34a4bc1b-a302-437e-9461-68483b3e4c70",
+    "decision_id": "6696475c-0f8a-4a24-9b51-3dcb7758b329",
+    "customer_confirmed": false,
+    "created_at": "2026-05-18T10:55:45.936Z"
+  },
+  {
+    "id": "bb066075-38a4-470e-9fec-91e5906be2ff",
+    "decision_id": "a28f6256-14ab-4c94-8673-8423ecfc3dd2",
+    "customer_confirmed": false,
+    "created_at": "2026-05-15T12:01:54.707Z"
+  },
+  {
+    "id": "0ff057b9-20ad-4979-ae70-420e81cd86ee",
+    "decision_id": "2d45ef68-72c2-4d55-8b22-6d4ccb51eace",
+    "customer_confirmed": true,
+    "created_at": "2026-05-14T21:09:16.663Z"
+  },
+  {
+    "id": "68b99fe5-f75a-4483-bb58-b53ea6d8f9e2",
+    "decision_id": "f12d820d-39c0-4bff-8b5c-cf3b15229545",
+    "customer_confirmed": false,
+    "created_at": "2026-05-12T07:48:44.781Z"
+  },
+  {
+    "id": "f29583ed-95f7-4368-a052-10b7543072ed",
+    "decision_id": "24179adb-6e50-4536-8345-de331988dd35",
+    "customer_confirmed": true,
+    "created_at": "2026-05-17T12:29:46.245Z"
+  },
+  {
+    "id": "4544a944-ef75-43e5-b280-b9b3298a45cf",
+    "decision_id": "5c1278b4-8b53-441e-a2c2-e9667ece47e8",
+    "customer_confirmed": true,
+    "created_at": "2026-07-13T20:09:28.388Z"
+  },
+  {
+    "id": "e7453105-5790-4883-be2e-8c75087bcc8f",
+    "decision_id": "2cd749bd-5cf8-49b2-9c92-888a3fa7e729",
+    "customer_confirmed": true,
+    "created_at": "2026-06-08T19:13:49.227Z"
+  },
+  {
+    "id": "3bebdf0d-c255-400c-900d-dc4d1c9f844d",
+    "decision_id": "26b92b9e-6b51-4217-be9c-4c78226f39ac",
+    "customer_confirmed": true,
+    "created_at": "2026-05-21T02:22:18.002Z"
+  },
+  {
+    "id": "44edc05a-2c70-44fe-b765-8743efa3a2ae",
+    "decision_id": "8ec3226f-fa2b-4313-a836-8bb9a5a7047a",
+    "customer_confirmed": false,
+    "created_at": "2026-04-29T08:41:52.336Z"
+  },
+  {
+    "id": "d462d3e7-3bc9-4510-b003-f50b476de46a",
+    "decision_id": "b91829f7-d510-414b-80ab-58201c118792",
+    "customer_confirmed": true,
+    "created_at": "2026-05-12T02:43:50.972Z"
+  },
+  {
+    "id": "40a49844-f9af-416c-8217-d6d1834b8d71",
+    "decision_id": "8817b006-92e1-43fa-ace6-8b6d60cfed5b",
+    "customer_confirmed": true,
+    "created_at": "2026-07-02T16:11:37.493Z"
+  },
+  {
+    "id": "5262aa86-d233-4723-837c-fb7e91b4964d",
+    "decision_id": "f9056c77-11e2-49c6-882e-36a4a87aa06c",
+    "customer_confirmed": true,
+    "created_at": "2026-06-03T06:41:36.461Z"
+  },
+  {
+    "id": "3324fe96-1f08-455b-98d5-7946b47fcba3",
+    "decision_id": "37605bb0-7fda-4d6c-a809-0fcb12f1827a",
+    "customer_confirmed": true,
+    "created_at": "2026-05-26T14:14:01.267Z"
+  },
+  {
+    "id": "a0fd6e18-922b-4bed-99e2-f37dec7e7e0a",
+    "decision_id": "31ac26aa-5bbf-46ae-936d-915a15534782",
+    "customer_confirmed": true,
+    "created_at": "2026-06-30T23:14:06.611Z"
+  },
+  {
+    "id": "656b6843-4e96-4921-8a2a-dc9d0984ef76",
+    "decision_id": "6a6719f6-e1e2-41fb-842e-582047dafbe9",
+    "customer_confirmed": false,
+    "created_at": "2026-06-14T12:10:47.420Z"
+  },
+  {
+    "id": "91fed993-8186-472f-be9a-344137b7da25",
+    "decision_id": "f8df6277-6a8e-4954-96a4-396f4a044c80",
+    "customer_confirmed": true,
+    "created_at": "2026-04-25T16:53:16.832Z"
+  },
+  {
+    "id": "0c1c9dd0-45d1-401d-8df7-8c6f287fd748",
+    "decision_id": "dede2b89-f3a0-4188-aa6c-336f75306c8e",
+    "customer_confirmed": true,
+    "created_at": "2026-07-10T19:28:15.146Z"
+  },
+  {
+    "id": "6b2cd0c8-da2b-44bd-92c6-9223442b04f7",
+    "decision_id": "45fb3aff-d4d8-4880-8cf8-2117fa878c00",
+    "customer_confirmed": true,
+    "created_at": "2026-05-31T09:41:00.228Z"
+  },
+  {
+    "id": "f1097a3f-6fbf-4f55-9418-431c09b04829",
+    "decision_id": "f90ec03d-99a9-4161-b3f2-ce1347ddaad2",
+    "customer_confirmed": true,
+    "created_at": "2026-04-25T13:03:01.419Z"
+  },
+  {
+    "id": "52ae0d30-9de1-4316-9689-4bd2245bdaab",
+    "decision_id": "4de80ed0-c7ac-42f9-9418-e95c79e2d6b1",
+    "customer_confirmed": false,
+    "created_at": "2026-06-20T05:54:05.290Z"
+  },
+  {
+    "id": "0c981ae7-0677-421c-9942-9a5271ccad14",
+    "decision_id": "01ac8e4b-1880-4118-a5e6-93af852abeca",
+    "customer_confirmed": false,
+    "created_at": "2026-06-23T02:48:07.422Z"
+  },
+  {
+    "id": "151f06cf-7536-4c65-b702-a3e94d574eee",
+    "decision_id": "81bffb9c-b545-428e-bf13-ff0454e528ca",
+    "customer_confirmed": true,
+    "created_at": "2026-06-08T03:34:12.478Z"
+  },
+  {
+    "id": "4ffe878f-0ed5-466c-9c42-c4041b8768e9",
+    "decision_id": "e27718cd-43a7-4671-94ce-2ba3afd0022e",
+    "customer_confirmed": true,
+    "created_at": "2026-06-19T21:00:29.047Z"
+  },
+  {
+    "id": "c5350c3a-d827-4848-8df2-c616283d2c51",
+    "decision_id": "e5d1d776-7e24-4da5-bdf5-11d95a76f8cb",
+    "customer_confirmed": true,
+    "created_at": "2026-06-03T00:55:00.397Z"
+  },
+  {
+    "id": "096a004d-9afd-4628-b388-d1f597e6a5ec",
+    "decision_id": "ee55b03c-c6f6-4da5-a3b0-cc67638edc8b",
+    "customer_confirmed": true,
+    "created_at": "2026-05-28T21:32:44.440Z"
+  },
+  {
+    "id": "9c607dcb-33d8-483d-9f3d-8dfb5a8942a8",
+    "decision_id": "700c5df1-f078-443c-a51c-be52ce0287b3",
+    "customer_confirmed": false,
+    "created_at": "2026-06-30T22:32:02.397Z"
+  },
+  {
+    "id": "33c0ce0e-a521-4adc-beba-8c0d60bb7042",
+    "decision_id": "3eac9503-70e9-471d-8381-d90584c615c7",
+    "customer_confirmed": true,
+    "created_at": "2026-05-09T19:00:02.680Z"
+  },
+  {
+    "id": "f9c8fcdc-7bf6-42ac-81db-558b0cc0c574",
+    "decision_id": "6f6783ff-e36c-45d8-9e9a-9f8e0a507136",
+    "customer_confirmed": false,
+    "created_at": "2026-06-29T19:10:27.528Z"
+  },
+  {
+    "id": "afa7d271-2d8d-4532-9965-d82a106c8abc",
+    "decision_id": "f628977d-bdc8-423c-a11b-63af40c44f8e",
+    "customer_confirmed": false,
+    "created_at": "2026-06-16T11:18:09.977Z"
+  },
+  {
+    "id": "3d84c092-92fd-409f-b773-f773a7f41987",
+    "decision_id": "76ab8c1d-accb-400e-9fdb-408b7767554f",
+    "customer_confirmed": false,
+    "created_at": "2026-06-23T03:30:16.321Z"
+  },
+  {
+    "id": "d826d67a-1f3f-48d3-9ba7-6dfbc36968d9",
+    "decision_id": "197ec6da-4a13-4d46-9f42-0027ca4e7224",
+    "customer_confirmed": false,
+    "created_at": "2026-04-29T23:32:31.326Z"
+  },
+  {
+    "id": "21227d47-bb98-4a86-9ddc-a77815a28748",
+    "decision_id": "567c8ace-ad6e-4918-b99b-ee2f4c43016c",
+    "customer_confirmed": false,
+    "created_at": "2026-04-17T18:29:04.756Z"
+  },
+  {
+    "id": "d03293e0-4470-4f8e-95d9-c9067ef6bc06",
+    "decision_id": "7906c4ec-94a0-47f8-8325-5137607e6a4e",
+    "customer_confirmed": false,
+    "created_at": "2026-05-19T02:20:43.384Z"
+  },
+  {
+    "id": "b91a9582-541e-434b-974a-e74a52b488d7",
+    "decision_id": "2dc7a2d5-38a9-4547-84df-92561496bfef",
+    "customer_confirmed": true,
+    "created_at": "2026-05-10T01:32:33.680Z"
+  },
+  {
+    "id": "754e089c-22e6-472f-afa3-cfb2e2ad61e8",
+    "decision_id": "9ccde9ea-b691-4b00-885d-239290fe0c1c",
+    "customer_confirmed": true,
+    "created_at": "2026-06-25T08:55:14.509Z"
+  },
+  {
+    "id": "53869422-bb50-4b7d-bcf4-6f0507f27c5b",
+    "decision_id": "9bd5a59e-1a2b-497a-88f7-be42423aba82",
+    "customer_confirmed": false,
+    "created_at": "2026-04-29T08:58:55.880Z"
+  },
+  {
+    "id": "c59cc805-b32d-40ca-b903-2959a1608bbd",
+    "decision_id": "be50f265-718e-4967-a307-dcee1bb6f3b0",
+    "customer_confirmed": true,
+    "created_at": "2026-05-29T18:02:31.254Z"
+  },
+  {
+    "id": "6cf4d058-d485-4f9e-ab6d-a721ed1f078d",
+    "decision_id": "553ac6e8-952e-469d-bfe7-ed94f3facf5c",
+    "customer_confirmed": false,
+    "created_at": "2026-06-06T10:30:15.113Z"
+  },
+  {
+    "id": "f9202ece-821a-49af-8a3b-4d6677f1b25f",
+    "decision_id": "1f54e986-a972-41c1-b6d4-0eb8d2f06d60",
+    "customer_confirmed": false,
+    "created_at": "2026-06-27T01:02:46.555Z"
+  },
+  {
+    "id": "857531c8-7eca-4be5-9988-965d5978ff50",
+    "decision_id": "c182f17e-b7b4-44c5-9cc2-bead3a3bd554",
+    "customer_confirmed": true,
+    "created_at": "2026-05-10T12:53:02.852Z"
+  },
+  {
+    "id": "a1c091ab-a153-4e71-8de3-72e56cc9b8b0",
+    "decision_id": "fa7248af-c094-4f87-a545-6e69c48fd29a",
+    "customer_confirmed": true,
+    "created_at": "2026-05-01T21:54:22.405Z"
+  },
+  {
+    "id": "7edd36c0-a9e9-4481-b1cc-720b898bca75",
+    "decision_id": "9982597e-1cc8-4bdf-a211-17ea9ef925b9",
+    "customer_confirmed": true,
+    "created_at": "2026-07-07T18:44:58.344Z"
+  },
+  {
+    "id": "2a3008ae-827c-4ce0-af66-d65a6fd9df91",
+    "decision_id": "a519ed3a-1c2d-4724-a3b5-3dfc1a8e6d95",
+    "customer_confirmed": false,
+    "created_at": "2026-05-20T06:18:10.020Z"
+  },
+  {
+    "id": "4f1de9cb-b7f7-4f5a-8ea8-97d486b666d9",
+    "decision_id": "34a9c1aa-d195-4f61-8637-121362233ca6",
+    "customer_confirmed": true,
+    "created_at": "2026-06-30T02:44:32.760Z"
+  },
+  {
+    "id": "7bd5e0cb-0101-4bd2-a806-221b25f1b8b2",
+    "decision_id": "6acffba3-0c72-4997-bfc3-53e7e8668f3e",
+    "customer_confirmed": true,
+    "created_at": "2026-04-23T23:44:29.149Z"
+  },
+  {
+    "id": "12ff3b85-a46c-4d91-8231-791589903cac",
+    "decision_id": "9a76b840-9c1e-406d-9dbe-8873b7db1788",
+    "customer_confirmed": true,
+    "created_at": "2026-04-18T05:38:24.558Z"
+  },
+  {
+    "id": "fac89483-8266-4ff5-a598-629bc8939410",
+    "decision_id": "348bb1f4-a0e3-4952-a107-93c5499e609b",
+    "customer_confirmed": true,
+    "created_at": "2026-05-24T02:06:35.480Z"
+  },
+  {
+    "id": "54c95543-2f6a-4ad6-9d85-2bbca06f794a",
+    "decision_id": "4e4c5136-bfd3-453c-ad94-8fa488a848c0",
+    "customer_confirmed": false,
+    "created_at": "2026-04-27T11:54:48.954Z"
+  },
+  {
+    "id": "ec21ecf6-4616-4e18-ab14-0c4da52aa3d6",
+    "decision_id": "aecfc5c8-a038-4db0-aac6-35268e87a982",
+    "customer_confirmed": true,
+    "created_at": "2026-05-10T10:24:17.043Z"
+  },
+  {
+    "id": "03684e2d-694a-406f-a25e-97691ff94f5b",
+    "decision_id": "60f22f87-ade4-45d8-a8a7-a4fba771d459",
+    "customer_confirmed": false,
+    "created_at": "2026-06-26T20:04:14.439Z"
+  },
+  {
+    "id": "e3cd38d1-c040-45be-b2b7-ede8485b5a2f",
+    "decision_id": "61b2caf1-66de-4b08-886d-497310f56e45",
+    "customer_confirmed": true,
+    "created_at": "2026-06-15T02:30:28.736Z"
+  },
+  {
+    "id": "2e147355-72bc-4b99-910c-7c57375906ee",
+    "decision_id": "ab261fd8-f228-462a-8028-4ed89c292168",
+    "customer_confirmed": true,
+    "created_at": "2026-06-18T19:08:08.889Z"
+  },
+  {
+    "id": "647e82db-195c-40b8-b491-f8a7a7d752f3",
+    "decision_id": "828a978a-7009-48af-9d65-712d76dd6755",
+    "customer_confirmed": true,
+    "created_at": "2026-05-03T10:45:21.523Z"
+  },
+  {
+    "id": "ef7dbcc7-37b2-42d4-a1fb-06e0e02d05f6",
+    "decision_id": "ca82308a-a496-41d4-a406-730ac83a6abd",
+    "customer_confirmed": true,
+    "created_at": "2026-04-30T10:34:44.303Z"
+  },
+  {
+    "id": "236a123f-bf1b-4b5d-acbd-da98ca216713",
+    "decision_id": "1ccab0d7-1d85-4ce6-b76d-2753fe709ced",
+    "customer_confirmed": true,
+    "created_at": "2026-06-30T09:35:41.273Z"
+  },
+  {
+    "id": "0a008b34-6700-41d6-a48f-9fc0abbd32e1",
+    "decision_id": "b6c8588f-d5d1-400a-b30a-1098c55f07f9",
+    "customer_confirmed": true,
+    "created_at": "2026-04-20T23:39:04.413Z"
+  },
+  {
+    "id": "5f5bc8b1-2ce5-40cf-8dc8-f9a3d03db390",
+    "decision_id": "adc87d79-1492-469e-b878-5cba510f4f3f",
+    "customer_confirmed": false,
+    "created_at": "2026-07-03T04:13:53.906Z"
+  },
+  {
+    "id": "c19796f0-a2db-41c9-bb18-290a85a90714",
+    "decision_id": "38d23b98-0703-486b-b9bb-5dc4d1dfda01",
+    "customer_confirmed": false,
+    "created_at": "2026-05-02T22:12:36.887Z"
+  },
+  {
+    "id": "99a87e47-fac9-46be-82e4-69d2ae18b78f",
+    "decision_id": "ddcf07f2-28b8-4608-a92f-acfb9ff34a8d",
+    "customer_confirmed": true,
+    "created_at": "2026-05-05T04:20:41.909Z"
+  },
+  {
+    "id": "b134f07e-1e76-49cf-b209-7e875bac9a1c",
+    "decision_id": "27f7b998-4b60-4919-a3a6-18a6b3c7ca23",
+    "customer_confirmed": false,
+    "created_at": "2026-06-26T07:04:57.589Z"
+  },
+  {
+    "id": "2f494931-0f36-44d6-bc0f-34ae313bcd68",
+    "decision_id": "ca40af83-d025-4abe-b225-8e649f1e0eb9",
+    "customer_confirmed": true,
+    "created_at": "2026-05-28T23:24:54.944Z"
+  },
+  {
+    "id": "28580640-b6c5-4b20-9ab4-88e4ffcfe720",
+    "decision_id": "d1750bed-8a95-4153-8cd7-51dbc73879e3",
+    "customer_confirmed": false,
+    "created_at": "2026-06-20T20:04:00.842Z"
+  },
+  {
+    "id": "fb7305fb-58ab-417e-89ef-8c79b420f306",
+    "decision_id": "fddf4768-31c5-4312-b2a8-e6f0afa56acb",
+    "customer_confirmed": true,
+    "created_at": "2026-05-04T01:08:45.947Z"
+  },
+  {
+    "id": "d0508383-4a98-4ebf-bb8f-1ab106a92866",
+    "decision_id": "b4647d73-7aa1-4817-942c-33f55736ed52",
+    "customer_confirmed": true,
+    "created_at": "2026-06-19T17:36:42.383Z"
+  },
+  {
+    "id": "1e495ccb-9d13-4b65-8416-cdc84c8c031c",
+    "decision_id": "f0931c5d-416a-4595-86e7-27b97815d95a",
+    "customer_confirmed": true,
+    "created_at": "2026-05-09T07:12:23.486Z"
+  },
+  {
+    "id": "4546d903-96a3-44e8-8a7f-e30d91e8c643",
+    "decision_id": "40bcdfe0-c8e9-4f8a-833b-1ce4bb0ff8d6",
+    "customer_confirmed": true,
+    "created_at": "2026-06-24T08:00:34.691Z"
+  },
+  {
+    "id": "7eb1774c-13e7-4fba-9be0-957981da7a28",
+    "decision_id": "86c221c0-bd49-4cb8-a617-5d942820a3d9",
+    "customer_confirmed": true,
+    "created_at": "2026-04-24T13:47:36.977Z"
+  },
+  {
+    "id": "2f03fff4-6aa4-4fb3-b0b6-a0592489fcaa",
+    "decision_id": "9848fb29-de00-4f6f-8e3b-b1256e80a50f",
+    "customer_confirmed": true,
+    "created_at": "2026-04-22T06:03:05.759Z"
+  },
+  {
+    "id": "eaada66f-e546-4aad-85b7-a78919857821",
+    "decision_id": "44a67e03-fef9-472f-8c3f-055f69262f85",
+    "customer_confirmed": false,
+    "created_at": "2026-04-21T23:20:01.743Z"
+  },
+  {
+    "id": "0cb4eb4d-6986-427d-8971-babd0d387988",
+    "decision_id": "99d98db8-cdf1-4f41-9330-7e338eed6aca",
+    "customer_confirmed": true,
+    "created_at": "2026-04-28T03:11:39.035Z"
+  },
+  {
+    "id": "2ad4e7ab-a568-4cf8-884d-6468cc8b2759",
+    "decision_id": "866ab64a-d3db-4eb1-8140-564d55cc04ce",
+    "customer_confirmed": true,
+    "created_at": "2026-05-17T21:31:16.070Z"
+  },
+  {
+    "id": "ec0eba4e-2421-4143-bdb5-cd425007f550",
+    "decision_id": "43028451-a3ff-41fa-af00-97ef9a5b1e68",
+    "customer_confirmed": false,
+    "created_at": "2026-07-15T04:01:52.115Z"
+  },
+  {
+    "id": "2fcb68b6-4251-4775-815c-36f71237d256",
+    "decision_id": "acf492d3-e68c-4126-8763-f654a10f2dba",
+    "customer_confirmed": true,
+    "created_at": "2026-05-26T08:16:01.389Z"
+  },
+  {
+    "id": "ed0643a7-a399-4530-a026-afc23e0fd55c",
+    "decision_id": "72e36438-02bf-42be-8950-4e5bc66931c4",
+    "customer_confirmed": true,
+    "created_at": "2026-05-23T08:30:29.905Z"
+  },
+  {
+    "id": "20f9dce7-c1ee-460d-a881-04b1138fb499",
+    "decision_id": "eff972fa-e20e-4e5a-945d-00e20366e595",
+    "customer_confirmed": false,
+    "created_at": "2026-07-13T01:06:39.663Z"
+  },
+  {
+    "id": "3a23df4b-0989-4348-91e8-ba611b10266a",
+    "decision_id": "13244e94-e140-4774-8f98-3cbdada4aa4b",
+    "customer_confirmed": true,
+    "created_at": "2026-04-19T00:37:44.352Z"
+  },
+  {
+    "id": "c5425dbf-4180-4c4a-af79-dc418e6e0ac0",
+    "decision_id": "62dd2d2b-22ab-4730-aaf8-b1dff2b2f2c9",
+    "customer_confirmed": false,
+    "created_at": "2026-04-21T07:38:00.174Z"
+  },
+  {
+    "id": "03a2877b-40ce-43e6-baef-92cf48663c26",
+    "decision_id": "b28b5ba6-3463-49e5-baca-0e9a77764ff7",
+    "customer_confirmed": true,
+    "created_at": "2026-06-29T06:44:04.907Z"
+  },
+  {
+    "id": "849f0f65-6be2-47b4-8c18-5b23488ecdd4",
+    "decision_id": "b807c558-58af-43b8-b222-d2df9dd51b4a",
+    "customer_confirmed": false,
+    "created_at": "2026-07-16T05:23:24.695Z"
+  },
+  {
+    "id": "66e54aa3-e75a-480e-97e9-df034a7256ab",
+    "decision_id": "4cf7a4bb-b3bd-4bcb-a09d-38450bb74a92",
+    "customer_confirmed": true,
+    "created_at": "2026-05-02T21:54:33.644Z"
+  },
+  {
+    "id": "4ed6eb1a-dd26-4438-a030-8084a9cc10ff",
+    "decision_id": "70e1f283-34d3-44ab-ad17-77da0f87cb41",
+    "customer_confirmed": true,
+    "created_at": "2026-06-07T11:03:08.875Z"
+  },
+  {
+    "id": "ab04da07-f306-4483-9a6c-be0264f56614",
+    "decision_id": "15aaf2a6-bab0-45b2-a4ec-199bf1da4745",
+    "customer_confirmed": false,
+    "created_at": "2026-07-14T19:32:11.587Z"
+  },
+  {
+    "id": "cc5c858f-1024-40d7-9eca-e12e7f07069f",
+    "decision_id": "17cee515-84a7-4bb3-aa85-d969c81f912d",
+    "customer_confirmed": true,
+    "created_at": "2026-06-06T08:32:39.246Z"
+  },
+  {
+    "id": "853d1917-fea1-4205-9d22-b016eca2cf76",
+    "decision_id": "43c72379-b701-4240-aed1-c896f76e12c8",
+    "customer_confirmed": false,
+    "created_at": "2026-06-20T19:12:27.965Z"
+  },
+  {
+    "id": "75b8f009-0fd0-4bbc-b454-7454c36c393e",
+    "decision_id": "f3ca2ae7-7ef4-47c2-82ec-2ed2955b4b85",
+    "customer_confirmed": false,
+    "created_at": "2026-06-28T09:28:05.258Z"
+  },
+  {
+    "id": "93c5aedc-693d-46fb-a882-d6a1918fc329",
+    "decision_id": "cbe9b9b1-887a-4d7d-8b08-febba22097e9",
+    "customer_confirmed": true,
+    "created_at": "2026-06-30T21:47:04.285Z"
+  },
+  {
+    "id": "cf87f9a6-54c9-4737-b4bb-cdaaec6b98be",
+    "decision_id": "be1478ae-e28b-4e4e-8f7a-faa4f6558c8f",
+    "customer_confirmed": false,
+    "created_at": "2026-05-08T20:19:53.320Z"
+  },
+  {
+    "id": "e8712f68-ff19-45ae-921c-e74b69c27f3d",
+    "decision_id": "a672cb16-5746-4749-8711-9b85867fbd38",
+    "customer_confirmed": true,
+    "created_at": "2026-07-13T20:52:41.395Z"
+  },
+  {
+    "id": "44f2641f-4575-4b05-921c-ad8c9ea3b96f",
+    "decision_id": "50c3f25c-459b-416c-86f8-716460c3695b",
+    "customer_confirmed": true,
+    "created_at": "2026-06-04T18:02:48.335Z"
+  },
+  {
+    "id": "4d5d671d-b511-4482-b4ff-2d6ab05f17d6",
+    "decision_id": "ace91723-c763-4f58-8f5c-760e8526fda2",
+    "customer_confirmed": true,
+    "created_at": "2026-06-26T02:12:59.920Z"
+  },
+  {
+    "id": "cb27c313-0e68-4138-8596-1cb630e703a5",
+    "decision_id": "2b5f4be0-53c1-448f-8f6a-e36e0762f7c1",
+    "customer_confirmed": true,
+    "created_at": "2026-05-20T20:56:46.016Z"
+  },
+  {
+    "id": "6f1d7571-15ff-45a8-a2d5-5a361b099749",
+    "decision_id": "9a4f20c6-306f-4221-8953-f33bf932b6bb",
+    "customer_confirmed": false,
+    "created_at": "2026-04-26T16:13:07.611Z"
+  },
+  {
+    "id": "1211cb12-3a62-47b7-92da-40c24d9ccf30",
+    "decision_id": "15b18fb1-3f41-4830-a79d-1cb7945994de",
+    "customer_confirmed": false,
+    "created_at": "2026-05-20T19:01:32.416Z"
+  },
+  {
+    "id": "45a3db18-e10f-42de-b3a9-81f80970feea",
+    "decision_id": "6d629eea-3092-4d4f-9713-07d24c22f881",
+    "customer_confirmed": true,
+    "created_at": "2026-05-19T01:26:34.848Z"
+  },
+  {
+    "id": "c9d8c649-95ef-4e24-9a46-c8cd699774d6",
+    "decision_id": "c57c9e3e-9bfd-4e1e-933e-237870a2954d",
+    "customer_confirmed": true,
+    "created_at": "2026-04-24T08:54:23.501Z"
+  },
+  {
+    "id": "05cf84aa-5808-43ce-937d-3a68ba582d72",
+    "decision_id": "063550b5-98f9-4914-8628-b407018137ca",
+    "customer_confirmed": true,
+    "created_at": "2026-05-10T01:25:35.994Z"
+  },
+  {
+    "id": "dc9f1407-8cc8-4232-b81b-59174e8d414c",
+    "decision_id": "6ef07bb6-f304-48c9-9982-20877989bf0f",
+    "customer_confirmed": false,
+    "created_at": "2026-05-21T23:51:06.766Z"
+  },
+  {
+    "id": "183eb6c6-a415-42dd-a2b4-15fcfce9eb8d",
+    "decision_id": "9742e64d-4214-4308-ac02-98f5595be4fc",
+    "customer_confirmed": false,
+    "created_at": "2026-07-11T17:28:52.930Z"
+  },
+  {
+    "id": "1f7aad87-1002-4e9c-8033-40f2a128e91f",
+    "decision_id": "bf12296a-245a-4022-9882-21dd14cb84c2",
+    "customer_confirmed": false,
+    "created_at": "2026-07-12T11:40:04.543Z"
+  },
+  {
+    "id": "d86a7d44-0d87-4469-9cea-28603fe73667",
+    "decision_id": "c735d618-1b22-4cd3-967e-0162acad8b8b",
+    "customer_confirmed": true,
+    "created_at": "2026-06-24T14:13:04.063Z"
+  },
+  {
+    "id": "a099b884-e1f5-428e-bb84-8141c1541336",
+    "decision_id": "38a50be1-1f9d-445e-aaab-2f89cabe6dd4",
+    "customer_confirmed": true,
+    "created_at": "2026-04-21T20:35:06.315Z"
+  },
+  {
+    "id": "42d12013-25b7-4600-b433-931a487ae96f",
+    "decision_id": "e459de31-bb48-4155-b8ab-cb95251b533f",
+    "customer_confirmed": true,
+    "created_at": "2026-07-09T00:52:18.316Z"
+  },
+  {
+    "id": "f505825e-6ba9-41f0-8976-c06bfce51c31",
+    "decision_id": "c8329f39-3fbf-4b35-b07f-06eda48f2021",
+    "customer_confirmed": false,
+    "created_at": "2026-05-24T12:10:54.424Z"
+  },
+  {
+    "id": "45ecbcaf-ac3e-44c4-a4a3-5dc1b552a21d",
+    "decision_id": "6fe9ec21-f410-4d0f-8d48-297d06acb8cd",
+    "customer_confirmed": true,
+    "created_at": "2026-05-06T05:34:05.414Z"
+  },
+  {
+    "id": "6ed2ab1f-1d68-4aeb-9616-5d120f727378",
+    "decision_id": "350dcd2b-4af7-42dd-82ef-058ecf9c4e3f",
+    "customer_confirmed": true,
+    "created_at": "2026-06-06T20:24:43.325Z"
+  },
+  {
+    "id": "abf8cbfa-da4a-459d-bfa8-2901e1fcb3ae",
+    "decision_id": "d7eac640-c952-4a47-9fe4-050b64adfaef",
+    "customer_confirmed": false,
+    "created_at": "2026-06-26T00:29:39.397Z"
+  },
+  {
+    "id": "cd486b95-e171-43b6-9366-2410b6314ec8",
+    "decision_id": "3bf0f660-77a3-4601-ba7f-9fabe0ab2340",
+    "customer_confirmed": true,
+    "created_at": "2026-07-04T11:31:00.453Z"
+  },
+  {
+    "id": "c9a21ceb-dfda-4e2a-b8a2-ad0a68154c02",
+    "decision_id": "28f5717d-5692-44c3-8d7b-21209bda129c",
+    "customer_confirmed": true,
+    "created_at": "2026-06-06T10:55:37.184Z"
+  },
+  {
+    "id": "c5dfb1d2-c559-4c1e-86fc-5d0930ce10a0",
+    "decision_id": "3e3fdac7-090a-4077-83e2-0854e4f7aad2",
+    "customer_confirmed": true,
+    "created_at": "2026-07-04T05:37:31.699Z"
+  },
+  {
+    "id": "02ef5b31-fe83-4751-bcf4-9a42d94ea11d",
+    "decision_id": "b448b184-d0f6-40a5-8005-dde58bbd7b6a",
+    "customer_confirmed": true,
+    "created_at": "2026-05-12T16:11:36.698Z"
+  },
+  {
+    "id": "cf82c8e2-fdf5-4c59-a844-53ba868d5fe4",
+    "decision_id": "a2b9c17d-baf9-4ce7-a103-ce15169c9995",
+    "customer_confirmed": true,
+    "created_at": "2026-04-23T18:07:02.719Z"
+  },
+  {
+    "id": "25284616-942b-4a01-bd01-9799e7441c9a",
+    "decision_id": "329458c8-ec35-43e2-8d4e-9fccb2356799",
+    "customer_confirmed": false,
+    "created_at": "2026-06-13T01:48:37.903Z"
+  },
+  {
+    "id": "3bf91869-bc1c-4a0f-b400-a2898d46a69f",
+    "decision_id": "ad526ff0-55e5-4d7e-8cf4-b5f107292b21",
+    "customer_confirmed": false,
+    "created_at": "2026-06-10T06:50:54.389Z"
+  },
+  {
+    "id": "ed1973f3-762b-40db-aa0d-277cd9cbe7e7",
+    "decision_id": "a0a05495-94fc-453b-82e1-6b67f9a1cfb0",
+    "customer_confirmed": true,
+    "created_at": "2026-06-25T01:38:40.198Z"
+  },
+  {
+    "id": "8f4696f3-55c5-42b5-840b-84bbec8bca67",
+    "decision_id": "3239b023-b84e-458e-8359-5d67838c99c6",
+    "customer_confirmed": false,
+    "created_at": "2026-05-23T01:08:16.571Z"
+  },
+  {
+    "id": "2a87212f-550f-4d41-b767-98ccaf5f6857",
+    "decision_id": "1d629458-1144-4fdb-87a4-0f132bdbc8a6",
+    "customer_confirmed": true,
+    "created_at": "2026-06-21T14:31:58.235Z"
+  },
+  {
+    "id": "c1093f9a-e179-4811-b3a0-361ccd57bafd",
+    "decision_id": "318b7b28-3ef7-4fda-a520-edb975db61f4",
+    "customer_confirmed": false,
+    "created_at": "2026-05-17T17:07:14.892Z"
+  },
+  {
+    "id": "d839050d-1f0a-4657-8389-8e5098a2a56e",
+    "decision_id": "29c5ec4c-68b7-4609-bc5d-0e0c4d5779cc",
+    "customer_confirmed": false,
+    "created_at": "2026-04-24T15:41:27.210Z"
+  },
+  {
+    "id": "fae1ffae-6a1f-4e89-adec-3ce3e269767c",
+    "decision_id": "c5b1f3a2-8b1e-40b4-a865-189d97ce5784",
+    "customer_confirmed": false,
+    "created_at": "2026-07-13T23:31:35.617Z"
+  },
+  {
+    "id": "67589f17-c695-4b49-ab53-1cecb083260f",
+    "decision_id": "44182572-e733-435a-bc42-793dab95237c",
+    "customer_confirmed": true,
+    "created_at": "2026-05-28T06:19:14.272Z"
+  },
+  {
+    "id": "5f01961d-1293-4eef-8c2e-a99d22fa3af1",
+    "decision_id": "6eedd13a-9ba2-4e95-bfaf-7f5c2339b6df",
+    "customer_confirmed": true,
+    "created_at": "2026-06-22T21:00:13.919Z"
+  },
+  {
+    "id": "93856109-fc53-41a1-9778-f4ac8bc76175",
+    "decision_id": "8f0abda0-52b3-4115-8a79-a206365250eb",
+    "customer_confirmed": true,
+    "created_at": "2026-07-03T00:54:36.921Z"
+  },
+  {
+    "id": "239528a5-4340-4330-8e4c-23d8fa08f551",
+    "decision_id": "dbb99caa-6de1-47dd-a6ff-e5d08c9ccf33",
+    "customer_confirmed": false,
+    "created_at": "2026-04-29T11:25:03.257Z"
+  },
+  {
+    "id": "3adef152-80de-4ab2-a0bc-f493f9687336",
+    "decision_id": "abcd84e4-5f8e-4591-be00-b556f8330edf",
+    "customer_confirmed": true,
+    "created_at": "2026-07-07T09:45:19.053Z"
+  },
+  {
+    "id": "e70ebd4a-1903-4fd1-91d3-765f6655d95c",
+    "decision_id": "4eb40198-63c2-4b52-b0c8-ffdadf41859f",
+    "customer_confirmed": false,
+    "created_at": "2026-06-14T23:46:45.451Z"
+  },
+  {
+    "id": "7fc26e03-ae69-4257-ad3c-dfbcace1601f",
+    "decision_id": "008dba3c-6e42-4acc-9cd8-8ba1a4154ee2",
+    "customer_confirmed": false,
+    "created_at": "2026-05-11T15:19:05.221Z"
+  },
+  {
+    "id": "7d76f9ad-6243-4e46-8aa1-2a4708d0e0b0",
+    "decision_id": "a0cf519e-c380-4bc3-b19c-554151c953db",
+    "customer_confirmed": true,
+    "created_at": "2026-05-26T09:54:00.580Z"
+  },
+  {
+    "id": "1b1177dc-af7a-4941-977c-0f79b7fa3923",
+    "decision_id": "9104d86d-27b3-4f14-9ed2-db8fa8ce37e8",
+    "customer_confirmed": true,
+    "created_at": "2026-07-01T09:20:44.661Z"
+  },
+  {
+    "id": "42cd0129-d85b-4e70-bf79-73a2a0a20901",
+    "decision_id": "19d8c545-4e30-4ceb-bcad-7dc4b343dd38",
+    "customer_confirmed": true,
+    "created_at": "2026-06-03T18:34:22.886Z"
+  },
+  {
+    "id": "a8964b6a-4f8f-42ee-9aad-8200c3386523",
+    "decision_id": "88685798-f3ce-4c36-accd-119f554ae81e",
+    "customer_confirmed": true,
+    "created_at": "2026-07-13T15:31:58.533Z"
+  },
+  {
+    "id": "85e0561b-0951-4569-ac8e-59402edbdad4",
+    "decision_id": "7ddab723-83dd-4417-8452-a354c659f02d",
+    "customer_confirmed": false,
+    "created_at": "2026-06-21T11:09:40.707Z"
+  },
+  {
+    "id": "8147788b-69a9-4d36-83d1-4e48888757fa",
+    "decision_id": "6fe080e3-3bf5-48fb-9154-0885700e2194",
+    "customer_confirmed": true,
+    "created_at": "2026-06-13T22:18:09.128Z"
+  },
+  {
+    "id": "697db861-8684-470d-9d06-31c56b6b67ca",
+    "decision_id": "aac0800e-e2ed-4940-b883-9056dc65fbec",
+    "customer_confirmed": true,
+    "created_at": "2026-05-17T22:26:40.848Z"
+  },
+  {
+    "id": "60437c26-bfab-464e-b637-dd74047e00d5",
+    "decision_id": "af75f515-c3a2-45a6-9de0-646540beb35e",
+    "customer_confirmed": true,
+    "created_at": "2026-05-30T01:03:44.620Z"
+  },
+  {
+    "id": "8c3edfe8-7dfa-49c6-9f91-945513e540e3",
+    "decision_id": "4f85e769-ed24-4ac2-9f43-866993599987",
+    "customer_confirmed": true,
+    "created_at": "2026-07-07T05:46:36.202Z"
+  },
+  {
+    "id": "6b11303a-3e3d-44f3-b859-e71d6eced7b6",
+    "decision_id": "985d1357-fdbb-4643-853b-1f2ffd6fd19b",
+    "customer_confirmed": true,
+    "created_at": "2026-06-06T01:22:53.874Z"
+  },
+  {
+    "id": "e2ede687-ef72-48e3-aaa9-6139a4a723ea",
+    "decision_id": "3e427c46-a1eb-4af7-a5a2-96526864ad2d",
+    "customer_confirmed": true,
+    "created_at": "2026-06-05T16:37:31.117Z"
+  },
+  {
+    "id": "032ccae6-01cd-404b-a4cf-dcc2de4d9eef",
+    "decision_id": "b93c1db0-621c-4f66-bd4a-a352c721ab55",
+    "customer_confirmed": true,
+    "created_at": "2026-05-29T02:30:21.941Z"
+  },
+  {
+    "id": "f6f4517b-bd56-4849-8f54-9f2685a350b6",
+    "decision_id": "ec468c0f-6f75-4ffa-9bea-a125cabc1726",
+    "customer_confirmed": true,
+    "created_at": "2026-06-17T07:19:31.496Z"
+  },
+  {
+    "id": "f80be3ce-32be-4323-8eb8-7b98815e2003",
+    "decision_id": "f651a959-9835-4d34-a4e8-fcd61c5f865f",
+    "customer_confirmed": false,
+    "created_at": "2026-06-15T15:48:47.152Z"
+  },
+  {
+    "id": "20fe22d0-8703-4b76-a7c1-686ed7f605a3",
+    "decision_id": "0254f3d4-0dda-49dd-ae6f-a027ec8c5b9b",
+    "customer_confirmed": true,
+    "created_at": "2026-05-23T12:14:10.967Z"
+  },
+  {
+    "id": "3e511808-db81-46c7-ad87-f7679c08ada1",
+    "decision_id": "ec134458-0ce4-49a8-9ae6-11e5f7b5ca66",
+    "customer_confirmed": true,
+    "created_at": "2026-04-21T22:56:08.784Z"
+  }
+]

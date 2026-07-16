@@ -1,0 +1,3302 @@
+[
+  {
+    "user_id": "usr_001",
+    "full_name": "Emma Watson (1)",
+    "email": "emma.watson@finspark-bank.com",
+    "phone": "+1 555-444-3894",
+    "age": 43,
+    "city": "Delhi",
+    "country": "India",
+    "preferred_language": "en",
+    "account_type": "Wealth Management",
+    "device_id": "dev_macbook_pro_16",
+    "usual_location": "Delhi, India",
+    "usual_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1991,
+    "existing_beneficiaries": [
+      "bene_internal_101",
+      "bene_external_201",
+      "bene_merchant_301"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2024-06-24",
+    "last_login": "2026-07-16T02:53:07.645Z",
+    "account_balance": 102309
+  },
+  {
+    "user_id": "usr_002",
+    "full_name": "David Miller (2)",
+    "email": "david.miller@finspark-bank.com",
+    "phone": "+1 555-713-8137",
+    "age": 50,
+    "city": "Bengaluru",
+    "country": "India",
+    "preferred_language": "en",
+    "account_type": "Corporate Partner",
+    "device_id": "dev_pixel_8",
+    "usual_location": "Bengaluru, India",
+    "usual_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1377,
+    "existing_beneficiaries": [
+      "bene_internal_102",
+      "bene_external_202",
+      "bene_merchant_302"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2022-09-20",
+    "last_login": "2026-07-16T02:47:37.178Z",
+    "account_balance": 14311
+  },
+  {
+    "user_id": "usr_003",
+    "full_name": "Sophia Dubois (3)",
+    "email": "sophia.dubois@finspark-bank.com",
+    "phone": "+1 555-830-9391",
+    "age": 67,
+    "city": "Chennai",
+    "country": "India",
+    "preferred_language": "en",
+    "account_type": "HNW Client",
+    "device_id": "dev_thinkpad_t14",
+    "usual_location": "Chennai, India",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1367,
+    "existing_beneficiaries": [
+      "bene_internal_103",
+      "bene_external_203",
+      "bene_merchant_303"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2024-03-20",
+    "last_login": "2026-07-15T11:29:06.451Z",
+    "account_balance": 154997
+  },
+  {
+    "user_id": "usr_004",
+    "full_name": "James Wilson (4)",
+    "email": "james.wilson@finspark-bank.com",
+    "phone": "+1 555-909-6989",
+    "age": 65,
+    "city": "London",
+    "country": "UK",
+    "preferred_language": "en",
+    "account_type": "Retail",
+    "device_id": "dev_samsung_s24",
+    "usual_location": "London, UK",
+    "usual_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1215,
+    "existing_beneficiaries": [
+      "bene_internal_104",
+      "bene_external_204",
+      "bene_merchant_304"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2024-01-24",
+    "last_login": "2026-07-14T13:58:16.353Z",
+    "account_balance": 132827
+  },
+  {
+    "user_id": "usr_005",
+    "full_name": "Olivia Jones (5)",
+    "email": "olivia.jones@finspark-bank.com",
+    "phone": "+1 555-549-4412",
+    "age": 29,
+    "city": "New York",
+    "country": "USA",
+    "preferred_language": "en",
+    "account_type": "Wealth Management",
+    "device_id": "dev_ipad_air",
+    "usual_location": "New York, USA",
+    "usual_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1320,
+    "existing_beneficiaries": [
+      "bene_internal_105",
+      "bene_external_205",
+      "bene_merchant_305"
+    ],
+    "risk_profile": "High",
+    "customer_since": "2022-11-07",
+    "last_login": "2026-07-14T08:37:04.546Z",
+    "account_balance": 69131
+  },
+  {
+    "user_id": "usr_006",
+    "full_name": "Michael Brown (6)",
+    "email": "michael.brown@finspark-bank.com",
+    "phone": "+1 555-603-2319",
+    "age": 46,
+    "city": "Paris",
+    "country": "France",
+    "preferred_language": "en",
+    "account_type": "Corporate Partner",
+    "device_id": "dev_iphone_15",
+    "usual_location": "Paris, France",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1028,
+    "existing_beneficiaries": [
+      "bene_internal_106",
+      "bene_external_206",
+      "bene_merchant_306"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2022-09-01",
+    "last_login": "2026-07-16T07:37:33.008Z",
+    "account_balance": 78096
+  },
+  {
+    "user_id": "usr_007",
+    "full_name": "Emily Taylor (7)",
+    "email": "emily.taylor@finspark-bank.com",
+    "phone": "+1 555-394-1637",
+    "age": 44,
+    "city": "Tokyo",
+    "country": "Japan",
+    "preferred_language": "en",
+    "account_type": "HNW Client",
+    "device_id": "dev_macbook_pro_16",
+    "usual_location": "Tokyo, Japan",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "average_transaction": 391,
+    "existing_beneficiaries": [
+      "bene_internal_107",
+      "bene_external_207",
+      "bene_merchant_307"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2025-05-08",
+    "last_login": "2026-07-15T02:50:55.872Z",
+    "account_balance": 61413
+  },
+  {
+    "user_id": "usr_008",
+    "full_name": "Daniel Davies (8)",
+    "email": "daniel.davies@finspark-bank.com",
+    "phone": "+1 555-134-6969",
+    "age": 47,
+    "city": "Sydney",
+    "country": "Australia",
+    "preferred_language": "en",
+    "account_type": "Retail",
+    "device_id": "dev_pixel_8",
+    "usual_location": "Sydney, Australia",
+    "usual_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1428,
+    "existing_beneficiaries": [
+      "bene_internal_108",
+      "bene_external_208",
+      "bene_merchant_308"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2023-02-01",
+    "last_login": "2026-07-14T14:24:07.742Z",
+    "account_balance": 79137
+  },
+  {
+    "user_id": "usr_009",
+    "full_name": "Kavya Reddy (9)",
+    "email": "kavya.reddy@finspark-bank.com",
+    "phone": "+91 9885791712",
+    "age": 48,
+    "city": "Berlin",
+    "country": "Germany",
+    "preferred_language": "ta",
+    "account_type": "Wealth Management",
+    "device_id": "dev_thinkpad_t14",
+    "usual_location": "Berlin, Germany",
+    "usual_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "average_transaction": 388,
+    "existing_beneficiaries": [
+      "bene_internal_109",
+      "bene_external_209",
+      "bene_merchant_309"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2023-02-04",
+    "last_login": "2026-07-16T02:42:22.263Z",
+    "account_balance": 50423
+  },
+  {
+    "user_id": "usr_010",
+    "full_name": "Hans Schmidt (10)",
+    "email": "hans.schmidt@finspark-bank.com",
+    "phone": "+1 555-768-2300",
+    "age": 71,
+    "city": "Mumbai",
+    "country": "India",
+    "preferred_language": "en",
+    "account_type": "Corporate Partner",
+    "device_id": "dev_samsung_s24",
+    "usual_location": "Mumbai, India",
+    "usual_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1974,
+    "existing_beneficiaries": [
+      "bene_internal_110",
+      "bene_external_210",
+      "bene_merchant_310"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2025-02-14",
+    "last_login": "2026-07-15T23:53:59.243Z",
+    "account_balance": 12250
+  },
+  {
+    "user_id": "usr_011",
+    "full_name": "Priyanka Bose (11)",
+    "email": "priyanka.bose@finspark-bank.com",
+    "phone": "+91 9826912411",
+    "age": 31,
+    "city": "Delhi",
+    "country": "India",
+    "preferred_language": "ta",
+    "account_type": "HNW Client",
+    "device_id": "dev_ipad_air",
+    "usual_location": "Delhi, India",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "average_transaction": 614,
+    "existing_beneficiaries": [
+      "bene_internal_111",
+      "bene_external_211",
+      "bene_merchant_311"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2022-09-04",
+    "last_login": "2026-07-16T02:54:53.753Z",
+    "account_balance": 74308
+  },
+  {
+    "user_id": "usr_012",
+    "full_name": "Vikram Joshi (12)",
+    "email": "vikram.joshi@finspark-bank.com",
+    "phone": "+91 9830442570",
+    "age": 30,
+    "city": "Bengaluru",
+    "country": "India",
+    "preferred_language": "hi",
+    "account_type": "Retail",
+    "device_id": "dev_iphone_15",
+    "usual_location": "Bengaluru, India",
+    "usual_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 487,
+    "existing_beneficiaries": [
+      "bene_internal_112",
+      "bene_external_212",
+      "bene_merchant_312"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2022-11-16",
+    "last_login": "2026-07-15T01:10:46.857Z",
+    "account_balance": 49619
+  },
+  {
+    "user_id": "usr_013",
+    "full_name": "Kenji Sato (13)",
+    "email": "kenji.sato@finspark-bank.com",
+    "phone": "+1 555-514-1042",
+    "age": 47,
+    "city": "Chennai",
+    "country": "India",
+    "preferred_language": "en",
+    "account_type": "Wealth Management",
+    "device_id": "dev_macbook_pro_16",
+    "usual_location": "Chennai, India",
+    "usual_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "average_transaction": 752,
+    "existing_beneficiaries": [
+      "bene_internal_113",
+      "bene_external_213",
+      "bene_merchant_313"
+    ],
+    "risk_profile": "High",
+    "customer_since": "2024-10-25",
+    "last_login": "2026-07-14T17:27:19.150Z",
+    "account_balance": 101319
+  },
+  {
+    "user_id": "usr_014",
+    "full_name": "Alex Garcia (14)",
+    "email": "alex.garcia@finspark-bank.com",
+    "phone": "+1 555-524-1410",
+    "age": 33,
+    "city": "London",
+    "country": "UK",
+    "preferred_language": "en",
+    "account_type": "Corporate Partner",
+    "device_id": "dev_pixel_8",
+    "usual_location": "London, UK",
+    "usual_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1500,
+    "existing_beneficiaries": [
+      "bene_internal_114",
+      "bene_external_214",
+      "bene_merchant_314"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2023-07-08",
+    "last_login": "2026-07-14T09:51:42.038Z",
+    "account_balance": 86638
+  },
+  {
+    "user_id": "usr_015",
+    "full_name": "Neha Deshmukh (15)",
+    "email": "neha.deshmukh@finspark-bank.com",
+    "phone": "+91 9871211019",
+    "age": 59,
+    "city": "New York",
+    "country": "USA",
+    "preferred_language": "ta",
+    "account_type": "HNW Client",
+    "device_id": "dev_thinkpad_t14",
+    "usual_location": "New York, USA",
+    "usual_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "average_transaction": 341,
+    "existing_beneficiaries": [
+      "bene_internal_115",
+      "bene_external_215",
+      "bene_merchant_315"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2024-04-14",
+    "last_login": "2026-07-15T04:50:12.767Z",
+    "account_balance": 39385
+  },
+  {
+    "user_id": "usr_016",
+    "full_name": "Mateo Fernandez (16)",
+    "email": "mateo.fernandez@finspark-bank.com",
+    "phone": "+1 555-527-1346",
+    "age": 36,
+    "city": "Paris",
+    "country": "France",
+    "preferred_language": "en",
+    "account_type": "Retail",
+    "device_id": "dev_samsung_s24",
+    "usual_location": "Paris, France",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 359,
+    "existing_beneficiaries": [
+      "bene_internal_116",
+      "bene_external_216",
+      "bene_merchant_316"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2025-01-14",
+    "last_login": "2026-07-16T03:31:42.183Z",
+    "account_balance": 151167
+  },
+  {
+    "user_id": "usr_017",
+    "full_name": "Lucas Silva (17)",
+    "email": "lucas.silva@finspark-bank.com",
+    "phone": "+1 555-630-6102",
+    "age": 30,
+    "city": "Tokyo",
+    "country": "Japan",
+    "preferred_language": "en",
+    "account_type": "Wealth Management",
+    "device_id": "dev_ipad_air",
+    "usual_location": "Tokyo, Japan",
+    "usual_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1686,
+    "existing_beneficiaries": [
+      "bene_internal_117",
+      "bene_external_217",
+      "bene_merchant_317"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2025-02-15",
+    "last_login": "2026-07-16T05:01:05.354Z",
+    "account_balance": 85225
+  },
+  {
+    "user_id": "usr_018",
+    "full_name": "Rudra Pandey (18)",
+    "email": "rudra.pandey@finspark-bank.com",
+    "phone": "+91 9828612317",
+    "age": 39,
+    "city": "Sydney",
+    "country": "Australia",
+    "preferred_language": "hi",
+    "account_type": "Corporate Partner",
+    "device_id": "dev_iphone_15",
+    "usual_location": "Sydney, Australia",
+    "usual_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1400,
+    "existing_beneficiaries": [
+      "bene_internal_118",
+      "bene_external_218",
+      "bene_merchant_318"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2024-11-03",
+    "last_login": "2026-07-15T13:31:51.668Z",
+    "account_balance": 90126
+  },
+  {
+    "user_id": "usr_019",
+    "full_name": "Zoe Wright (19)",
+    "email": "zoe.wright@finspark-bank.com",
+    "phone": "+1 555-390-5247",
+    "age": 40,
+    "city": "Berlin",
+    "country": "Germany",
+    "preferred_language": "en",
+    "account_type": "HNW Client",
+    "device_id": "dev_macbook_pro_16",
+    "usual_location": "Berlin, Germany",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "average_transaction": 933,
+    "existing_beneficiaries": [
+      "bene_internal_119",
+      "bene_external_219",
+      "bene_merchant_319"
+    ],
+    "risk_profile": "High",
+    "customer_since": "2023-06-14",
+    "last_login": "2026-07-16T05:24:28.257Z",
+    "account_balance": 35110
+  },
+  {
+    "user_id": "usr_020",
+    "full_name": "Aarav Mehta (20)",
+    "email": "aarav.mehta@finspark-bank.com",
+    "phone": "+91 9884535275",
+    "age": 35,
+    "city": "Mumbai",
+    "country": "India",
+    "preferred_language": "ta",
+    "account_type": "Retail",
+    "device_id": "dev_pixel_8",
+    "usual_location": "Mumbai, India",
+    "usual_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1303,
+    "existing_beneficiaries": [
+      "bene_internal_120",
+      "bene_external_220",
+      "bene_merchant_320"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2023-09-08",
+    "last_login": "2026-07-15T08:54:37.258Z",
+    "account_balance": 99265
+  },
+  {
+    "user_id": "usr_021",
+    "full_name": "Emma Watson (21)",
+    "email": "emma.watson@finspark-bank.com",
+    "phone": "+1 555-180-3118",
+    "age": 39,
+    "city": "Delhi",
+    "country": "India",
+    "preferred_language": "en",
+    "account_type": "Wealth Management",
+    "device_id": "dev_thinkpad_t14",
+    "usual_location": "Delhi, India",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "average_transaction": 211,
+    "existing_beneficiaries": [
+      "bene_internal_121",
+      "bene_external_221",
+      "bene_merchant_321"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2024-05-23",
+    "last_login": "2026-07-16T08:00:13.042Z",
+    "account_balance": 75075
+  },
+  {
+    "user_id": "usr_022",
+    "full_name": "David Miller (22)",
+    "email": "david.miller@finspark-bank.com",
+    "phone": "+1 555-272-1008",
+    "age": 76,
+    "city": "Bengaluru",
+    "country": "India",
+    "preferred_language": "en",
+    "account_type": "Corporate Partner",
+    "device_id": "dev_samsung_s24",
+    "usual_location": "Bengaluru, India",
+    "usual_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1369,
+    "existing_beneficiaries": [
+      "bene_internal_122",
+      "bene_external_222",
+      "bene_merchant_322"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2024-04-10",
+    "last_login": "2026-07-15T16:58:12.635Z",
+    "account_balance": 46021
+  },
+  {
+    "user_id": "usr_023",
+    "full_name": "Diya Patel (23)",
+    "email": "diya.patel@finspark-bank.com",
+    "phone": "+91 9833102591",
+    "age": 70,
+    "city": "Chennai",
+    "country": "India",
+    "preferred_language": "hi",
+    "account_type": "HNW Client",
+    "device_id": "dev_ipad_air",
+    "usual_location": "Chennai, India",
+    "usual_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "average_transaction": 685,
+    "existing_beneficiaries": [
+      "bene_internal_123",
+      "bene_external_223",
+      "bene_merchant_323"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2024-06-19",
+    "last_login": "2026-07-16T02:46:00.264Z",
+    "account_balance": 139956
+  },
+  {
+    "user_id": "usr_024",
+    "full_name": "James Wilson (24)",
+    "email": "james.wilson@finspark-bank.com",
+    "phone": "+1 555-254-2893",
+    "age": 72,
+    "city": "London",
+    "country": "UK",
+    "preferred_language": "en",
+    "account_type": "Retail",
+    "device_id": "dev_iphone_15",
+    "usual_location": "London, UK",
+    "usual_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "average_transaction": 242,
+    "existing_beneficiaries": [
+      "bene_internal_124",
+      "bene_external_224",
+      "bene_merchant_324"
+    ],
+    "risk_profile": "High",
+    "customer_since": "2023-10-11",
+    "last_login": "2026-07-16T05:00:11.824Z",
+    "account_balance": 10031
+  },
+  {
+    "user_id": "usr_025",
+    "full_name": "Olivia Jones (25)",
+    "email": "olivia.jones@finspark-bank.com",
+    "phone": "+1 555-615-5619",
+    "age": 63,
+    "city": "New York",
+    "country": "USA",
+    "preferred_language": "en",
+    "account_type": "Wealth Management",
+    "device_id": "dev_macbook_pro_16",
+    "usual_location": "New York, USA",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1380,
+    "existing_beneficiaries": [
+      "bene_internal_125",
+      "bene_external_225",
+      "bene_merchant_325"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2024-09-01",
+    "last_login": "2026-07-15T21:56:47.261Z",
+    "account_balance": 84118
+  },
+  {
+    "user_id": "usr_026",
+    "full_name": "Michael Brown (26)",
+    "email": "michael.brown@finspark-bank.com",
+    "phone": "+1 555-508-7209",
+    "age": 41,
+    "city": "Paris",
+    "country": "France",
+    "preferred_language": "en",
+    "account_type": "Corporate Partner",
+    "device_id": "dev_pixel_8",
+    "usual_location": "Paris, France",
+    "usual_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1986,
+    "existing_beneficiaries": [
+      "bene_internal_126",
+      "bene_external_226",
+      "bene_merchant_326"
+    ],
+    "risk_profile": "High",
+    "customer_since": "2024-08-10",
+    "last_login": "2026-07-15T21:43:26.590Z",
+    "account_balance": 78921
+  },
+  {
+    "user_id": "usr_027",
+    "full_name": "Emily Taylor (27)",
+    "email": "emily.taylor@finspark-bank.com",
+    "phone": "+1 555-821-1910",
+    "age": 40,
+    "city": "Tokyo",
+    "country": "Japan",
+    "preferred_language": "en",
+    "account_type": "HNW Client",
+    "device_id": "dev_thinkpad_t14",
+    "usual_location": "Tokyo, Japan",
+    "usual_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "average_transaction": 430,
+    "existing_beneficiaries": [
+      "bene_internal_127",
+      "bene_external_227",
+      "bene_merchant_327"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2024-04-23",
+    "last_login": "2026-07-14T11:41:27.104Z",
+    "account_balance": 19571
+  },
+  {
+    "user_id": "usr_028",
+    "full_name": "Daniel Davies (28)",
+    "email": "daniel.davies@finspark-bank.com",
+    "phone": "+1 555-199-9427",
+    "age": 69,
+    "city": "Sydney",
+    "country": "Australia",
+    "preferred_language": "en",
+    "account_type": "Retail",
+    "device_id": "dev_samsung_s24",
+    "usual_location": "Sydney, Australia",
+    "usual_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1096,
+    "existing_beneficiaries": [
+      "bene_internal_128",
+      "bene_external_228",
+      "bene_merchant_328"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2023-08-06",
+    "last_login": "2026-07-14T10:04:37.125Z",
+    "account_balance": 17621
+  },
+  {
+    "user_id": "usr_029",
+    "full_name": "Kavya Reddy (29)",
+    "email": "kavya.reddy@finspark-bank.com",
+    "phone": "+91 9860112417",
+    "age": 59,
+    "city": "Berlin",
+    "country": "Germany",
+    "preferred_language": "ta",
+    "account_type": "Wealth Management",
+    "device_id": "dev_ipad_air",
+    "usual_location": "Berlin, Germany",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1679,
+    "existing_beneficiaries": [
+      "bene_internal_129",
+      "bene_external_229",
+      "bene_merchant_329"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2024-12-19",
+    "last_login": "2026-07-15T22:05:08.773Z",
+    "account_balance": 96511
+  },
+  {
+    "user_id": "usr_030",
+    "full_name": "Hans Schmidt (30)",
+    "email": "hans.schmidt@finspark-bank.com",
+    "phone": "+1 555-232-5439",
+    "age": 72,
+    "city": "Mumbai",
+    "country": "India",
+    "preferred_language": "en",
+    "account_type": "Corporate Partner",
+    "device_id": "dev_iphone_15",
+    "usual_location": "Mumbai, India",
+    "usual_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 746,
+    "existing_beneficiaries": [
+      "bene_internal_130",
+      "bene_external_230",
+      "bene_merchant_330"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2023-01-20",
+    "last_login": "2026-07-15T10:22:36.227Z",
+    "account_balance": 109567
+  },
+  {
+    "user_id": "usr_031",
+    "full_name": "Amelie Laurent (31)",
+    "email": "amelie.laurent@finspark-bank.com",
+    "phone": "+1 555-873-3560",
+    "age": 23,
+    "city": "Delhi",
+    "country": "India",
+    "preferred_language": "en",
+    "account_type": "HNW Client",
+    "device_id": "dev_macbook_pro_16",
+    "usual_location": "Delhi, India",
+    "usual_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1164,
+    "existing_beneficiaries": [
+      "bene_internal_131",
+      "bene_external_231",
+      "bene_merchant_331"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2024-02-27",
+    "last_login": "2026-07-15T11:08:58.777Z",
+    "account_balance": 148623
+  },
+  {
+    "user_id": "usr_032",
+    "full_name": "Vikram Joshi (32)",
+    "email": "vikram.joshi@finspark-bank.com",
+    "phone": "+91 9853429221",
+    "age": 57,
+    "city": "Bengaluru",
+    "country": "India",
+    "preferred_language": "ta",
+    "account_type": "Retail",
+    "device_id": "dev_pixel_8",
+    "usual_location": "Bengaluru, India",
+    "usual_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1597,
+    "existing_beneficiaries": [
+      "bene_internal_132",
+      "bene_external_232",
+      "bene_merchant_332"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2023-08-09",
+    "last_login": "2026-07-15T01:23:06.080Z",
+    "account_balance": 144102
+  },
+  {
+    "user_id": "usr_033",
+    "full_name": "Kenji Sato (33)",
+    "email": "kenji.sato@finspark-bank.com",
+    "phone": "+1 555-444-9015",
+    "age": 68,
+    "city": "Chennai",
+    "country": "India",
+    "preferred_language": "en",
+    "account_type": "Wealth Management",
+    "device_id": "dev_thinkpad_t14",
+    "usual_location": "Chennai, India",
+    "usual_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1856,
+    "existing_beneficiaries": [
+      "bene_internal_133",
+      "bene_external_233",
+      "bene_merchant_333"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2023-06-30",
+    "last_login": "2026-07-16T01:01:35.701Z",
+    "account_balance": 40629
+  },
+  {
+    "user_id": "usr_034",
+    "full_name": "Aditya Roy (34)",
+    "email": "aditya.roy@finspark-bank.com",
+    "phone": "+91 9832962712",
+    "age": 67,
+    "city": "London",
+    "country": "UK",
+    "preferred_language": "ta",
+    "account_type": "Corporate Partner",
+    "device_id": "dev_samsung_s24",
+    "usual_location": "London, UK",
+    "usual_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 722,
+    "existing_beneficiaries": [
+      "bene_internal_134",
+      "bene_external_234",
+      "bene_merchant_334"
+    ],
+    "risk_profile": "High",
+    "customer_since": "2022-08-02",
+    "last_login": "2026-07-16T01:36:57.597Z",
+    "account_balance": 79148
+  },
+  {
+    "user_id": "usr_035",
+    "full_name": "Neha Deshmukh (35)",
+    "email": "neha.deshmukh@finspark-bank.com",
+    "phone": "+91 9895221069",
+    "age": 36,
+    "city": "New York",
+    "country": "USA",
+    "preferred_language": "hi",
+    "account_type": "HNW Client",
+    "device_id": "dev_ipad_air",
+    "usual_location": "New York, USA",
+    "usual_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "average_transaction": 297,
+    "existing_beneficiaries": [
+      "bene_internal_135",
+      "bene_external_235",
+      "bene_merchant_335"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2023-10-04",
+    "last_login": "2026-07-16T00:22:14.226Z",
+    "account_balance": 23455
+  },
+  {
+    "user_id": "usr_036",
+    "full_name": "Mateo Fernandez (36)",
+    "email": "mateo.fernandez@finspark-bank.com",
+    "phone": "+1 555-388-9635",
+    "age": 54,
+    "city": "Paris",
+    "country": "France",
+    "preferred_language": "en",
+    "account_type": "Retail",
+    "device_id": "dev_iphone_15",
+    "usual_location": "Paris, France",
+    "usual_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 516,
+    "existing_beneficiaries": [
+      "bene_internal_136",
+      "bene_external_236",
+      "bene_merchant_336"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2025-05-24",
+    "last_login": "2026-07-14T13:34:16.051Z",
+    "account_balance": 5762
+  },
+  {
+    "user_id": "usr_037",
+    "full_name": "Lucas Silva (37)",
+    "email": "lucas.silva@finspark-bank.com",
+    "phone": "+1 555-105-4503",
+    "age": 38,
+    "city": "Tokyo",
+    "country": "Japan",
+    "preferred_language": "en",
+    "account_type": "Wealth Management",
+    "device_id": "dev_macbook_pro_16",
+    "usual_location": "Tokyo, Japan",
+    "usual_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1329,
+    "existing_beneficiaries": [
+      "bene_internal_137",
+      "bene_external_237",
+      "bene_merchant_337"
+    ],
+    "risk_profile": "High",
+    "customer_since": "2024-01-24",
+    "last_login": "2026-07-14T15:27:13.152Z",
+    "account_balance": 146723
+  },
+  {
+    "user_id": "usr_038",
+    "full_name": "Rudra Pandey (38)",
+    "email": "rudra.pandey@finspark-bank.com",
+    "phone": "+91 9870003278",
+    "age": 73,
+    "city": "Sydney",
+    "country": "Australia",
+    "preferred_language": "hi",
+    "account_type": "Corporate Partner",
+    "device_id": "dev_pixel_8",
+    "usual_location": "Sydney, Australia",
+    "usual_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1272,
+    "existing_beneficiaries": [
+      "bene_internal_138",
+      "bene_external_238",
+      "bene_merchant_338"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2024-09-06",
+    "last_login": "2026-07-15T06:05:48.561Z",
+    "account_balance": 82100
+  },
+  {
+    "user_id": "usr_039",
+    "full_name": "Sanjana Malhotra (39)",
+    "email": "sanjana.malhotra@finspark-bank.com",
+    "phone": "+91 9880072770",
+    "age": 36,
+    "city": "Berlin",
+    "country": "Germany",
+    "preferred_language": "hi",
+    "account_type": "HNW Client",
+    "device_id": "dev_thinkpad_t14",
+    "usual_location": "Berlin, Germany",
+    "usual_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 2036,
+    "existing_beneficiaries": [
+      "bene_internal_139",
+      "bene_external_239",
+      "bene_merchant_339"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2023-02-03",
+    "last_login": "2026-07-14T14:55:58.450Z",
+    "account_balance": 93720
+  },
+  {
+    "user_id": "usr_040",
+    "full_name": "Aarav Mehta (40)",
+    "email": "aarav.mehta@finspark-bank.com",
+    "phone": "+91 9880943586",
+    "age": 45,
+    "city": "Mumbai",
+    "country": "India",
+    "preferred_language": "ta",
+    "account_type": "Retail",
+    "device_id": "dev_samsung_s24",
+    "usual_location": "Mumbai, India",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1926,
+    "existing_beneficiaries": [
+      "bene_internal_140",
+      "bene_external_240",
+      "bene_merchant_340"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2023-03-04",
+    "last_login": "2026-07-14T11:53:55.496Z",
+    "account_balance": 27920
+  },
+  {
+    "user_id": "usr_041",
+    "full_name": "Emma Watson (41)",
+    "email": "emma.watson@finspark-bank.com",
+    "phone": "+1 555-304-6449",
+    "age": 45,
+    "city": "Delhi",
+    "country": "India",
+    "preferred_language": "en",
+    "account_type": "Wealth Management",
+    "device_id": "dev_ipad_air",
+    "usual_location": "Delhi, India",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1209,
+    "existing_beneficiaries": [
+      "bene_internal_141",
+      "bene_external_241",
+      "bene_merchant_341"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2022-08-04",
+    "last_login": "2026-07-14T14:05:10.597Z",
+    "account_balance": 114879
+  },
+  {
+    "user_id": "usr_042",
+    "full_name": "Rohan Sharma (42)",
+    "email": "rohan.sharma@finspark-bank.com",
+    "phone": "+91 9835297320",
+    "age": 63,
+    "city": "Bengaluru",
+    "country": "India",
+    "preferred_language": "ta",
+    "account_type": "Corporate Partner",
+    "device_id": "dev_iphone_15",
+    "usual_location": "Bengaluru, India",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1376,
+    "existing_beneficiaries": [
+      "bene_internal_142",
+      "bene_external_242",
+      "bene_merchant_342"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2023-08-14",
+    "last_login": "2026-07-15T20:38:27.425Z",
+    "account_balance": 107033
+  },
+  {
+    "user_id": "usr_043",
+    "full_name": "Diya Patel (43)",
+    "email": "diya.patel@finspark-bank.com",
+    "phone": "+91 9851314085",
+    "age": 76,
+    "city": "Chennai",
+    "country": "India",
+    "preferred_language": "hi",
+    "account_type": "HNW Client",
+    "device_id": "dev_macbook_pro_16",
+    "usual_location": "Chennai, India",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1138,
+    "existing_beneficiaries": [
+      "bene_internal_143",
+      "bene_external_243",
+      "bene_merchant_343"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2022-09-24",
+    "last_login": "2026-07-15T05:52:22.715Z",
+    "account_balance": 82506
+  },
+  {
+    "user_id": "usr_044",
+    "full_name": "James Wilson (44)",
+    "email": "james.wilson@finspark-bank.com",
+    "phone": "+1 555-754-5982",
+    "age": 58,
+    "city": "London",
+    "country": "UK",
+    "preferred_language": "en",
+    "account_type": "Retail",
+    "device_id": "dev_pixel_8",
+    "usual_location": "London, UK",
+    "usual_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "average_transaction": 411,
+    "existing_beneficiaries": [
+      "bene_internal_144",
+      "bene_external_244",
+      "bene_merchant_344"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2025-01-29",
+    "last_login": "2026-07-14T17:40:10.451Z",
+    "account_balance": 146357
+  },
+  {
+    "user_id": "usr_045",
+    "full_name": "Olivia Jones (45)",
+    "email": "olivia.jones@finspark-bank.com",
+    "phone": "+1 555-910-9382",
+    "age": 48,
+    "city": "New York",
+    "country": "USA",
+    "preferred_language": "en",
+    "account_type": "Wealth Management",
+    "device_id": "dev_thinkpad_t14",
+    "usual_location": "New York, USA",
+    "usual_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1957,
+    "existing_beneficiaries": [
+      "bene_internal_145",
+      "bene_external_245",
+      "bene_merchant_345"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2022-07-29",
+    "last_login": "2026-07-15T20:43:49.661Z",
+    "account_balance": 99032
+  },
+  {
+    "user_id": "usr_046",
+    "full_name": "Michael Brown (46)",
+    "email": "michael.brown@finspark-bank.com",
+    "phone": "+1 555-873-1607",
+    "age": 31,
+    "city": "Paris",
+    "country": "France",
+    "preferred_language": "en",
+    "account_type": "Corporate Partner",
+    "device_id": "dev_samsung_s24",
+    "usual_location": "Paris, France",
+    "usual_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "average_transaction": 926,
+    "existing_beneficiaries": [
+      "bene_internal_146",
+      "bene_external_246",
+      "bene_merchant_346"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2024-11-21",
+    "last_login": "2026-07-14T14:06:48.338Z",
+    "account_balance": 106206
+  },
+  {
+    "user_id": "usr_047",
+    "full_name": "Sneha Rao (47)",
+    "email": "sneha.rao@finspark-bank.com",
+    "phone": "+91 9884324189",
+    "age": 37,
+    "city": "Tokyo",
+    "country": "Japan",
+    "preferred_language": "hi",
+    "account_type": "HNW Client",
+    "device_id": "dev_ipad_air",
+    "usual_location": "Tokyo, Japan",
+    "usual_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1048,
+    "existing_beneficiaries": [
+      "bene_internal_147",
+      "bene_external_247",
+      "bene_merchant_347"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2024-01-13",
+    "last_login": "2026-07-16T01:36:13.364Z",
+    "account_balance": 121789
+  },
+  {
+    "user_id": "usr_048",
+    "full_name": "Arjun Verma (48)",
+    "email": "arjun.verma@finspark-bank.com",
+    "phone": "+91 9879037774",
+    "age": 62,
+    "city": "Sydney",
+    "country": "Australia",
+    "preferred_language": "hi",
+    "account_type": "Retail",
+    "device_id": "dev_iphone_15",
+    "usual_location": "Sydney, Australia",
+    "usual_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "average_transaction": 783,
+    "existing_beneficiaries": [
+      "bene_internal_148",
+      "bene_external_248",
+      "bene_merchant_348"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2025-05-18",
+    "last_login": "2026-07-14T09:27:39.491Z",
+    "account_balance": 152193
+  },
+  {
+    "user_id": "usr_049",
+    "full_name": "Kavya Reddy (49)",
+    "email": "kavya.reddy@finspark-bank.com",
+    "phone": "+91 9898459228",
+    "age": 39,
+    "city": "Berlin",
+    "country": "Germany",
+    "preferred_language": "ta",
+    "account_type": "Wealth Management",
+    "device_id": "dev_macbook_pro_16",
+    "usual_location": "Berlin, Germany",
+    "usual_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "average_transaction": 497,
+    "existing_beneficiaries": [
+      "bene_internal_149",
+      "bene_external_249",
+      "bene_merchant_349"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2023-11-26",
+    "last_login": "2026-07-14T19:48:33.878Z",
+    "account_balance": 27530
+  },
+  {
+    "user_id": "usr_050",
+    "full_name": "Amit Mishra (50)",
+    "email": "amit.mishra@finspark-bank.com",
+    "phone": "+91 9851068697",
+    "age": 23,
+    "city": "Mumbai",
+    "country": "India",
+    "preferred_language": "hi",
+    "account_type": "Corporate Partner",
+    "device_id": "dev_pixel_8",
+    "usual_location": "Mumbai, India",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "average_transaction": 2077,
+    "existing_beneficiaries": [
+      "bene_internal_150",
+      "bene_external_250",
+      "bene_merchant_350"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2025-01-07",
+    "last_login": "2026-07-14T23:40:31.118Z",
+    "account_balance": 90450
+  },
+  {
+    "user_id": "usr_051",
+    "full_name": "Priyanka Bose (51)",
+    "email": "priyanka.bose@finspark-bank.com",
+    "phone": "+91 9828894203",
+    "age": 28,
+    "city": "Delhi",
+    "country": "India",
+    "preferred_language": "ta",
+    "account_type": "HNW Client",
+    "device_id": "dev_thinkpad_t14",
+    "usual_location": "Delhi, India",
+    "usual_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "average_transaction": 281,
+    "existing_beneficiaries": [
+      "bene_internal_151",
+      "bene_external_251",
+      "bene_merchant_351"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2023-07-03",
+    "last_login": "2026-07-15T15:25:50.124Z",
+    "account_balance": 135005
+  },
+  {
+    "user_id": "usr_052",
+    "full_name": "Yuki Tanaka (52)",
+    "email": "yuki.tanaka@finspark-bank.com",
+    "phone": "+1 555-843-9532",
+    "age": 67,
+    "city": "Bengaluru",
+    "country": "India",
+    "preferred_language": "en",
+    "account_type": "Retail",
+    "device_id": "dev_samsung_s24",
+    "usual_location": "Bengaluru, India",
+    "usual_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "average_transaction": 104,
+    "existing_beneficiaries": [
+      "bene_internal_152",
+      "bene_external_252",
+      "bene_merchant_352"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2024-12-12",
+    "last_login": "2026-07-14T16:00:04.663Z",
+    "account_balance": 6407
+  },
+  {
+    "user_id": "usr_053",
+    "full_name": "Kenji Sato (53)",
+    "email": "kenji.sato@finspark-bank.com",
+    "phone": "+1 555-113-9562",
+    "age": 35,
+    "city": "Chennai",
+    "country": "India",
+    "preferred_language": "en",
+    "account_type": "Wealth Management",
+    "device_id": "dev_ipad_air",
+    "usual_location": "Chennai, India",
+    "usual_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 798,
+    "existing_beneficiaries": [
+      "bene_internal_153",
+      "bene_external_253",
+      "bene_merchant_353"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2024-12-14",
+    "last_login": "2026-07-14T16:21:17.501Z",
+    "account_balance": 21199
+  },
+  {
+    "user_id": "usr_054",
+    "full_name": "Aditya Roy (54)",
+    "email": "aditya.roy@finspark-bank.com",
+    "phone": "+91 9840975181",
+    "age": 31,
+    "city": "London",
+    "country": "UK",
+    "preferred_language": "ta",
+    "account_type": "Corporate Partner",
+    "device_id": "dev_iphone_15",
+    "usual_location": "London, UK",
+    "usual_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "average_transaction": 2050,
+    "existing_beneficiaries": [
+      "bene_internal_154",
+      "bene_external_254",
+      "bene_merchant_354"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2023-09-28",
+    "last_login": "2026-07-15T17:42:09.485Z",
+    "account_balance": 151916
+  },
+  {
+    "user_id": "usr_055",
+    "full_name": "Isabella Rossi (55)",
+    "email": "isabella.rossi@finspark-bank.com",
+    "phone": "+1 555-326-7417",
+    "age": 76,
+    "city": "New York",
+    "country": "USA",
+    "preferred_language": "en",
+    "account_type": "HNW Client",
+    "device_id": "dev_macbook_pro_16",
+    "usual_location": "New York, USA",
+    "usual_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "average_transaction": 617,
+    "existing_beneficiaries": [
+      "bene_internal_155",
+      "bene_external_255",
+      "bene_merchant_355"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2024-05-13",
+    "last_login": "2026-07-14T11:13:05.325Z",
+    "account_balance": 83626
+  },
+  {
+    "user_id": "usr_056",
+    "full_name": "Mateo Fernandez (56)",
+    "email": "mateo.fernandez@finspark-bank.com",
+    "phone": "+1 555-413-7880",
+    "age": 30,
+    "city": "Paris",
+    "country": "France",
+    "preferred_language": "en",
+    "account_type": "Retail",
+    "device_id": "dev_pixel_8",
+    "usual_location": "Paris, France",
+    "usual_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 303,
+    "existing_beneficiaries": [
+      "bene_internal_156",
+      "bene_external_256",
+      "bene_merchant_356"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2023-11-27",
+    "last_login": "2026-07-15T19:51:58.567Z",
+    "account_balance": 131800
+  },
+  {
+    "user_id": "usr_057",
+    "full_name": "Tanvi Hegde (57)",
+    "email": "tanvi.hegde@finspark-bank.com",
+    "phone": "+91 9870344653",
+    "age": 70,
+    "city": "Tokyo",
+    "country": "Japan",
+    "preferred_language": "hi",
+    "account_type": "Wealth Management",
+    "device_id": "dev_thinkpad_t14",
+    "usual_location": "Tokyo, Japan",
+    "usual_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 808,
+    "existing_beneficiaries": [
+      "bene_internal_157",
+      "bene_external_257",
+      "bene_merchant_357"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2023-05-31",
+    "last_login": "2026-07-15T08:36:40.342Z",
+    "account_balance": 74663
+  },
+  {
+    "user_id": "usr_058",
+    "full_name": "Rudra Pandey (58)",
+    "email": "rudra.pandey@finspark-bank.com",
+    "phone": "+91 9822766378",
+    "age": 69,
+    "city": "Sydney",
+    "country": "Australia",
+    "preferred_language": "hi",
+    "account_type": "Corporate Partner",
+    "device_id": "dev_samsung_s24",
+    "usual_location": "Sydney, Australia",
+    "usual_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "average_transaction": 618,
+    "existing_beneficiaries": [
+      "bene_internal_158",
+      "bene_external_258",
+      "bene_merchant_358"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2023-08-28",
+    "last_login": "2026-07-16T03:15:23.695Z",
+    "account_balance": 151329
+  },
+  {
+    "user_id": "usr_059",
+    "full_name": "Sanjana Malhotra (59)",
+    "email": "sanjana.malhotra@finspark-bank.com",
+    "phone": "+91 9848875279",
+    "age": 45,
+    "city": "Berlin",
+    "country": "Germany",
+    "preferred_language": "ta",
+    "account_type": "HNW Client",
+    "device_id": "dev_ipad_air",
+    "usual_location": "Berlin, Germany",
+    "usual_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1842,
+    "existing_beneficiaries": [
+      "bene_internal_159",
+      "bene_external_259",
+      "bene_merchant_359"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2022-09-28",
+    "last_login": "2026-07-15T02:50:36.736Z",
+    "account_balance": 6539
+  },
+  {
+    "user_id": "usr_060",
+    "full_name": "Aarav Mehta (60)",
+    "email": "aarav.mehta@finspark-bank.com",
+    "phone": "+91 9842350898",
+    "age": 67,
+    "city": "Mumbai",
+    "country": "India",
+    "preferred_language": "hi",
+    "account_type": "Retail",
+    "device_id": "dev_iphone_15",
+    "usual_location": "Mumbai, India",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "average_transaction": 2087,
+    "existing_beneficiaries": [
+      "bene_internal_160",
+      "bene_external_260",
+      "bene_merchant_360"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2022-08-27",
+    "last_login": "2026-07-15T18:30:04.847Z",
+    "account_balance": 67226
+  },
+  {
+    "user_id": "usr_061",
+    "full_name": "Emma Watson (61)",
+    "email": "emma.watson@finspark-bank.com",
+    "phone": "+1 555-823-3279",
+    "age": 53,
+    "city": "Delhi",
+    "country": "India",
+    "preferred_language": "en",
+    "account_type": "Wealth Management",
+    "device_id": "dev_macbook_pro_16",
+    "usual_location": "Delhi, India",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1002,
+    "existing_beneficiaries": [
+      "bene_internal_161",
+      "bene_external_261",
+      "bene_merchant_361"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2025-05-16",
+    "last_login": "2026-07-15T08:35:33.488Z",
+    "account_balance": 9530
+  },
+  {
+    "user_id": "usr_062",
+    "full_name": "David Miller (62)",
+    "email": "david.miller@finspark-bank.com",
+    "phone": "+1 555-220-7831",
+    "age": 64,
+    "city": "Bengaluru",
+    "country": "India",
+    "preferred_language": "en",
+    "account_type": "Corporate Partner",
+    "device_id": "dev_pixel_8",
+    "usual_location": "Bengaluru, India",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 851,
+    "existing_beneficiaries": [
+      "bene_internal_162",
+      "bene_external_262",
+      "bene_merchant_362"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2024-01-18",
+    "last_login": "2026-07-15T00:07:46.971Z",
+    "account_balance": 153058
+  },
+  {
+    "user_id": "usr_063",
+    "full_name": "Sophia Dubois (63)",
+    "email": "sophia.dubois@finspark-bank.com",
+    "phone": "+1 555-208-5768",
+    "age": 63,
+    "city": "Chennai",
+    "country": "India",
+    "preferred_language": "en",
+    "account_type": "HNW Client",
+    "device_id": "dev_thinkpad_t14",
+    "usual_location": "Chennai, India",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1286,
+    "existing_beneficiaries": [
+      "bene_internal_163",
+      "bene_external_263",
+      "bene_merchant_363"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2023-01-11",
+    "last_login": "2026-07-14T16:31:04.586Z",
+    "account_balance": 74134
+  },
+  {
+    "user_id": "usr_064",
+    "full_name": "Kabir Nair (64)",
+    "email": "kabir.nair@finspark-bank.com",
+    "phone": "+91 9854753881",
+    "age": 23,
+    "city": "London",
+    "country": "UK",
+    "preferred_language": "hi",
+    "account_type": "Retail",
+    "device_id": "dev_samsung_s24",
+    "usual_location": "London, UK",
+    "usual_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1999,
+    "existing_beneficiaries": [
+      "bene_internal_164",
+      "bene_external_264",
+      "bene_merchant_364"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2025-02-27",
+    "last_login": "2026-07-14T12:23:46.479Z",
+    "account_balance": 74929
+  },
+  {
+    "user_id": "usr_065",
+    "full_name": "Aditi Sen (65)",
+    "email": "aditi.sen@finspark-bank.com",
+    "phone": "+91 9898368465",
+    "age": 44,
+    "city": "New York",
+    "country": "USA",
+    "preferred_language": "hi",
+    "account_type": "Wealth Management",
+    "device_id": "dev_ipad_air",
+    "usual_location": "New York, USA",
+    "usual_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1142,
+    "existing_beneficiaries": [
+      "bene_internal_165",
+      "bene_external_265",
+      "bene_merchant_365"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2024-12-23",
+    "last_login": "2026-07-15T19:16:23.111Z",
+    "account_balance": 114499
+  },
+  {
+    "user_id": "usr_066",
+    "full_name": "Vihaan Gupta (66)",
+    "email": "vihaan.gupta@finspark-bank.com",
+    "phone": "+91 9890158999",
+    "age": 29,
+    "city": "Paris",
+    "country": "France",
+    "preferred_language": "ta",
+    "account_type": "Corporate Partner",
+    "device_id": "dev_iphone_15",
+    "usual_location": "Paris, France",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1337,
+    "existing_beneficiaries": [
+      "bene_internal_166",
+      "bene_external_266",
+      "bene_merchant_366"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2024-05-21",
+    "last_login": "2026-07-15T22:30:36.402Z",
+    "account_balance": 120537
+  },
+  {
+    "user_id": "usr_067",
+    "full_name": "Sneha Rao (67)",
+    "email": "sneha.rao@finspark-bank.com",
+    "phone": "+91 9816619486",
+    "age": 66,
+    "city": "Tokyo",
+    "country": "Japan",
+    "preferred_language": "ta",
+    "account_type": "HNW Client",
+    "device_id": "dev_macbook_pro_16",
+    "usual_location": "Tokyo, Japan",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1202,
+    "existing_beneficiaries": [
+      "bene_internal_167",
+      "bene_external_267",
+      "bene_merchant_367"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2023-12-20",
+    "last_login": "2026-07-14T18:12:33.260Z",
+    "account_balance": 129241
+  },
+  {
+    "user_id": "usr_068",
+    "full_name": "Daniel Davies (68)",
+    "email": "daniel.davies@finspark-bank.com",
+    "phone": "+1 555-278-9073",
+    "age": 46,
+    "city": "Sydney",
+    "country": "Australia",
+    "preferred_language": "en",
+    "account_type": "Retail",
+    "device_id": "dev_pixel_8",
+    "usual_location": "Sydney, Australia",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1712,
+    "existing_beneficiaries": [
+      "bene_internal_168",
+      "bene_external_268",
+      "bene_merchant_368"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2022-11-04",
+    "last_login": "2026-07-15T20:11:56.367Z",
+    "account_balance": 29469
+  },
+  {
+    "user_id": "usr_069",
+    "full_name": "Kavya Reddy (69)",
+    "email": "kavya.reddy@finspark-bank.com",
+    "phone": "+91 9817905528",
+    "age": 28,
+    "city": "Berlin",
+    "country": "Germany",
+    "preferred_language": "ta",
+    "account_type": "Wealth Management",
+    "device_id": "dev_thinkpad_t14",
+    "usual_location": "Berlin, Germany",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1705,
+    "existing_beneficiaries": [
+      "bene_internal_169",
+      "bene_external_269",
+      "bene_merchant_369"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2023-11-15",
+    "last_login": "2026-07-15T19:04:08.577Z",
+    "account_balance": 54054
+  },
+  {
+    "user_id": "usr_070",
+    "full_name": "Amit Mishra (70)",
+    "email": "amit.mishra@finspark-bank.com",
+    "phone": "+91 9895087526",
+    "age": 68,
+    "city": "Mumbai",
+    "country": "India",
+    "preferred_language": "ta",
+    "account_type": "Corporate Partner",
+    "device_id": "dev_samsung_s24",
+    "usual_location": "Mumbai, India",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1901,
+    "existing_beneficiaries": [
+      "bene_internal_170",
+      "bene_external_270",
+      "bene_merchant_370"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2024-03-09",
+    "last_login": "2026-07-15T21:36:42.252Z",
+    "account_balance": 9405
+  },
+  {
+    "user_id": "usr_071",
+    "full_name": "Priyanka Bose (71)",
+    "email": "priyanka.bose@finspark-bank.com",
+    "phone": "+91 9896606287",
+    "age": 69,
+    "city": "Delhi",
+    "country": "India",
+    "preferred_language": "hi",
+    "account_type": "HNW Client",
+    "device_id": "dev_ipad_air",
+    "usual_location": "Delhi, India",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1460,
+    "existing_beneficiaries": [
+      "bene_internal_171",
+      "bene_external_271",
+      "bene_merchant_371"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2025-01-31",
+    "last_login": "2026-07-15T21:47:25.725Z",
+    "account_balance": 41712
+  },
+  {
+    "user_id": "usr_072",
+    "full_name": "Vikram Joshi (72)",
+    "email": "vikram.joshi@finspark-bank.com",
+    "phone": "+91 9868209292",
+    "age": 75,
+    "city": "Bengaluru",
+    "country": "India",
+    "preferred_language": "hi",
+    "account_type": "Retail",
+    "device_id": "dev_iphone_15",
+    "usual_location": "Bengaluru, India",
+    "usual_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "average_transaction": 2053,
+    "existing_beneficiaries": [
+      "bene_internal_172",
+      "bene_external_272",
+      "bene_merchant_372"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2023-09-17",
+    "last_login": "2026-07-15T03:24:33.327Z",
+    "account_balance": 50451
+  },
+  {
+    "user_id": "usr_073",
+    "full_name": "Shruti Pillai (73)",
+    "email": "shruti.pillai@finspark-bank.com",
+    "phone": "+91 9896244785",
+    "age": 23,
+    "city": "Chennai",
+    "country": "India",
+    "preferred_language": "ta",
+    "account_type": "Wealth Management",
+    "device_id": "dev_macbook_pro_16",
+    "usual_location": "Chennai, India",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 988,
+    "existing_beneficiaries": [
+      "bene_internal_173",
+      "bene_external_273",
+      "bene_merchant_373"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2024-01-03",
+    "last_login": "2026-07-16T03:36:06.641Z",
+    "account_balance": 42780
+  },
+  {
+    "user_id": "usr_074",
+    "full_name": "Alex Garcia (74)",
+    "email": "alex.garcia@finspark-bank.com",
+    "phone": "+1 555-173-2957",
+    "age": 58,
+    "city": "London",
+    "country": "UK",
+    "preferred_language": "en",
+    "account_type": "Corporate Partner",
+    "device_id": "dev_pixel_8",
+    "usual_location": "London, UK",
+    "usual_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "average_transaction": 637,
+    "existing_beneficiaries": [
+      "bene_internal_174",
+      "bene_external_274",
+      "bene_merchant_374"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2024-03-05",
+    "last_login": "2026-07-14T12:20:19.422Z",
+    "account_balance": 102115
+  },
+  {
+    "user_id": "usr_075",
+    "full_name": "Neha Deshmukh (75)",
+    "email": "neha.deshmukh@finspark-bank.com",
+    "phone": "+91 9818192840",
+    "age": 52,
+    "city": "New York",
+    "country": "USA",
+    "preferred_language": "hi",
+    "account_type": "HNW Client",
+    "device_id": "dev_thinkpad_t14",
+    "usual_location": "New York, USA",
+    "usual_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1401,
+    "existing_beneficiaries": [
+      "bene_internal_175",
+      "bene_external_275",
+      "bene_merchant_375"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2024-12-05",
+    "last_login": "2026-07-15T09:51:22.056Z",
+    "account_balance": 98111
+  },
+  {
+    "user_id": "usr_076",
+    "full_name": "Yash Kulkarni (76)",
+    "email": "yash.kulkarni@finspark-bank.com",
+    "phone": "+91 9837570839",
+    "age": 24,
+    "city": "Paris",
+    "country": "France",
+    "preferred_language": "hi",
+    "account_type": "Retail",
+    "device_id": "dev_samsung_s24",
+    "usual_location": "Paris, France",
+    "usual_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "average_transaction": 2088,
+    "existing_beneficiaries": [
+      "bene_internal_176",
+      "bene_external_276",
+      "bene_merchant_376"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2024-04-05",
+    "last_login": "2026-07-14T13:18:53.908Z",
+    "account_balance": 135189
+  },
+  {
+    "user_id": "usr_077",
+    "full_name": "Tanvi Hegde (77)",
+    "email": "tanvi.hegde@finspark-bank.com",
+    "phone": "+91 9821999091",
+    "age": 35,
+    "city": "Tokyo",
+    "country": "Japan",
+    "preferred_language": "hi",
+    "account_type": "Wealth Management",
+    "device_id": "dev_ipad_air",
+    "usual_location": "Tokyo, Japan",
+    "usual_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1772,
+    "existing_beneficiaries": [
+      "bene_internal_177",
+      "bene_external_277",
+      "bene_merchant_377"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2023-04-12",
+    "last_login": "2026-07-15T08:44:36.376Z",
+    "account_balance": 133588
+  },
+  {
+    "user_id": "usr_078",
+    "full_name": "Elena Petrova (78)",
+    "email": "elena.petrova@finspark-bank.com",
+    "phone": "+1 555-819-5550",
+    "age": 29,
+    "city": "Sydney",
+    "country": "Australia",
+    "preferred_language": "en",
+    "account_type": "Corporate Partner",
+    "device_id": "dev_iphone_15",
+    "usual_location": "Sydney, Australia",
+    "usual_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1006,
+    "existing_beneficiaries": [
+      "bene_internal_178",
+      "bene_external_278",
+      "bene_merchant_378"
+    ],
+    "risk_profile": "High",
+    "customer_since": "2023-12-06",
+    "last_login": "2026-07-15T14:23:33.940Z",
+    "account_balance": 45870
+  },
+  {
+    "user_id": "usr_079",
+    "full_name": "Sanjana Malhotra (79)",
+    "email": "sanjana.malhotra@finspark-bank.com",
+    "phone": "+91 9861312525",
+    "age": 46,
+    "city": "Berlin",
+    "country": "Germany",
+    "preferred_language": "hi",
+    "account_type": "HNW Client",
+    "device_id": "dev_macbook_pro_16",
+    "usual_location": "Berlin, Germany",
+    "usual_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "average_transaction": 2042,
+    "existing_beneficiaries": [
+      "bene_internal_179",
+      "bene_external_279",
+      "bene_merchant_379"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2025-06-29",
+    "last_login": "2026-07-16T04:07:23.387Z",
+    "account_balance": 57124
+  },
+  {
+    "user_id": "usr_080",
+    "full_name": "John Smith (80)",
+    "email": "john.smith@finspark-bank.com",
+    "phone": "+1 555-838-7078",
+    "age": 50,
+    "city": "Mumbai",
+    "country": "India",
+    "preferred_language": "en",
+    "account_type": "Retail",
+    "device_id": "dev_pixel_8",
+    "usual_location": "Mumbai, India",
+    "usual_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1193,
+    "existing_beneficiaries": [
+      "bene_internal_180",
+      "bene_external_280",
+      "bene_merchant_380"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2022-09-18",
+    "last_login": "2026-07-14T21:33:10.623Z",
+    "account_balance": 45580
+  },
+  {
+    "user_id": "usr_081",
+    "full_name": "Ananya Iyer (81)",
+    "email": "ananya.iyer@finspark-bank.com",
+    "phone": "+91 9889125517",
+    "age": 43,
+    "city": "Delhi",
+    "country": "India",
+    "preferred_language": "hi",
+    "account_type": "Wealth Management",
+    "device_id": "dev_thinkpad_t14",
+    "usual_location": "Delhi, India",
+    "usual_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "average_transaction": 227,
+    "existing_beneficiaries": [
+      "bene_internal_181",
+      "bene_external_281",
+      "bene_merchant_381"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2022-10-03",
+    "last_login": "2026-07-14T08:44:37.970Z",
+    "account_balance": 104213
+  },
+  {
+    "user_id": "usr_082",
+    "full_name": "David Miller (82)",
+    "email": "david.miller@finspark-bank.com",
+    "phone": "+1 555-201-7936",
+    "age": 35,
+    "city": "Bengaluru",
+    "country": "India",
+    "preferred_language": "en",
+    "account_type": "Corporate Partner",
+    "device_id": "dev_samsung_s24",
+    "usual_location": "Bengaluru, India",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "average_transaction": 137,
+    "existing_beneficiaries": [
+      "bene_internal_182",
+      "bene_external_282",
+      "bene_merchant_382"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2024-10-06",
+    "last_login": "2026-07-14T17:08:40.958Z",
+    "account_balance": 63072
+  },
+  {
+    "user_id": "usr_083",
+    "full_name": "Sophia Dubois (83)",
+    "email": "sophia.dubois@finspark-bank.com",
+    "phone": "+1 555-343-6639",
+    "age": 74,
+    "city": "Chennai",
+    "country": "India",
+    "preferred_language": "en",
+    "account_type": "HNW Client",
+    "device_id": "dev_ipad_air",
+    "usual_location": "Chennai, India",
+    "usual_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "average_transaction": 529,
+    "existing_beneficiaries": [
+      "bene_internal_183",
+      "bene_external_283",
+      "bene_merchant_383"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2025-03-26",
+    "last_login": "2026-07-15T15:46:38.351Z",
+    "account_balance": 128707
+  },
+  {
+    "user_id": "usr_084",
+    "full_name": "Kabir Nair (84)",
+    "email": "kabir.nair@finspark-bank.com",
+    "phone": "+91 9864448748",
+    "age": 30,
+    "city": "London",
+    "country": "UK",
+    "preferred_language": "ta",
+    "account_type": "Retail",
+    "device_id": "dev_iphone_15",
+    "usual_location": "London, UK",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1329,
+    "existing_beneficiaries": [
+      "bene_internal_184",
+      "bene_external_284",
+      "bene_merchant_384"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2023-03-10",
+    "last_login": "2026-07-14T12:37:30.814Z",
+    "account_balance": 144627
+  },
+  {
+    "user_id": "usr_085",
+    "full_name": "Aditi Sen (85)",
+    "email": "aditi.sen@finspark-bank.com",
+    "phone": "+91 9887874205",
+    "age": 60,
+    "city": "New York",
+    "country": "USA",
+    "preferred_language": "hi",
+    "account_type": "Wealth Management",
+    "device_id": "dev_macbook_pro_16",
+    "usual_location": "New York, USA",
+    "usual_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "average_transaction": 584,
+    "existing_beneficiaries": [
+      "bene_internal_185",
+      "bene_external_285",
+      "bene_merchant_385"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2023-06-01",
+    "last_login": "2026-07-15T04:42:18.978Z",
+    "account_balance": 100878
+  },
+  {
+    "user_id": "usr_086",
+    "full_name": "Michael Brown (86)",
+    "email": "michael.brown@finspark-bank.com",
+    "phone": "+1 555-187-4884",
+    "age": 37,
+    "city": "Paris",
+    "country": "France",
+    "preferred_language": "en",
+    "account_type": "Corporate Partner",
+    "device_id": "dev_pixel_8",
+    "usual_location": "Paris, France",
+    "usual_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1231,
+    "existing_beneficiaries": [
+      "bene_internal_186",
+      "bene_external_286",
+      "bene_merchant_386"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2025-05-10",
+    "last_login": "2026-07-14T21:23:17.456Z",
+    "account_balance": 121542
+  },
+  {
+    "user_id": "usr_087",
+    "full_name": "Sneha Rao (87)",
+    "email": "sneha.rao@finspark-bank.com",
+    "phone": "+91 9884122053",
+    "age": 64,
+    "city": "Tokyo",
+    "country": "Japan",
+    "preferred_language": "ta",
+    "account_type": "HNW Client",
+    "device_id": "dev_thinkpad_t14",
+    "usual_location": "Tokyo, Japan",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 375,
+    "existing_beneficiaries": [
+      "bene_internal_187",
+      "bene_external_287",
+      "bene_merchant_387"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2024-05-01",
+    "last_login": "2026-07-15T07:29:50.960Z",
+    "account_balance": 116973
+  },
+  {
+    "user_id": "usr_088",
+    "full_name": "Daniel Davies (88)",
+    "email": "daniel.davies@finspark-bank.com",
+    "phone": "+1 555-301-5810",
+    "age": 25,
+    "city": "Sydney",
+    "country": "Australia",
+    "preferred_language": "en",
+    "account_type": "Retail",
+    "device_id": "dev_samsung_s24",
+    "usual_location": "Sydney, Australia",
+    "usual_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "average_transaction": 2043,
+    "existing_beneficiaries": [
+      "bene_internal_188",
+      "bene_external_288",
+      "bene_merchant_388"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2023-06-29",
+    "last_login": "2026-07-15T05:26:39.475Z",
+    "account_balance": 106205
+  },
+  {
+    "user_id": "usr_089",
+    "full_name": "Kavya Reddy (89)",
+    "email": "kavya.reddy@finspark-bank.com",
+    "phone": "+91 9899907588",
+    "age": 63,
+    "city": "Berlin",
+    "country": "Germany",
+    "preferred_language": "hi",
+    "account_type": "Wealth Management",
+    "device_id": "dev_ipad_air",
+    "usual_location": "Berlin, Germany",
+    "usual_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1204,
+    "existing_beneficiaries": [
+      "bene_internal_189",
+      "bene_external_289",
+      "bene_merchant_389"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2023-08-08",
+    "last_login": "2026-07-16T02:37:38.748Z",
+    "account_balance": 57244
+  },
+  {
+    "user_id": "usr_090",
+    "full_name": "Hans Schmidt (90)",
+    "email": "hans.schmidt@finspark-bank.com",
+    "phone": "+1 555-803-6648",
+    "age": 56,
+    "city": "Mumbai",
+    "country": "India",
+    "preferred_language": "en",
+    "account_type": "Corporate Partner",
+    "device_id": "dev_iphone_15",
+    "usual_location": "Mumbai, India",
+    "usual_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "average_transaction": 251,
+    "existing_beneficiaries": [
+      "bene_internal_190",
+      "bene_external_290",
+      "bene_merchant_390"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2025-03-08",
+    "last_login": "2026-07-15T17:00:21.180Z",
+    "account_balance": 147526
+  },
+  {
+    "user_id": "usr_091",
+    "full_name": "Amelie Laurent (91)",
+    "email": "amelie.laurent@finspark-bank.com",
+    "phone": "+1 555-260-4915",
+    "age": 44,
+    "city": "Delhi",
+    "country": "India",
+    "preferred_language": "en",
+    "account_type": "HNW Client",
+    "device_id": "dev_macbook_pro_16",
+    "usual_location": "Delhi, India",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1834,
+    "existing_beneficiaries": [
+      "bene_internal_191",
+      "bene_external_291",
+      "bene_merchant_391"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2023-08-09",
+    "last_login": "2026-07-14T10:40:40.607Z",
+    "account_balance": 27183
+  },
+  {
+    "user_id": "usr_092",
+    "full_name": "Vikram Joshi (92)",
+    "email": "vikram.joshi@finspark-bank.com",
+    "phone": "+91 9826879645",
+    "age": 74,
+    "city": "Bengaluru",
+    "country": "India",
+    "preferred_language": "ta",
+    "account_type": "Retail",
+    "device_id": "dev_pixel_8",
+    "usual_location": "Bengaluru, India",
+    "usual_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1435,
+    "existing_beneficiaries": [
+      "bene_internal_192",
+      "bene_external_292",
+      "bene_merchant_392"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2023-09-15",
+    "last_login": "2026-07-16T06:33:22.993Z",
+    "account_balance": 135528
+  },
+  {
+    "user_id": "usr_093",
+    "full_name": "Kenji Sato (93)",
+    "email": "kenji.sato@finspark-bank.com",
+    "phone": "+1 555-903-9465",
+    "age": 32,
+    "city": "Chennai",
+    "country": "India",
+    "preferred_language": "en",
+    "account_type": "Wealth Management",
+    "device_id": "dev_thinkpad_t14",
+    "usual_location": "Chennai, India",
+    "usual_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1531,
+    "existing_beneficiaries": [
+      "bene_internal_193",
+      "bene_external_293",
+      "bene_merchant_393"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2022-10-25",
+    "last_login": "2026-07-14T14:15:29.934Z",
+    "account_balance": 24723
+  },
+  {
+    "user_id": "usr_094",
+    "full_name": "Alex Garcia (94)",
+    "email": "alex.garcia@finspark-bank.com",
+    "phone": "+1 555-391-6012",
+    "age": 63,
+    "city": "London",
+    "country": "UK",
+    "preferred_language": "en",
+    "account_type": "Corporate Partner",
+    "device_id": "dev_samsung_s24",
+    "usual_location": "London, UK",
+    "usual_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1887,
+    "existing_beneficiaries": [
+      "bene_internal_194",
+      "bene_external_294",
+      "bene_merchant_394"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2024-07-15",
+    "last_login": "2026-07-15T13:00:39.415Z",
+    "account_balance": 104046
+  },
+  {
+    "user_id": "usr_095",
+    "full_name": "Isabella Rossi (95)",
+    "email": "isabella.rossi@finspark-bank.com",
+    "phone": "+1 555-314-7277",
+    "age": 75,
+    "city": "New York",
+    "country": "USA",
+    "preferred_language": "en",
+    "account_type": "HNW Client",
+    "device_id": "dev_ipad_air",
+    "usual_location": "New York, USA",
+    "usual_login_hours": [
+      {
+        "hour": 12,
+        "count": 12
+      },
+      {
+        "hour": 16,
+        "count": 8
+      }
+    ],
+    "average_transaction": 125,
+    "existing_beneficiaries": [
+      "bene_internal_195",
+      "bene_external_295",
+      "bene_merchant_395"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2024-01-25",
+    "last_login": "2026-07-16T04:33:02.521Z",
+    "account_balance": 145717
+  },
+  {
+    "user_id": "usr_096",
+    "full_name": "Mateo Fernandez (96)",
+    "email": "mateo.fernandez@finspark-bank.com",
+    "phone": "+1 555-337-7609",
+    "age": 52,
+    "city": "Paris",
+    "country": "France",
+    "preferred_language": "en",
+    "account_type": "Retail",
+    "device_id": "dev_iphone_15",
+    "usual_location": "Paris, France",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 14,
+        "count": 8
+      }
+    ],
+    "average_transaction": 1445,
+    "existing_beneficiaries": [
+      "bene_internal_196",
+      "bene_external_296",
+      "bene_merchant_396"
+    ],
+    "risk_profile": "High",
+    "customer_since": "2024-12-04",
+    "last_login": "2026-07-15T17:45:32.459Z",
+    "account_balance": 10265
+  },
+  {
+    "user_id": "usr_097",
+    "full_name": "Tanvi Hegde (97)",
+    "email": "tanvi.hegde@finspark-bank.com",
+    "phone": "+91 9896539982",
+    "age": 67,
+    "city": "Tokyo",
+    "country": "Japan",
+    "preferred_language": "ta",
+    "account_type": "Wealth Management",
+    "device_id": "dev_macbook_pro_16",
+    "usual_location": "Tokyo, Japan",
+    "usual_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 430,
+    "existing_beneficiaries": [
+      "bene_internal_197",
+      "bene_external_297",
+      "bene_merchant_397"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2024-02-24",
+    "last_login": "2026-07-15T08:44:18.419Z",
+    "account_balance": 40808
+  },
+  {
+    "user_id": "usr_098",
+    "full_name": "Elena Petrova (98)",
+    "email": "elena.petrova@finspark-bank.com",
+    "phone": "+1 555-520-6894",
+    "age": 42,
+    "city": "Sydney",
+    "country": "Australia",
+    "preferred_language": "en",
+    "account_type": "Corporate Partner",
+    "device_id": "dev_pixel_8",
+    "usual_location": "Sydney, Australia",
+    "usual_login_hours": [
+      {
+        "hour": 10,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 635,
+    "existing_beneficiaries": [
+      "bene_internal_198",
+      "bene_external_298",
+      "bene_merchant_398"
+    ],
+    "risk_profile": "Medium",
+    "customer_since": "2025-06-04",
+    "last_login": "2026-07-16T03:01:05.807Z",
+    "account_balance": 134816
+  },
+  {
+    "user_id": "usr_099",
+    "full_name": "Zoe Wright (99)",
+    "email": "zoe.wright@finspark-bank.com",
+    "phone": "+1 555-813-7369",
+    "age": 65,
+    "city": "Berlin",
+    "country": "Germany",
+    "preferred_language": "en",
+    "account_type": "HNW Client",
+    "device_id": "dev_thinkpad_t14",
+    "usual_location": "Berlin, Germany",
+    "usual_login_hours": [
+      {
+        "hour": 9,
+        "count": 12
+      },
+      {
+        "hour": 17,
+        "count": 8
+      }
+    ],
+    "average_transaction": 786,
+    "existing_beneficiaries": [
+      "bene_internal_199",
+      "bene_external_299",
+      "bene_merchant_399"
+    ],
+    "risk_profile": "High",
+    "customer_since": "2024-10-10",
+    "last_login": "2026-07-16T06:02:51.383Z",
+    "account_balance": 80812
+  },
+  {
+    "user_id": "usr_100",
+    "full_name": "John Smith (100)",
+    "email": "john.smith@finspark-bank.com",
+    "phone": "+1 555-226-5368",
+    "age": 24,
+    "city": "Mumbai",
+    "country": "India",
+    "preferred_language": "en",
+    "account_type": "Retail",
+    "device_id": "dev_samsung_s24",
+    "usual_location": "Mumbai, India",
+    "usual_login_hours": [
+      {
+        "hour": 11,
+        "count": 12
+      },
+      {
+        "hour": 15,
+        "count": 8
+      }
+    ],
+    "average_transaction": 889,
+    "existing_beneficiaries": [
+      "bene_internal_200",
+      "bene_external_300",
+      "bene_merchant_400"
+    ],
+    "risk_profile": "Low",
+    "customer_since": "2022-10-30",
+    "last_login": "2026-07-14T10:00:13.818Z",
+    "account_balance": 28812
+  }
+]

@@ -1,0 +1,4402 @@
+[
+  {
+    "user_id": "usr_001",
+    "full_name": "Ananya Iyer (1)",
+    "age": 61,
+    "gender": "Female",
+    "phone": "+91 9870996461",
+    "email": "ananya.iyer@finspark-vault.com",
+    "address": "Suite 101, Financial District",
+    "country": "India",
+    "city": "New Delhi",
+    "bank": "HDFC Bank",
+    "account_number": "ACC707503653113",
+    "account_type": "Standard Checking",
+    "balance": 493743,
+    "device_id": "dev_macbook_m3",
+    "home_location": "New Delhi, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 17,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4728,
+    "trusted_devices": [
+      "dev_macbook_m3",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "New Delhi, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_1_1",
+      "bene_trust_1_2"
+    ],
+    "historical_risk_score": 9,
+    "current_risk_score": 9,
+    "fraud_history": "Clear",
+    "occupation": "Financial Analyst"
+  },
+  {
+    "user_id": "usr_002",
+    "full_name": "David Miller (2)",
+    "age": 55,
+    "gender": "Female",
+    "phone": "+1 555-423-5849",
+    "email": "david.miller@finspark-vault.com",
+    "address": "Suite 102, Financial District",
+    "country": "India",
+    "city": "Bengaluru",
+    "bank": "ICICI Bank",
+    "account_number": "ACC117322415316",
+    "account_type": "Standard Checking",
+    "balance": 133402,
+    "device_id": "dev_pixel_8_pro",
+    "home_location": "Bengaluru, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 11,
+        "count": 30
+      },
+      {
+        "hour": 17,
+        "count": 20
+      }
+    ],
+    "average_transaction": 1249,
+    "trusted_devices": [
+      "dev_pixel_8_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Bengaluru, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_2_1",
+      "bene_trust_2_2"
+    ],
+    "historical_risk_score": 13,
+    "current_risk_score": 12,
+    "fraud_history": "Clear",
+    "occupation": "Consultant"
+  },
+  {
+    "user_id": "usr_003",
+    "full_name": "Sophia Dubois (3)",
+    "age": 48,
+    "gender": "Female",
+    "phone": "+1 555-768-6092",
+    "email": "sophia.dubois@finspark-vault.com",
+    "address": "Suite 103, Financial District",
+    "country": "India",
+    "city": "Chennai",
+    "bank": "Axis Bank",
+    "account_number": "ACC517063829391",
+    "account_type": "Corporate Ledger",
+    "balance": 620303,
+    "device_id": "dev_thinkpad_x1",
+    "home_location": "Chennai, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 11,
+        "count": 30
+      },
+      {
+        "hour": 14,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4738,
+    "trusted_devices": [
+      "dev_thinkpad_x1",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Chennai, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_3_1",
+      "bene_trust_3_2"
+    ],
+    "historical_risk_score": 9,
+    "current_risk_score": 11,
+    "fraud_history": "Clear",
+    "occupation": "Medical Doctor"
+  },
+  {
+    "user_id": "usr_004",
+    "full_name": "James Wilson (4)",
+    "age": 47,
+    "gender": "Male",
+    "phone": "+1 555-848-1874",
+    "email": "james.wilson@finspark-vault.com",
+    "address": "Suite 104, Financial District",
+    "country": "India",
+    "city": "Kolkata",
+    "bank": "Barclays",
+    "account_number": "ACC749743338997",
+    "account_type": "HNW Wealth",
+    "balance": 75830,
+    "device_id": "dev_samsung_ultra",
+    "home_location": "Kolkata, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 10,
+        "count": 30
+      },
+      {
+        "hour": 15,
+        "count": 20
+      }
+    ],
+    "average_transaction": 1998,
+    "trusted_devices": [
+      "dev_samsung_ultra",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Kolkata, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_4_1",
+      "bene_trust_4_2"
+    ],
+    "historical_risk_score": 19,
+    "current_risk_score": 17,
+    "fraud_history": "1 Flagged Investigation (Resolved)",
+    "occupation": "Business Owner"
+  },
+  {
+    "user_id": "usr_005",
+    "full_name": "Aditi Sen (5)",
+    "age": 65,
+    "gender": "Male",
+    "phone": "+91 9812715469",
+    "email": "aditi.sen@finspark-vault.com",
+    "address": "Suite 105, Financial District",
+    "country": "UK",
+    "city": "London",
+    "bank": "HSBC",
+    "account_number": "ACC847254088466",
+    "account_type": "Standard Checking",
+    "balance": 545099,
+    "device_id": "dev_ipad_pro_12",
+    "home_location": "London, UK",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 10,
+        "count": 30
+      },
+      {
+        "hour": 15,
+        "count": 20
+      }
+    ],
+    "average_transaction": 2115,
+    "trusted_devices": [
+      "dev_ipad_pro_12",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "London, UK"
+    ],
+    "beneficiaries": [
+      "bene_trust_5_1",
+      "bene_trust_5_2"
+    ],
+    "historical_risk_score": 5,
+    "current_risk_score": 18,
+    "fraud_history": "1 Flagged Investigation (Resolved)",
+    "occupation": "Crypto Asset Trader"
+  },
+  {
+    "user_id": "usr_006",
+    "full_name": "Michael Brown (6)",
+    "age": 62,
+    "gender": "Male",
+    "phone": "+1 555-951-1624",
+    "email": "michael.brown@finspark-vault.com",
+    "address": "Suite 106, Financial District",
+    "country": "USA",
+    "city": "New York",
+    "bank": "JPMorgan Chase",
+    "account_number": "ACC747815808551",
+    "account_type": "Corporate Ledger",
+    "balance": 575387,
+    "device_id": "dev_iphone_15_pro",
+    "home_location": "New York, USA",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 14,
+        "count": 20
+      }
+    ],
+    "average_transaction": 3168,
+    "trusted_devices": [
+      "dev_iphone_15_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "New York, USA"
+    ],
+    "beneficiaries": [
+      "bene_trust_6_1",
+      "bene_trust_6_2"
+    ],
+    "historical_risk_score": 12,
+    "current_risk_score": 18,
+    "fraud_history": "Clear",
+    "occupation": "Freelance Designer"
+  },
+  {
+    "user_id": "usr_007",
+    "full_name": "Emily Taylor (7)",
+    "age": 27,
+    "gender": "Male",
+    "phone": "+1 555-371-5174",
+    "email": "emily.taylor@finspark-vault.com",
+    "address": "Suite 107, Financial District",
+    "country": "France",
+    "city": "Paris",
+    "bank": "Deutsche Bank",
+    "account_number": "ACC320247320130",
+    "account_type": "Standard Checking",
+    "balance": 402338,
+    "device_id": "dev_macbook_m3",
+    "home_location": "Paris, France",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 14,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4311,
+    "trusted_devices": [
+      "dev_macbook_m3",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Paris, France"
+    ],
+    "beneficiaries": [
+      "bene_trust_7_1",
+      "bene_trust_7_2"
+    ],
+    "historical_risk_score": 11,
+    "current_risk_score": 8,
+    "fraud_history": "Clear",
+    "occupation": "Student"
+  },
+  {
+    "user_id": "usr_008",
+    "full_name": "Daniel Davies (8)",
+    "age": 48,
+    "gender": "Female",
+    "phone": "+1 555-580-9137",
+    "email": "daniel.davies@finspark-vault.com",
+    "address": "Suite 108, Financial District",
+    "country": "Japan",
+    "city": "Tokyo",
+    "bank": "Citibank",
+    "account_number": "ACC663589216505",
+    "account_type": "HNW Wealth",
+    "balance": 691873,
+    "device_id": "dev_pixel_8_pro",
+    "home_location": "Tokyo, Japan",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 15,
+        "count": 20
+      }
+    ],
+    "average_transaction": 2374,
+    "trusted_devices": [
+      "dev_pixel_8_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Tokyo, Japan"
+    ],
+    "beneficiaries": [
+      "bene_trust_8_1",
+      "bene_trust_8_2"
+    ],
+    "historical_risk_score": 7,
+    "current_risk_score": 5,
+    "fraud_history": "Clear",
+    "occupation": "Software Engineer"
+  },
+  {
+    "user_id": "usr_009",
+    "full_name": "Chloe Evans (9)",
+    "age": 53,
+    "gender": "Female",
+    "phone": "+1 555-686-3574",
+    "email": "chloe.evans@finspark-vault.com",
+    "address": "Suite 109, Financial District",
+    "country": "Singapore",
+    "city": "Singapore",
+    "bank": "State Bank of India",
+    "account_number": "ACC362566367319",
+    "account_type": "Corporate Ledger",
+    "balance": 278920,
+    "device_id": "dev_thinkpad_x1",
+    "home_location": "Singapore, Singapore",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 10,
+        "count": 30
+      },
+      {
+        "hour": 15,
+        "count": 20
+      }
+    ],
+    "average_transaction": 2658,
+    "trusted_devices": [
+      "dev_thinkpad_x1",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Singapore, Singapore"
+    ],
+    "beneficiaries": [
+      "bene_trust_9_1",
+      "bene_trust_9_2"
+    ],
+    "historical_risk_score": 11,
+    "current_risk_score": 19,
+    "fraud_history": "Clear",
+    "occupation": "Financial Analyst"
+  },
+  {
+    "user_id": "usr_010",
+    "full_name": "Hans Schmidt (10)",
+    "age": 70,
+    "gender": "Female",
+    "phone": "+1 555-897-9841",
+    "email": "hans.schmidt@finspark-vault.com",
+    "address": "Suite 110, Financial District",
+    "country": "India",
+    "city": "Mumbai",
+    "bank": "HDFC Bank",
+    "account_number": "ACC784533121791",
+    "account_type": "Standard Checking",
+    "balance": 275269,
+    "device_id": "dev_samsung_ultra",
+    "home_location": "Mumbai, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 10,
+        "count": 30
+      },
+      {
+        "hour": 16,
+        "count": 20
+      }
+    ],
+    "average_transaction": 1953,
+    "trusted_devices": [
+      "dev_samsung_ultra",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Mumbai, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_10_1",
+      "bene_trust_10_2"
+    ],
+    "historical_risk_score": 9,
+    "current_risk_score": 17,
+    "fraud_history": "Clear",
+    "occupation": "Consultant"
+  },
+  {
+    "user_id": "usr_011",
+    "full_name": "Priyanka Bose (11)",
+    "age": 52,
+    "gender": "Female",
+    "phone": "+91 9843005826",
+    "email": "priyanka.bose@finspark-vault.com",
+    "address": "Suite 111, Financial District",
+    "country": "India",
+    "city": "New Delhi",
+    "bank": "ICICI Bank",
+    "account_number": "ACC527733751067",
+    "account_type": "Standard Checking",
+    "balance": 378407,
+    "device_id": "dev_ipad_pro_12",
+    "home_location": "New Delhi, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 8,
+        "count": 30
+      },
+      {
+        "hour": 17,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4886,
+    "trusted_devices": [
+      "dev_ipad_pro_12",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "New Delhi, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_11_1",
+      "bene_trust_11_2"
+    ],
+    "historical_risk_score": 12,
+    "current_risk_score": 16,
+    "fraud_history": "Clear",
+    "occupation": "Medical Doctor"
+  },
+  {
+    "user_id": "usr_012",
+    "full_name": "Yuki Tanaka (12)",
+    "age": 24,
+    "gender": "Female",
+    "phone": "+1 555-280-6851",
+    "email": "yuki.tanaka@finspark-vault.com",
+    "address": "Suite 112, Financial District",
+    "country": "India",
+    "city": "Bengaluru",
+    "bank": "Axis Bank",
+    "account_number": "ACC382442206713",
+    "account_type": "HNW Wealth",
+    "balance": 554315,
+    "device_id": "dev_iphone_15_pro",
+    "home_location": "Bengaluru, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 17,
+        "count": 20
+      }
+    ],
+    "average_transaction": 1342,
+    "trusted_devices": [
+      "dev_iphone_15_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Bengaluru, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_12_1",
+      "bene_trust_12_2"
+    ],
+    "historical_risk_score": 5,
+    "current_risk_score": 7,
+    "fraud_history": "Clear",
+    "occupation": "Business Owner"
+  },
+  {
+    "user_id": "usr_013",
+    "full_name": "Shruti Pillai (13)",
+    "age": 27,
+    "gender": "Male",
+    "phone": "+91 9881564500",
+    "email": "shruti.pillai@finspark-vault.com",
+    "address": "Suite 113, Financial District",
+    "country": "India",
+    "city": "Chennai",
+    "bank": "Barclays",
+    "account_number": "ACC111938139614",
+    "account_type": "Standard Checking",
+    "balance": 823534,
+    "device_id": "dev_macbook_m3",
+    "home_location": "Chennai, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 10,
+        "count": 30
+      },
+      {
+        "hour": 16,
+        "count": 20
+      }
+    ],
+    "average_transaction": 3687,
+    "trusted_devices": [
+      "dev_macbook_m3",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Chennai, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_13_1",
+      "bene_trust_13_2"
+    ],
+    "historical_risk_score": 16,
+    "current_risk_score": 18,
+    "fraud_history": "Clear",
+    "occupation": "Crypto Asset Trader"
+  },
+  {
+    "user_id": "usr_014",
+    "full_name": "Aditya Roy (14)",
+    "age": 44,
+    "gender": "Female",
+    "phone": "+91 9826694740",
+    "email": "aditya.roy@finspark-vault.com",
+    "address": "Suite 114, Financial District",
+    "country": "India",
+    "city": "Kolkata",
+    "bank": "HSBC",
+    "account_number": "ACC504469933661",
+    "account_type": "Standard Checking",
+    "balance": 298556,
+    "device_id": "dev_pixel_8_pro",
+    "home_location": "Kolkata, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 10,
+        "count": 30
+      },
+      {
+        "hour": 16,
+        "count": 20
+      }
+    ],
+    "average_transaction": 505,
+    "trusted_devices": [
+      "dev_pixel_8_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Kolkata, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_14_1",
+      "bene_trust_14_2"
+    ],
+    "historical_risk_score": 9,
+    "current_risk_score": 10,
+    "fraud_history": "Clear",
+    "occupation": "Freelance Designer"
+  },
+  {
+    "user_id": "usr_015",
+    "full_name": "Neha Deshmukh (15)",
+    "age": 43,
+    "gender": "Male",
+    "phone": "+91 9831313094",
+    "email": "neha.deshmukh@finspark-vault.com",
+    "address": "Suite 115, Financial District",
+    "country": "UK",
+    "city": "London",
+    "bank": "JPMorgan Chase",
+    "account_number": "ACC128634145777",
+    "account_type": "Corporate Ledger",
+    "balance": 186260,
+    "device_id": "dev_thinkpad_x1",
+    "home_location": "London, UK",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 16,
+        "count": 20
+      }
+    ],
+    "average_transaction": 2816,
+    "trusted_devices": [
+      "dev_thinkpad_x1",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "London, UK"
+    ],
+    "beneficiaries": [
+      "bene_trust_15_1",
+      "bene_trust_15_2"
+    ],
+    "historical_risk_score": 14,
+    "current_risk_score": 10,
+    "fraud_history": "Clear",
+    "occupation": "Student"
+  },
+  {
+    "user_id": "usr_016",
+    "full_name": "Mateo Fernandez (16)",
+    "age": 68,
+    "gender": "Male",
+    "phone": "+1 555-978-2286",
+    "email": "mateo.fernandez@finspark-vault.com",
+    "address": "Suite 116, Financial District",
+    "country": "USA",
+    "city": "New York",
+    "bank": "Deutsche Bank",
+    "account_number": "ACC474581444373",
+    "account_type": "HNW Wealth",
+    "balance": 232586,
+    "device_id": "dev_samsung_ultra",
+    "home_location": "New York, USA",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 11,
+        "count": 30
+      },
+      {
+        "hour": 14,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4939,
+    "trusted_devices": [
+      "dev_samsung_ultra",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "New York, USA"
+    ],
+    "beneficiaries": [
+      "bene_trust_16_1",
+      "bene_trust_16_2"
+    ],
+    "historical_risk_score": 14,
+    "current_risk_score": 16,
+    "fraud_history": "Clear",
+    "occupation": "Software Engineer"
+  },
+  {
+    "user_id": "usr_017",
+    "full_name": "Tanvi Hegde (17)",
+    "age": 51,
+    "gender": "Female",
+    "phone": "+91 9871250695",
+    "email": "tanvi.hegde@finspark-vault.com",
+    "address": "Suite 117, Financial District",
+    "country": "France",
+    "city": "Paris",
+    "bank": "Citibank",
+    "account_number": "ACC403182608921",
+    "account_type": "Standard Checking",
+    "balance": 695526,
+    "device_id": "dev_ipad_pro_12",
+    "home_location": "Paris, France",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 15,
+        "count": 20
+      }
+    ],
+    "average_transaction": 1798,
+    "trusted_devices": [
+      "dev_ipad_pro_12",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Paris, France"
+    ],
+    "beneficiaries": [
+      "bene_trust_17_1",
+      "bene_trust_17_2"
+    ],
+    "historical_risk_score": 12,
+    "current_risk_score": 9,
+    "fraud_history": "Clear",
+    "occupation": "Financial Analyst"
+  },
+  {
+    "user_id": "usr_018",
+    "full_name": "Elena Petrova (18)",
+    "age": 47,
+    "gender": "Male",
+    "phone": "+1 555-706-9838",
+    "email": "elena.petrova@finspark-vault.com",
+    "address": "Suite 118, Financial District",
+    "country": "Japan",
+    "city": "Tokyo",
+    "bank": "State Bank of India",
+    "account_number": "ACC190298645374",
+    "account_type": "Corporate Ledger",
+    "balance": 609163,
+    "device_id": "dev_iphone_15_pro",
+    "home_location": "Tokyo, Japan",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 11,
+        "count": 30
+      },
+      {
+        "hour": 17,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4781,
+    "trusted_devices": [
+      "dev_iphone_15_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Tokyo, Japan"
+    ],
+    "beneficiaries": [
+      "bene_trust_18_1",
+      "bene_trust_18_2"
+    ],
+    "historical_risk_score": 8,
+    "current_risk_score": 17,
+    "fraud_history": "Clear",
+    "occupation": "Consultant"
+  },
+  {
+    "user_id": "usr_019",
+    "full_name": "Sanjana Malhotra (19)",
+    "age": 30,
+    "gender": "Male",
+    "phone": "+91 9848264501",
+    "email": "sanjana.malhotra@finspark-vault.com",
+    "address": "Suite 119, Financial District",
+    "country": "Singapore",
+    "city": "Singapore",
+    "bank": "HDFC Bank",
+    "account_number": "ACC493362218971",
+    "account_type": "Standard Checking",
+    "balance": 377085,
+    "device_id": "dev_macbook_m3",
+    "home_location": "Singapore, Singapore",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 11,
+        "count": 30
+      },
+      {
+        "hour": 14,
+        "count": 20
+      }
+    ],
+    "average_transaction": 1678,
+    "trusted_devices": [
+      "dev_macbook_m3",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Singapore, Singapore"
+    ],
+    "beneficiaries": [
+      "bene_trust_19_1",
+      "bene_trust_19_2"
+    ],
+    "historical_risk_score": 7,
+    "current_risk_score": 5,
+    "fraud_history": "Clear",
+    "occupation": "Medical Doctor"
+  },
+  {
+    "user_id": "usr_020",
+    "full_name": "Aarav Mehta (20)",
+    "age": 48,
+    "gender": "Female",
+    "phone": "+91 9811770361",
+    "email": "aarav.mehta@finspark-vault.com",
+    "address": "Suite 120, Financial District",
+    "country": "India",
+    "city": "Mumbai",
+    "bank": "ICICI Bank",
+    "account_number": "ACC997209678284",
+    "account_type": "HNW Wealth",
+    "balance": 493805,
+    "device_id": "dev_pixel_8_pro",
+    "home_location": "Mumbai, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 15,
+        "count": 20
+      }
+    ],
+    "average_transaction": 2774,
+    "trusted_devices": [
+      "dev_pixel_8_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Mumbai, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_20_1",
+      "bene_trust_20_2"
+    ],
+    "historical_risk_score": 16,
+    "current_risk_score": 17,
+    "fraud_history": "Clear",
+    "occupation": "Business Owner"
+  },
+  {
+    "user_id": "usr_021",
+    "full_name": "Emma Watson (21)",
+    "age": 39,
+    "gender": "Male",
+    "phone": "+1 555-159-8812",
+    "email": "emma.watson@finspark-vault.com",
+    "address": "Suite 121, Financial District",
+    "country": "India",
+    "city": "New Delhi",
+    "bank": "Axis Bank",
+    "account_number": "ACC563668572985",
+    "account_type": "Corporate Ledger",
+    "balance": 656165,
+    "device_id": "dev_thinkpad_x1",
+    "home_location": "New Delhi, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 15,
+        "count": 20
+      }
+    ],
+    "average_transaction": 2627,
+    "trusted_devices": [
+      "dev_thinkpad_x1",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "New Delhi, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_21_1",
+      "bene_trust_21_2"
+    ],
+    "historical_risk_score": 10,
+    "current_risk_score": 12,
+    "fraud_history": "Clear",
+    "occupation": "Crypto Asset Trader"
+  },
+  {
+    "user_id": "usr_022",
+    "full_name": "Rohan Sharma (22)",
+    "age": 23,
+    "gender": "Male",
+    "phone": "+91 9879594384",
+    "email": "rohan.sharma@finspark-vault.com",
+    "address": "Suite 122, Financial District",
+    "country": "India",
+    "city": "Bengaluru",
+    "bank": "Barclays",
+    "account_number": "ACC866342992266",
+    "account_type": "Standard Checking",
+    "balance": 491429,
+    "device_id": "dev_samsung_ultra",
+    "home_location": "Bengaluru, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 10,
+        "count": 30
+      },
+      {
+        "hour": 18,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4823,
+    "trusted_devices": [
+      "dev_samsung_ultra",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Bengaluru, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_22_1",
+      "bene_trust_22_2"
+    ],
+    "historical_risk_score": 13,
+    "current_risk_score": 5,
+    "fraud_history": "1 Flagged Investigation (Resolved)",
+    "occupation": "Freelance Designer"
+  },
+  {
+    "user_id": "usr_023",
+    "full_name": "Sophia Dubois (23)",
+    "age": 48,
+    "gender": "Male",
+    "phone": "+1 555-505-2382",
+    "email": "sophia.dubois@finspark-vault.com",
+    "address": "Suite 123, Financial District",
+    "country": "India",
+    "city": "Chennai",
+    "bank": "HSBC",
+    "account_number": "ACC856289378581",
+    "account_type": "Standard Checking",
+    "balance": 185803,
+    "device_id": "dev_ipad_pro_12",
+    "home_location": "Chennai, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 10,
+        "count": 30
+      },
+      {
+        "hour": 15,
+        "count": 20
+      }
+    ],
+    "average_transaction": 839,
+    "trusted_devices": [
+      "dev_ipad_pro_12",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Chennai, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_23_1",
+      "bene_trust_23_2"
+    ],
+    "historical_risk_score": 16,
+    "current_risk_score": 5,
+    "fraud_history": "Clear",
+    "occupation": "Student"
+  },
+  {
+    "user_id": "usr_024",
+    "full_name": "James Wilson (24)",
+    "age": 43,
+    "gender": "Female",
+    "phone": "+1 555-685-3460",
+    "email": "james.wilson@finspark-vault.com",
+    "address": "Suite 124, Financial District",
+    "country": "India",
+    "city": "Kolkata",
+    "bank": "JPMorgan Chase",
+    "account_number": "ACC425176375622",
+    "account_type": "HNW Wealth",
+    "balance": 810885,
+    "device_id": "dev_iphone_15_pro",
+    "home_location": "Kolkata, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 17,
+        "count": 20
+      }
+    ],
+    "average_transaction": 5193,
+    "trusted_devices": [
+      "dev_iphone_15_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Kolkata, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_24_1",
+      "bene_trust_24_2"
+    ],
+    "historical_risk_score": 10,
+    "current_risk_score": 16,
+    "fraud_history": "Clear",
+    "occupation": "Software Engineer"
+  },
+  {
+    "user_id": "usr_025",
+    "full_name": "Olivia Jones (25)",
+    "age": 45,
+    "gender": "Female",
+    "phone": "+1 555-692-1367",
+    "email": "olivia.jones@finspark-vault.com",
+    "address": "Suite 125, Financial District",
+    "country": "UK",
+    "city": "London",
+    "bank": "Deutsche Bank",
+    "account_number": "ACC576962394080",
+    "account_type": "Standard Checking",
+    "balance": 540104,
+    "device_id": "dev_macbook_m3",
+    "home_location": "London, UK",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 14,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4595,
+    "trusted_devices": [
+      "dev_macbook_m3",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "London, UK"
+    ],
+    "beneficiaries": [
+      "bene_trust_25_1",
+      "bene_trust_25_2"
+    ],
+    "historical_risk_score": 14,
+    "current_risk_score": 14,
+    "fraud_history": "Clear",
+    "occupation": "Financial Analyst"
+  },
+  {
+    "user_id": "usr_026",
+    "full_name": "Vihaan Gupta (26)",
+    "age": 41,
+    "gender": "Female",
+    "phone": "+91 9874749677",
+    "email": "vihaan.gupta@finspark-vault.com",
+    "address": "Suite 126, Financial District",
+    "country": "USA",
+    "city": "New York",
+    "bank": "Citibank",
+    "account_number": "ACC219431309670",
+    "account_type": "Standard Checking",
+    "balance": 251081,
+    "device_id": "dev_pixel_8_pro",
+    "home_location": "New York, USA",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 10,
+        "count": 30
+      },
+      {
+        "hour": 15,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4933,
+    "trusted_devices": [
+      "dev_pixel_8_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "New York, USA"
+    ],
+    "beneficiaries": [
+      "bene_trust_26_1",
+      "bene_trust_26_2"
+    ],
+    "historical_risk_score": 12,
+    "current_risk_score": 17,
+    "fraud_history": "Clear",
+    "occupation": "Consultant"
+  },
+  {
+    "user_id": "usr_027",
+    "full_name": "Sneha Rao (27)",
+    "age": 33,
+    "gender": "Female",
+    "phone": "+91 9818217658",
+    "email": "sneha.rao@finspark-vault.com",
+    "address": "Suite 127, Financial District",
+    "country": "France",
+    "city": "Paris",
+    "bank": "State Bank of India",
+    "account_number": "ACC843649585114",
+    "account_type": "Corporate Ledger",
+    "balance": 598180,
+    "device_id": "dev_thinkpad_x1",
+    "home_location": "Paris, France",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 17,
+        "count": 20
+      }
+    ],
+    "average_transaction": 3067,
+    "trusted_devices": [
+      "dev_thinkpad_x1",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Paris, France"
+    ],
+    "beneficiaries": [
+      "bene_trust_27_1",
+      "bene_trust_27_2"
+    ],
+    "historical_risk_score": 15,
+    "current_risk_score": 15,
+    "fraud_history": "Clear",
+    "occupation": "Medical Doctor"
+  },
+  {
+    "user_id": "usr_028",
+    "full_name": "Daniel Davies (28)",
+    "age": 42,
+    "gender": "Female",
+    "phone": "+1 555-138-8833",
+    "email": "daniel.davies@finspark-vault.com",
+    "address": "Suite 128, Financial District",
+    "country": "Japan",
+    "city": "Tokyo",
+    "bank": "HDFC Bank",
+    "account_number": "ACC236440787813",
+    "account_type": "HNW Wealth",
+    "balance": 464442,
+    "device_id": "dev_samsung_ultra",
+    "home_location": "Tokyo, Japan",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 16,
+        "count": 20
+      }
+    ],
+    "average_transaction": 1536,
+    "trusted_devices": [
+      "dev_samsung_ultra",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Tokyo, Japan"
+    ],
+    "beneficiaries": [
+      "bene_trust_28_1",
+      "bene_trust_28_2"
+    ],
+    "historical_risk_score": 16,
+    "current_risk_score": 5,
+    "fraud_history": "Clear",
+    "occupation": "Business Owner"
+  },
+  {
+    "user_id": "usr_029",
+    "full_name": "Kavya Reddy (29)",
+    "age": 45,
+    "gender": "Female",
+    "phone": "+91 9870499359",
+    "email": "kavya.reddy@finspark-vault.com",
+    "address": "Suite 129, Financial District",
+    "country": "Singapore",
+    "city": "Singapore",
+    "bank": "ICICI Bank",
+    "account_number": "ACC706940095357",
+    "account_type": "Standard Checking",
+    "balance": 32560,
+    "device_id": "dev_ipad_pro_12",
+    "home_location": "Singapore, Singapore",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 18,
+        "count": 20
+      }
+    ],
+    "average_transaction": 5007,
+    "trusted_devices": [
+      "dev_ipad_pro_12",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Singapore, Singapore"
+    ],
+    "beneficiaries": [
+      "bene_trust_29_1",
+      "bene_trust_29_2"
+    ],
+    "historical_risk_score": 19,
+    "current_risk_score": 5,
+    "fraud_history": "Clear",
+    "occupation": "Crypto Asset Trader"
+  },
+  {
+    "user_id": "usr_030",
+    "full_name": "Amit Mishra (30)",
+    "age": 46,
+    "gender": "Female",
+    "phone": "+91 9837759628",
+    "email": "amit.mishra@finspark-vault.com",
+    "address": "Suite 130, Financial District",
+    "country": "India",
+    "city": "Mumbai",
+    "bank": "Axis Bank",
+    "account_number": "ACC400377677721",
+    "account_type": "Corporate Ledger",
+    "balance": 671590,
+    "device_id": "dev_iphone_15_pro",
+    "home_location": "Mumbai, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 10,
+        "count": 30
+      },
+      {
+        "hour": 18,
+        "count": 20
+      }
+    ],
+    "average_transaction": 1980,
+    "trusted_devices": [
+      "dev_iphone_15_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Mumbai, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_30_1",
+      "bene_trust_30_2"
+    ],
+    "historical_risk_score": 19,
+    "current_risk_score": 15,
+    "fraud_history": "Clear",
+    "occupation": "Freelance Designer"
+  },
+  {
+    "user_id": "usr_031",
+    "full_name": "Amelie Laurent (31)",
+    "age": 22,
+    "gender": "Female",
+    "phone": "+1 555-610-2901",
+    "email": "amelie.laurent@finspark-vault.com",
+    "address": "Suite 131, Financial District",
+    "country": "India",
+    "city": "New Delhi",
+    "bank": "Barclays",
+    "account_number": "ACC391795515380",
+    "account_type": "Standard Checking",
+    "balance": 196502,
+    "device_id": "dev_macbook_m3",
+    "home_location": "New Delhi, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 11,
+        "count": 30
+      },
+      {
+        "hour": 14,
+        "count": 20
+      }
+    ],
+    "average_transaction": 335,
+    "trusted_devices": [
+      "dev_macbook_m3",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "New Delhi, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_31_1",
+      "bene_trust_31_2"
+    ],
+    "historical_risk_score": 16,
+    "current_risk_score": 5,
+    "fraud_history": "1 Flagged Investigation (Resolved)",
+    "occupation": "Student"
+  },
+  {
+    "user_id": "usr_032",
+    "full_name": "Vikram Joshi (32)",
+    "age": 66,
+    "gender": "Male",
+    "phone": "+91 9838434388",
+    "email": "vikram.joshi@finspark-vault.com",
+    "address": "Suite 132, Financial District",
+    "country": "India",
+    "city": "Bengaluru",
+    "bank": "HSBC",
+    "account_number": "ACC417834483682",
+    "account_type": "HNW Wealth",
+    "balance": 213500,
+    "device_id": "dev_pixel_8_pro",
+    "home_location": "Bengaluru, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 11,
+        "count": 30
+      },
+      {
+        "hour": 14,
+        "count": 20
+      }
+    ],
+    "average_transaction": 1525,
+    "trusted_devices": [
+      "dev_pixel_8_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Bengaluru, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_32_1",
+      "bene_trust_32_2"
+    ],
+    "historical_risk_score": 17,
+    "current_risk_score": 7,
+    "fraud_history": "Clear",
+    "occupation": "Software Engineer"
+  },
+  {
+    "user_id": "usr_033",
+    "full_name": "Kenji Sato (33)",
+    "age": 52,
+    "gender": "Female",
+    "phone": "+1 555-903-7388",
+    "email": "kenji.sato@finspark-vault.com",
+    "address": "Suite 133, Financial District",
+    "country": "India",
+    "city": "Chennai",
+    "bank": "JPMorgan Chase",
+    "account_number": "ACC221054516150",
+    "account_type": "Corporate Ledger",
+    "balance": 853285,
+    "device_id": "dev_thinkpad_x1",
+    "home_location": "Chennai, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 16,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4771,
+    "trusted_devices": [
+      "dev_thinkpad_x1",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Chennai, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_33_1",
+      "bene_trust_33_2"
+    ],
+    "historical_risk_score": 14,
+    "current_risk_score": 10,
+    "fraud_history": "Clear",
+    "occupation": "Financial Analyst"
+  },
+  {
+    "user_id": "usr_034",
+    "full_name": "Alex Garcia (34)",
+    "age": 38,
+    "gender": "Female",
+    "phone": "+1 555-666-6353",
+    "email": "alex.garcia@finspark-vault.com",
+    "address": "Suite 134, Financial District",
+    "country": "India",
+    "city": "Kolkata",
+    "bank": "Deutsche Bank",
+    "account_number": "ACC621244176060",
+    "account_type": "Standard Checking",
+    "balance": 848607,
+    "device_id": "dev_samsung_ultra",
+    "home_location": "Kolkata, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 8,
+        "count": 30
+      },
+      {
+        "hour": 14,
+        "count": 20
+      }
+    ],
+    "average_transaction": 429,
+    "trusted_devices": [
+      "dev_samsung_ultra",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Kolkata, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_34_1",
+      "bene_trust_34_2"
+    ],
+    "historical_risk_score": 6,
+    "current_risk_score": 12,
+    "fraud_history": "Clear",
+    "occupation": "Consultant"
+  },
+  {
+    "user_id": "usr_035",
+    "full_name": "Neha Deshmukh (35)",
+    "age": 49,
+    "gender": "Female",
+    "phone": "+91 9815623507",
+    "email": "neha.deshmukh@finspark-vault.com",
+    "address": "Suite 135, Financial District",
+    "country": "UK",
+    "city": "London",
+    "bank": "Citibank",
+    "account_number": "ACC677810717333",
+    "account_type": "Standard Checking",
+    "balance": 582414,
+    "device_id": "dev_ipad_pro_12",
+    "home_location": "London, UK",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 18,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4842,
+    "trusted_devices": [
+      "dev_ipad_pro_12",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "London, UK"
+    ],
+    "beneficiaries": [
+      "bene_trust_35_1",
+      "bene_trust_35_2"
+    ],
+    "historical_risk_score": 16,
+    "current_risk_score": 13,
+    "fraud_history": "Clear",
+    "occupation": "Medical Doctor"
+  },
+  {
+    "user_id": "usr_036",
+    "full_name": "Mateo Fernandez (36)",
+    "age": 37,
+    "gender": "Female",
+    "phone": "+1 555-529-3902",
+    "email": "mateo.fernandez@finspark-vault.com",
+    "address": "Suite 136, Financial District",
+    "country": "USA",
+    "city": "New York",
+    "bank": "State Bank of India",
+    "account_number": "ACC179893801621",
+    "account_type": "HNW Wealth",
+    "balance": 203881,
+    "device_id": "dev_iphone_15_pro",
+    "home_location": "New York, USA",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 10,
+        "count": 30
+      },
+      {
+        "hour": 14,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4157,
+    "trusted_devices": [
+      "dev_iphone_15_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "New York, USA"
+    ],
+    "beneficiaries": [
+      "bene_trust_36_1",
+      "bene_trust_36_2"
+    ],
+    "historical_risk_score": 17,
+    "current_risk_score": 8,
+    "fraud_history": "Clear",
+    "occupation": "Business Owner"
+  },
+  {
+    "user_id": "usr_037",
+    "full_name": "Tanvi Hegde (37)",
+    "age": 36,
+    "gender": "Male",
+    "phone": "+91 9893101633",
+    "email": "tanvi.hegde@finspark-vault.com",
+    "address": "Suite 137, Financial District",
+    "country": "France",
+    "city": "Paris",
+    "bank": "HDFC Bank",
+    "account_number": "ACC708430683735",
+    "account_type": "Standard Checking",
+    "balance": 643394,
+    "device_id": "dev_macbook_m3",
+    "home_location": "Paris, France",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 11,
+        "count": 30
+      },
+      {
+        "hour": 18,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4364,
+    "trusted_devices": [
+      "dev_macbook_m3",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Paris, France"
+    ],
+    "beneficiaries": [
+      "bene_trust_37_1",
+      "bene_trust_37_2"
+    ],
+    "historical_risk_score": 18,
+    "current_risk_score": 6,
+    "fraud_history": "Clear",
+    "occupation": "Crypto Asset Trader"
+  },
+  {
+    "user_id": "usr_038",
+    "full_name": "Elena Petrova (38)",
+    "age": 43,
+    "gender": "Female",
+    "phone": "+1 555-363-2179",
+    "email": "elena.petrova@finspark-vault.com",
+    "address": "Suite 138, Financial District",
+    "country": "Japan",
+    "city": "Tokyo",
+    "bank": "ICICI Bank",
+    "account_number": "ACC132018177266",
+    "account_type": "Standard Checking",
+    "balance": 590336,
+    "device_id": "dev_pixel_8_pro",
+    "home_location": "Tokyo, Japan",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 10,
+        "count": 30
+      },
+      {
+        "hour": 16,
+        "count": 20
+      }
+    ],
+    "average_transaction": 242,
+    "trusted_devices": [
+      "dev_pixel_8_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Tokyo, Japan"
+    ],
+    "beneficiaries": [
+      "bene_trust_38_1",
+      "bene_trust_38_2"
+    ],
+    "historical_risk_score": 6,
+    "current_risk_score": 9,
+    "fraud_history": "Clear",
+    "occupation": "Freelance Designer"
+  },
+  {
+    "user_id": "usr_039",
+    "full_name": "Zoe Wright (39)",
+    "age": 70,
+    "gender": "Male",
+    "phone": "+1 555-647-6723",
+    "email": "zoe.wright@finspark-vault.com",
+    "address": "Suite 139, Financial District",
+    "country": "Singapore",
+    "city": "Singapore",
+    "bank": "Axis Bank",
+    "account_number": "ACC459907840490",
+    "account_type": "Corporate Ledger",
+    "balance": 54254,
+    "device_id": "dev_thinkpad_x1",
+    "home_location": "Singapore, Singapore",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 10,
+        "count": 30
+      },
+      {
+        "hour": 17,
+        "count": 20
+      }
+    ],
+    "average_transaction": 2745,
+    "trusted_devices": [
+      "dev_thinkpad_x1",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Singapore, Singapore"
+    ],
+    "beneficiaries": [
+      "bene_trust_39_1",
+      "bene_trust_39_2"
+    ],
+    "historical_risk_score": 7,
+    "current_risk_score": 12,
+    "fraud_history": "Clear",
+    "occupation": "Student"
+  },
+  {
+    "user_id": "usr_040",
+    "full_name": "Aarav Mehta (40)",
+    "age": 37,
+    "gender": "Male",
+    "phone": "+91 9855924679",
+    "email": "aarav.mehta@finspark-vault.com",
+    "address": "Suite 140, Financial District",
+    "country": "India",
+    "city": "Mumbai",
+    "bank": "Barclays",
+    "account_number": "ACC427362096913",
+    "account_type": "HNW Wealth",
+    "balance": 331597,
+    "device_id": "dev_samsung_ultra",
+    "home_location": "Mumbai, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 8,
+        "count": 30
+      },
+      {
+        "hour": 17,
+        "count": 20
+      }
+    ],
+    "average_transaction": 756,
+    "trusted_devices": [
+      "dev_samsung_ultra",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Mumbai, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_40_1",
+      "bene_trust_40_2"
+    ],
+    "historical_risk_score": 11,
+    "current_risk_score": 18,
+    "fraud_history": "Clear",
+    "occupation": "Software Engineer"
+  },
+  {
+    "user_id": "usr_041",
+    "full_name": "Emma Watson (41)",
+    "age": 65,
+    "gender": "Female",
+    "phone": "+1 555-579-2925",
+    "email": "emma.watson@finspark-vault.com",
+    "address": "Suite 141, Financial District",
+    "country": "India",
+    "city": "New Delhi",
+    "bank": "HSBC",
+    "account_number": "ACC933437803118",
+    "account_type": "Standard Checking",
+    "balance": 380051,
+    "device_id": "dev_ipad_pro_12",
+    "home_location": "New Delhi, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 10,
+        "count": 30
+      },
+      {
+        "hour": 14,
+        "count": 20
+      }
+    ],
+    "average_transaction": 3350,
+    "trusted_devices": [
+      "dev_ipad_pro_12",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "New Delhi, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_41_1",
+      "bene_trust_41_2"
+    ],
+    "historical_risk_score": 5,
+    "current_risk_score": 18,
+    "fraud_history": "Clear",
+    "occupation": "Financial Analyst"
+  },
+  {
+    "user_id": "usr_042",
+    "full_name": "Rohan Sharma (42)",
+    "age": 46,
+    "gender": "Male",
+    "phone": "+91 9874647178",
+    "email": "rohan.sharma@finspark-vault.com",
+    "address": "Suite 142, Financial District",
+    "country": "India",
+    "city": "Bengaluru",
+    "bank": "JPMorgan Chase",
+    "account_number": "ACC643074238577",
+    "account_type": "Corporate Ledger",
+    "balance": 294457,
+    "device_id": "dev_iphone_15_pro",
+    "home_location": "Bengaluru, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 8,
+        "count": 30
+      },
+      {
+        "hour": 14,
+        "count": 20
+      }
+    ],
+    "average_transaction": 238,
+    "trusted_devices": [
+      "dev_iphone_15_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Bengaluru, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_42_1",
+      "bene_trust_42_2"
+    ],
+    "historical_risk_score": 15,
+    "current_risk_score": 5,
+    "fraud_history": "Clear",
+    "occupation": "Consultant"
+  },
+  {
+    "user_id": "usr_043",
+    "full_name": "Diya Patel (43)",
+    "age": 42,
+    "gender": "Female",
+    "phone": "+91 9831906028",
+    "email": "diya.patel@finspark-vault.com",
+    "address": "Suite 143, Financial District",
+    "country": "India",
+    "city": "Chennai",
+    "bank": "Deutsche Bank",
+    "account_number": "ACC455113122074",
+    "account_type": "Standard Checking",
+    "balance": 565753,
+    "device_id": "dev_macbook_m3",
+    "home_location": "Chennai, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 11,
+        "count": 30
+      },
+      {
+        "hour": 15,
+        "count": 20
+      }
+    ],
+    "average_transaction": 3707,
+    "trusted_devices": [
+      "dev_macbook_m3",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Chennai, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_43_1",
+      "bene_trust_43_2"
+    ],
+    "historical_risk_score": 9,
+    "current_risk_score": 7,
+    "fraud_history": "Clear",
+    "occupation": "Medical Doctor"
+  },
+  {
+    "user_id": "usr_044",
+    "full_name": "James Wilson (44)",
+    "age": 63,
+    "gender": "Female",
+    "phone": "+1 555-253-2066",
+    "email": "james.wilson@finspark-vault.com",
+    "address": "Suite 144, Financial District",
+    "country": "India",
+    "city": "Kolkata",
+    "bank": "Citibank",
+    "account_number": "ACC307743591475",
+    "account_type": "HNW Wealth",
+    "balance": 624587,
+    "device_id": "dev_pixel_8_pro",
+    "home_location": "Kolkata, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 18,
+        "count": 20
+      }
+    ],
+    "average_transaction": 3629,
+    "trusted_devices": [
+      "dev_pixel_8_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Kolkata, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_44_1",
+      "bene_trust_44_2"
+    ],
+    "historical_risk_score": 7,
+    "current_risk_score": 16,
+    "fraud_history": "Clear",
+    "occupation": "Business Owner"
+  },
+  {
+    "user_id": "usr_045",
+    "full_name": "Aditi Sen (45)",
+    "age": 27,
+    "gender": "Female",
+    "phone": "+91 9836870556",
+    "email": "aditi.sen@finspark-vault.com",
+    "address": "Suite 145, Financial District",
+    "country": "UK",
+    "city": "London",
+    "bank": "State Bank of India",
+    "account_number": "ACC426894121642",
+    "account_type": "Corporate Ledger",
+    "balance": 433626,
+    "device_id": "dev_thinkpad_x1",
+    "home_location": "London, UK",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 16,
+        "count": 20
+      }
+    ],
+    "average_transaction": 1784,
+    "trusted_devices": [
+      "dev_thinkpad_x1",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "London, UK"
+    ],
+    "beneficiaries": [
+      "bene_trust_45_1",
+      "bene_trust_45_2"
+    ],
+    "historical_risk_score": 14,
+    "current_risk_score": 7,
+    "fraud_history": "Clear",
+    "occupation": "Crypto Asset Trader"
+  },
+  {
+    "user_id": "usr_046",
+    "full_name": "Michael Brown (46)",
+    "age": 43,
+    "gender": "Female",
+    "phone": "+1 555-869-6013",
+    "email": "michael.brown@finspark-vault.com",
+    "address": "Suite 146, Financial District",
+    "country": "USA",
+    "city": "New York",
+    "bank": "HDFC Bank",
+    "account_number": "ACC160933461974",
+    "account_type": "Standard Checking",
+    "balance": 639682,
+    "device_id": "dev_samsung_ultra",
+    "home_location": "New York, USA",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 11,
+        "count": 30
+      },
+      {
+        "hour": 17,
+        "count": 20
+      }
+    ],
+    "average_transaction": 1972,
+    "trusted_devices": [
+      "dev_samsung_ultra",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "New York, USA"
+    ],
+    "beneficiaries": [
+      "bene_trust_46_1",
+      "bene_trust_46_2"
+    ],
+    "historical_risk_score": 17,
+    "current_risk_score": 17,
+    "fraud_history": "Clear",
+    "occupation": "Freelance Designer"
+  },
+  {
+    "user_id": "usr_047",
+    "full_name": "Emily Taylor (47)",
+    "age": 43,
+    "gender": "Female",
+    "phone": "+1 555-494-7989",
+    "email": "emily.taylor@finspark-vault.com",
+    "address": "Suite 147, Financial District",
+    "country": "France",
+    "city": "Paris",
+    "bank": "ICICI Bank",
+    "account_number": "ACC677717329226",
+    "account_type": "Standard Checking",
+    "balance": 482756,
+    "device_id": "dev_ipad_pro_12",
+    "home_location": "Paris, France",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 8,
+        "count": 30
+      },
+      {
+        "hour": 18,
+        "count": 20
+      }
+    ],
+    "average_transaction": 2139,
+    "trusted_devices": [
+      "dev_ipad_pro_12",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Paris, France"
+    ],
+    "beneficiaries": [
+      "bene_trust_47_1",
+      "bene_trust_47_2"
+    ],
+    "historical_risk_score": 15,
+    "current_risk_score": 16,
+    "fraud_history": "Clear",
+    "occupation": "Student"
+  },
+  {
+    "user_id": "usr_048",
+    "full_name": "Arjun Verma (48)",
+    "age": 49,
+    "gender": "Female",
+    "phone": "+91 9887244906",
+    "email": "arjun.verma@finspark-vault.com",
+    "address": "Suite 148, Financial District",
+    "country": "Japan",
+    "city": "Tokyo",
+    "bank": "Axis Bank",
+    "account_number": "ACC348400867468",
+    "account_type": "HNW Wealth",
+    "balance": 273617,
+    "device_id": "dev_iphone_15_pro",
+    "home_location": "Tokyo, Japan",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 8,
+        "count": 30
+      },
+      {
+        "hour": 14,
+        "count": 20
+      }
+    ],
+    "average_transaction": 2677,
+    "trusted_devices": [
+      "dev_iphone_15_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Tokyo, Japan"
+    ],
+    "beneficiaries": [
+      "bene_trust_48_1",
+      "bene_trust_48_2"
+    ],
+    "historical_risk_score": 9,
+    "current_risk_score": 5,
+    "fraud_history": "Clear",
+    "occupation": "Software Engineer"
+  },
+  {
+    "user_id": "usr_049",
+    "full_name": "Kavya Reddy (49)",
+    "age": 51,
+    "gender": "Male",
+    "phone": "+91 9850467391",
+    "email": "kavya.reddy@finspark-vault.com",
+    "address": "Suite 149, Financial District",
+    "country": "Singapore",
+    "city": "Singapore",
+    "bank": "Barclays",
+    "account_number": "ACC723614333601",
+    "account_type": "Standard Checking",
+    "balance": 47666,
+    "device_id": "dev_macbook_m3",
+    "home_location": "Singapore, Singapore",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 8,
+        "count": 30
+      },
+      {
+        "hour": 16,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4315,
+    "trusted_devices": [
+      "dev_macbook_m3",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Singapore, Singapore"
+    ],
+    "beneficiaries": [
+      "bene_trust_49_1",
+      "bene_trust_49_2"
+    ],
+    "historical_risk_score": 6,
+    "current_risk_score": 17,
+    "fraud_history": "Clear",
+    "occupation": "Financial Analyst"
+  },
+  {
+    "user_id": "usr_050",
+    "full_name": "Hans Schmidt (50)",
+    "age": 34,
+    "gender": "Female",
+    "phone": "+1 555-844-9095",
+    "email": "hans.schmidt@finspark-vault.com",
+    "address": "Suite 150, Financial District",
+    "country": "India",
+    "city": "Mumbai",
+    "bank": "HSBC",
+    "account_number": "ACC680933069289",
+    "account_type": "Standard Checking",
+    "balance": 137892,
+    "device_id": "dev_pixel_8_pro",
+    "home_location": "Mumbai, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 11,
+        "count": 30
+      },
+      {
+        "hour": 17,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4519,
+    "trusted_devices": [
+      "dev_pixel_8_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Mumbai, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_50_1",
+      "bene_trust_50_2"
+    ],
+    "historical_risk_score": 14,
+    "current_risk_score": 19,
+    "fraud_history": "Clear",
+    "occupation": "Consultant"
+  },
+  {
+    "user_id": "usr_051",
+    "full_name": "Amelie Laurent (51)",
+    "age": 28,
+    "gender": "Male",
+    "phone": "+1 555-632-8131",
+    "email": "amelie.laurent@finspark-vault.com",
+    "address": "Suite 151, Financial District",
+    "country": "India",
+    "city": "New Delhi",
+    "bank": "JPMorgan Chase",
+    "account_number": "ACC943043082101",
+    "account_type": "Corporate Ledger",
+    "balance": 102076,
+    "device_id": "dev_thinkpad_x1",
+    "home_location": "New Delhi, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 10,
+        "count": 30
+      },
+      {
+        "hour": 17,
+        "count": 20
+      }
+    ],
+    "average_transaction": 3910,
+    "trusted_devices": [
+      "dev_thinkpad_x1",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "New Delhi, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_51_1",
+      "bene_trust_51_2"
+    ],
+    "historical_risk_score": 7,
+    "current_risk_score": 13,
+    "fraud_history": "Clear",
+    "occupation": "Medical Doctor"
+  },
+  {
+    "user_id": "usr_052",
+    "full_name": "Yuki Tanaka (52)",
+    "age": 46,
+    "gender": "Female",
+    "phone": "+1 555-295-9392",
+    "email": "yuki.tanaka@finspark-vault.com",
+    "address": "Suite 152, Financial District",
+    "country": "India",
+    "city": "Bengaluru",
+    "bank": "Deutsche Bank",
+    "account_number": "ACC845652391681",
+    "account_type": "HNW Wealth",
+    "balance": 487478,
+    "device_id": "dev_samsung_ultra",
+    "home_location": "Bengaluru, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 15,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4409,
+    "trusted_devices": [
+      "dev_samsung_ultra",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Bengaluru, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_52_1",
+      "bene_trust_52_2"
+    ],
+    "historical_risk_score": 19,
+    "current_risk_score": 10,
+    "fraud_history": "Clear",
+    "occupation": "Business Owner"
+  },
+  {
+    "user_id": "usr_053",
+    "full_name": "Kenji Sato (53)",
+    "age": 60,
+    "gender": "Female",
+    "phone": "+1 555-803-8125",
+    "email": "kenji.sato@finspark-vault.com",
+    "address": "Suite 153, Financial District",
+    "country": "India",
+    "city": "Chennai",
+    "bank": "Citibank",
+    "account_number": "ACC384721083327",
+    "account_type": "Standard Checking",
+    "balance": 803135,
+    "device_id": "dev_ipad_pro_12",
+    "home_location": "Chennai, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 11,
+        "count": 30
+      },
+      {
+        "hour": 14,
+        "count": 20
+      }
+    ],
+    "average_transaction": 3528,
+    "trusted_devices": [
+      "dev_ipad_pro_12",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Chennai, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_53_1",
+      "bene_trust_53_2"
+    ],
+    "historical_risk_score": 15,
+    "current_risk_score": 19,
+    "fraud_history": "Clear",
+    "occupation": "Crypto Asset Trader"
+  },
+  {
+    "user_id": "usr_054",
+    "full_name": "Aditya Roy (54)",
+    "age": 47,
+    "gender": "Female",
+    "phone": "+91 9893921322",
+    "email": "aditya.roy@finspark-vault.com",
+    "address": "Suite 154, Financial District",
+    "country": "India",
+    "city": "Kolkata",
+    "bank": "State Bank of India",
+    "account_number": "ACC931565265187",
+    "account_type": "Corporate Ledger",
+    "balance": 119905,
+    "device_id": "dev_iphone_15_pro",
+    "home_location": "Kolkata, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 11,
+        "count": 30
+      },
+      {
+        "hour": 16,
+        "count": 20
+      }
+    ],
+    "average_transaction": 5058,
+    "trusted_devices": [
+      "dev_iphone_15_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Kolkata, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_54_1",
+      "bene_trust_54_2"
+    ],
+    "historical_risk_score": 19,
+    "current_risk_score": 8,
+    "fraud_history": "Clear",
+    "occupation": "Freelance Designer"
+  },
+  {
+    "user_id": "usr_055",
+    "full_name": "Isabella Rossi (55)",
+    "age": 66,
+    "gender": "Male",
+    "phone": "+1 555-480-8601",
+    "email": "isabella.rossi@finspark-vault.com",
+    "address": "Suite 155, Financial District",
+    "country": "UK",
+    "city": "London",
+    "bank": "HDFC Bank",
+    "account_number": "ACC983568110166",
+    "account_type": "Standard Checking",
+    "balance": 799581,
+    "device_id": "dev_macbook_m3",
+    "home_location": "London, UK",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 15,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4682,
+    "trusted_devices": [
+      "dev_macbook_m3",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "London, UK"
+    ],
+    "beneficiaries": [
+      "bene_trust_55_1",
+      "bene_trust_55_2"
+    ],
+    "historical_risk_score": 6,
+    "current_risk_score": 12,
+    "fraud_history": "Clear",
+    "occupation": "Student"
+  },
+  {
+    "user_id": "usr_056",
+    "full_name": "Mateo Fernandez (56)",
+    "age": 30,
+    "gender": "Female",
+    "phone": "+1 555-573-6166",
+    "email": "mateo.fernandez@finspark-vault.com",
+    "address": "Suite 156, Financial District",
+    "country": "USA",
+    "city": "New York",
+    "bank": "ICICI Bank",
+    "account_number": "ACC762600458773",
+    "account_type": "HNW Wealth",
+    "balance": 803045,
+    "device_id": "dev_pixel_8_pro",
+    "home_location": "New York, USA",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 10,
+        "count": 30
+      },
+      {
+        "hour": 17,
+        "count": 20
+      }
+    ],
+    "average_transaction": 1563,
+    "trusted_devices": [
+      "dev_pixel_8_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "New York, USA"
+    ],
+    "beneficiaries": [
+      "bene_trust_56_1",
+      "bene_trust_56_2"
+    ],
+    "historical_risk_score": 18,
+    "current_risk_score": 5,
+    "fraud_history": "Clear",
+    "occupation": "Software Engineer"
+  },
+  {
+    "user_id": "usr_057",
+    "full_name": "Lucas Silva (57)",
+    "age": 21,
+    "gender": "Female",
+    "phone": "+1 555-617-1863",
+    "email": "lucas.silva@finspark-vault.com",
+    "address": "Suite 157, Financial District",
+    "country": "France",
+    "city": "Paris",
+    "bank": "Axis Bank",
+    "account_number": "ACC183822903687",
+    "account_type": "Corporate Ledger",
+    "balance": 349857,
+    "device_id": "dev_thinkpad_x1",
+    "home_location": "Paris, France",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 11,
+        "count": 30
+      },
+      {
+        "hour": 15,
+        "count": 20
+      }
+    ],
+    "average_transaction": 918,
+    "trusted_devices": [
+      "dev_thinkpad_x1",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Paris, France"
+    ],
+    "beneficiaries": [
+      "bene_trust_57_1",
+      "bene_trust_57_2"
+    ],
+    "historical_risk_score": 14,
+    "current_risk_score": 15,
+    "fraud_history": "Clear",
+    "occupation": "Financial Analyst"
+  },
+  {
+    "user_id": "usr_058",
+    "full_name": "Elena Petrova (58)",
+    "age": 59,
+    "gender": "Female",
+    "phone": "+1 555-634-2690",
+    "email": "elena.petrova@finspark-vault.com",
+    "address": "Suite 158, Financial District",
+    "country": "Japan",
+    "city": "Tokyo",
+    "bank": "Barclays",
+    "account_number": "ACC589866668191",
+    "account_type": "Standard Checking",
+    "balance": 402547,
+    "device_id": "dev_samsung_ultra",
+    "home_location": "Tokyo, Japan",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 17,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4999,
+    "trusted_devices": [
+      "dev_samsung_ultra",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Tokyo, Japan"
+    ],
+    "beneficiaries": [
+      "bene_trust_58_1",
+      "bene_trust_58_2"
+    ],
+    "historical_risk_score": 18,
+    "current_risk_score": 5,
+    "fraud_history": "Clear",
+    "occupation": "Consultant"
+  },
+  {
+    "user_id": "usr_059",
+    "full_name": "Zoe Wright (59)",
+    "age": 59,
+    "gender": "Male",
+    "phone": "+1 555-536-1922",
+    "email": "zoe.wright@finspark-vault.com",
+    "address": "Suite 159, Financial District",
+    "country": "Singapore",
+    "city": "Singapore",
+    "bank": "HSBC",
+    "account_number": "ACC692422464590",
+    "account_type": "Standard Checking",
+    "balance": 663939,
+    "device_id": "dev_ipad_pro_12",
+    "home_location": "Singapore, Singapore",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 14,
+        "count": 20
+      }
+    ],
+    "average_transaction": 2967,
+    "trusted_devices": [
+      "dev_ipad_pro_12",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Singapore, Singapore"
+    ],
+    "beneficiaries": [
+      "bene_trust_59_1",
+      "bene_trust_59_2"
+    ],
+    "historical_risk_score": 16,
+    "current_risk_score": 13,
+    "fraud_history": "Clear",
+    "occupation": "Medical Doctor"
+  },
+  {
+    "user_id": "usr_060",
+    "full_name": "John Smith (60)",
+    "age": 59,
+    "gender": "Male",
+    "phone": "+1 555-104-1346",
+    "email": "john.smith@finspark-vault.com",
+    "address": "Suite 160, Financial District",
+    "country": "India",
+    "city": "Mumbai",
+    "bank": "JPMorgan Chase",
+    "account_number": "ACC691498407509",
+    "account_type": "HNW Wealth",
+    "balance": 120286,
+    "device_id": "dev_iphone_15_pro",
+    "home_location": "Mumbai, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 11,
+        "count": 30
+      },
+      {
+        "hour": 15,
+        "count": 20
+      }
+    ],
+    "average_transaction": 1929,
+    "trusted_devices": [
+      "dev_iphone_15_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Mumbai, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_60_1",
+      "bene_trust_60_2"
+    ],
+    "historical_risk_score": 11,
+    "current_risk_score": 17,
+    "fraud_history": "Clear",
+    "occupation": "Business Owner"
+  },
+  {
+    "user_id": "usr_061",
+    "full_name": "Emma Watson (61)",
+    "age": 26,
+    "gender": "Female",
+    "phone": "+1 555-875-9739",
+    "email": "emma.watson@finspark-vault.com",
+    "address": "Suite 161, Financial District",
+    "country": "India",
+    "city": "New Delhi",
+    "bank": "Deutsche Bank",
+    "account_number": "ACC275606594444",
+    "account_type": "Standard Checking",
+    "balance": 490413,
+    "device_id": "dev_macbook_m3",
+    "home_location": "New Delhi, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 18,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4440,
+    "trusted_devices": [
+      "dev_macbook_m3",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "New Delhi, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_61_1",
+      "bene_trust_61_2"
+    ],
+    "historical_risk_score": 6,
+    "current_risk_score": 8,
+    "fraud_history": "Clear",
+    "occupation": "Crypto Asset Trader"
+  },
+  {
+    "user_id": "usr_062",
+    "full_name": "Rohan Sharma (62)",
+    "age": 68,
+    "gender": "Male",
+    "phone": "+91 9813373831",
+    "email": "rohan.sharma@finspark-vault.com",
+    "address": "Suite 162, Financial District",
+    "country": "India",
+    "city": "Bengaluru",
+    "bank": "Citibank",
+    "account_number": "ACC609710676270",
+    "account_type": "Standard Checking",
+    "balance": 140559,
+    "device_id": "dev_pixel_8_pro",
+    "home_location": "Bengaluru, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 8,
+        "count": 30
+      },
+      {
+        "hour": 15,
+        "count": 20
+      }
+    ],
+    "average_transaction": 2614,
+    "trusted_devices": [
+      "dev_pixel_8_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Bengaluru, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_62_1",
+      "bene_trust_62_2"
+    ],
+    "historical_risk_score": 16,
+    "current_risk_score": 7,
+    "fraud_history": "Clear",
+    "occupation": "Freelance Designer"
+  },
+  {
+    "user_id": "usr_063",
+    "full_name": "Sophia Dubois (63)",
+    "age": 60,
+    "gender": "Female",
+    "phone": "+1 555-919-4993",
+    "email": "sophia.dubois@finspark-vault.com",
+    "address": "Suite 163, Financial District",
+    "country": "India",
+    "city": "Chennai",
+    "bank": "State Bank of India",
+    "account_number": "ACC268007101434",
+    "account_type": "Corporate Ledger",
+    "balance": 116116,
+    "device_id": "dev_thinkpad_x1",
+    "home_location": "Chennai, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 10,
+        "count": 30
+      },
+      {
+        "hour": 16,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4862,
+    "trusted_devices": [
+      "dev_thinkpad_x1",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Chennai, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_63_1",
+      "bene_trust_63_2"
+    ],
+    "historical_risk_score": 7,
+    "current_risk_score": 8,
+    "fraud_history": "Clear",
+    "occupation": "Student"
+  },
+  {
+    "user_id": "usr_064",
+    "full_name": "James Wilson (64)",
+    "age": 45,
+    "gender": "Male",
+    "phone": "+1 555-918-3810",
+    "email": "james.wilson@finspark-vault.com",
+    "address": "Suite 164, Financial District",
+    "country": "India",
+    "city": "Kolkata",
+    "bank": "HDFC Bank",
+    "account_number": "ACC622407221607",
+    "account_type": "HNW Wealth",
+    "balance": 667743,
+    "device_id": "dev_samsung_ultra",
+    "home_location": "Kolkata, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 11,
+        "count": 30
+      },
+      {
+        "hour": 18,
+        "count": 20
+      }
+    ],
+    "average_transaction": 3422,
+    "trusted_devices": [
+      "dev_samsung_ultra",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Kolkata, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_64_1",
+      "bene_trust_64_2"
+    ],
+    "historical_risk_score": 6,
+    "current_risk_score": 10,
+    "fraud_history": "Clear",
+    "occupation": "Software Engineer"
+  },
+  {
+    "user_id": "usr_065",
+    "full_name": "Aditi Sen (65)",
+    "age": 65,
+    "gender": "Female",
+    "phone": "+91 9892202559",
+    "email": "aditi.sen@finspark-vault.com",
+    "address": "Suite 165, Financial District",
+    "country": "UK",
+    "city": "London",
+    "bank": "ICICI Bank",
+    "account_number": "ACC419911423022",
+    "account_type": "Standard Checking",
+    "balance": 32330,
+    "device_id": "dev_ipad_pro_12",
+    "home_location": "London, UK",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 10,
+        "count": 30
+      },
+      {
+        "hour": 16,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4689,
+    "trusted_devices": [
+      "dev_ipad_pro_12",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "London, UK"
+    ],
+    "beneficiaries": [
+      "bene_trust_65_1",
+      "bene_trust_65_2"
+    ],
+    "historical_risk_score": 12,
+    "current_risk_score": 19,
+    "fraud_history": "Clear",
+    "occupation": "Financial Analyst"
+  },
+  {
+    "user_id": "usr_066",
+    "full_name": "Vihaan Gupta (66)",
+    "age": 54,
+    "gender": "Male",
+    "phone": "+91 9893261354",
+    "email": "vihaan.gupta@finspark-vault.com",
+    "address": "Suite 166, Financial District",
+    "country": "USA",
+    "city": "New York",
+    "bank": "Axis Bank",
+    "account_number": "ACC546809617762",
+    "account_type": "Corporate Ledger",
+    "balance": 626767,
+    "device_id": "dev_iphone_15_pro",
+    "home_location": "New York, USA",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 11,
+        "count": 30
+      },
+      {
+        "hour": 17,
+        "count": 20
+      }
+    ],
+    "average_transaction": 3864,
+    "trusted_devices": [
+      "dev_iphone_15_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "New York, USA"
+    ],
+    "beneficiaries": [
+      "bene_trust_66_1",
+      "bene_trust_66_2"
+    ],
+    "historical_risk_score": 18,
+    "current_risk_score": 9,
+    "fraud_history": "Clear",
+    "occupation": "Consultant"
+  },
+  {
+    "user_id": "usr_067",
+    "full_name": "Sneha Rao (67)",
+    "age": 34,
+    "gender": "Female",
+    "phone": "+91 9860542960",
+    "email": "sneha.rao@finspark-vault.com",
+    "address": "Suite 167, Financial District",
+    "country": "France",
+    "city": "Paris",
+    "bank": "Barclays",
+    "account_number": "ACC997122943917",
+    "account_type": "Standard Checking",
+    "balance": 66566,
+    "device_id": "dev_macbook_m3",
+    "home_location": "Paris, France",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 11,
+        "count": 30
+      },
+      {
+        "hour": 18,
+        "count": 20
+      }
+    ],
+    "average_transaction": 2937,
+    "trusted_devices": [
+      "dev_macbook_m3",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Paris, France"
+    ],
+    "beneficiaries": [
+      "bene_trust_67_1",
+      "bene_trust_67_2"
+    ],
+    "historical_risk_score": 7,
+    "current_risk_score": 9,
+    "fraud_history": "Clear",
+    "occupation": "Medical Doctor"
+  },
+  {
+    "user_id": "usr_068",
+    "full_name": "Daniel Davies (68)",
+    "age": 70,
+    "gender": "Female",
+    "phone": "+1 555-383-3595",
+    "email": "daniel.davies@finspark-vault.com",
+    "address": "Suite 168, Financial District",
+    "country": "Japan",
+    "city": "Tokyo",
+    "bank": "HSBC",
+    "account_number": "ACC723867814496",
+    "account_type": "HNW Wealth",
+    "balance": 199808,
+    "device_id": "dev_pixel_8_pro",
+    "home_location": "Tokyo, Japan",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 8,
+        "count": 30
+      },
+      {
+        "hour": 15,
+        "count": 20
+      }
+    ],
+    "average_transaction": 579,
+    "trusted_devices": [
+      "dev_pixel_8_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Tokyo, Japan"
+    ],
+    "beneficiaries": [
+      "bene_trust_68_1",
+      "bene_trust_68_2"
+    ],
+    "historical_risk_score": 16,
+    "current_risk_score": 8,
+    "fraud_history": "Clear",
+    "occupation": "Business Owner"
+  },
+  {
+    "user_id": "usr_069",
+    "full_name": "Kavya Reddy (69)",
+    "age": 24,
+    "gender": "Female",
+    "phone": "+91 9826303723",
+    "email": "kavya.reddy@finspark-vault.com",
+    "address": "Suite 169, Financial District",
+    "country": "Singapore",
+    "city": "Singapore",
+    "bank": "JPMorgan Chase",
+    "account_number": "ACC255161226871",
+    "account_type": "Corporate Ledger",
+    "balance": 513927,
+    "device_id": "dev_thinkpad_x1",
+    "home_location": "Singapore, Singapore",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 10,
+        "count": 30
+      },
+      {
+        "hour": 17,
+        "count": 20
+      }
+    ],
+    "average_transaction": 2145,
+    "trusted_devices": [
+      "dev_thinkpad_x1",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Singapore, Singapore"
+    ],
+    "beneficiaries": [
+      "bene_trust_69_1",
+      "bene_trust_69_2"
+    ],
+    "historical_risk_score": 16,
+    "current_risk_score": 13,
+    "fraud_history": "Clear",
+    "occupation": "Crypto Asset Trader"
+  },
+  {
+    "user_id": "usr_070",
+    "full_name": "Amit Mishra (70)",
+    "age": 42,
+    "gender": "Male",
+    "phone": "+91 9820971254",
+    "email": "amit.mishra@finspark-vault.com",
+    "address": "Suite 170, Financial District",
+    "country": "India",
+    "city": "Mumbai",
+    "bank": "Deutsche Bank",
+    "account_number": "ACC263249002384",
+    "account_type": "Standard Checking",
+    "balance": 208964,
+    "device_id": "dev_samsung_ultra",
+    "home_location": "Mumbai, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 11,
+        "count": 30
+      },
+      {
+        "hour": 15,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4142,
+    "trusted_devices": [
+      "dev_samsung_ultra",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Mumbai, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_70_1",
+      "bene_trust_70_2"
+    ],
+    "historical_risk_score": 16,
+    "current_risk_score": 11,
+    "fraud_history": "Clear",
+    "occupation": "Freelance Designer"
+  },
+  {
+    "user_id": "usr_071",
+    "full_name": "Priyanka Bose (71)",
+    "age": 25,
+    "gender": "Female",
+    "phone": "+91 9896177383",
+    "email": "priyanka.bose@finspark-vault.com",
+    "address": "Suite 171, Financial District",
+    "country": "India",
+    "city": "New Delhi",
+    "bank": "Citibank",
+    "account_number": "ACC658990376327",
+    "account_type": "Standard Checking",
+    "balance": 271396,
+    "device_id": "dev_ipad_pro_12",
+    "home_location": "New Delhi, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 16,
+        "count": 20
+      }
+    ],
+    "average_transaction": 3624,
+    "trusted_devices": [
+      "dev_ipad_pro_12",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "New Delhi, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_71_1",
+      "bene_trust_71_2"
+    ],
+    "historical_risk_score": 12,
+    "current_risk_score": 16,
+    "fraud_history": "Clear",
+    "occupation": "Student"
+  },
+  {
+    "user_id": "usr_072",
+    "full_name": "Vikram Joshi (72)",
+    "age": 40,
+    "gender": "Female",
+    "phone": "+91 9886857398",
+    "email": "vikram.joshi@finspark-vault.com",
+    "address": "Suite 172, Financial District",
+    "country": "India",
+    "city": "Bengaluru",
+    "bank": "State Bank of India",
+    "account_number": "ACC446701988373",
+    "account_type": "HNW Wealth",
+    "balance": 230247,
+    "device_id": "dev_iphone_15_pro",
+    "home_location": "Bengaluru, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 18,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4585,
+    "trusted_devices": [
+      "dev_iphone_15_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Bengaluru, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_72_1",
+      "bene_trust_72_2"
+    ],
+    "historical_risk_score": 18,
+    "current_risk_score": 11,
+    "fraud_history": "1 Flagged Investigation (Resolved)",
+    "occupation": "Software Engineer"
+  },
+  {
+    "user_id": "usr_073",
+    "full_name": "Kenji Sato (73)",
+    "age": 61,
+    "gender": "Female",
+    "phone": "+1 555-534-8594",
+    "email": "kenji.sato@finspark-vault.com",
+    "address": "Suite 173, Financial District",
+    "country": "India",
+    "city": "Chennai",
+    "bank": "HDFC Bank",
+    "account_number": "ACC845650887596",
+    "account_type": "Standard Checking",
+    "balance": 252330,
+    "device_id": "dev_macbook_m3",
+    "home_location": "Chennai, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 10,
+        "count": 30
+      },
+      {
+        "hour": 17,
+        "count": 20
+      }
+    ],
+    "average_transaction": 5006,
+    "trusted_devices": [
+      "dev_macbook_m3",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Chennai, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_73_1",
+      "bene_trust_73_2"
+    ],
+    "historical_risk_score": 18,
+    "current_risk_score": 18,
+    "fraud_history": "Clear",
+    "occupation": "Financial Analyst"
+  },
+  {
+    "user_id": "usr_074",
+    "full_name": "Aditya Roy (74)",
+    "age": 53,
+    "gender": "Male",
+    "phone": "+91 9830832386",
+    "email": "aditya.roy@finspark-vault.com",
+    "address": "Suite 174, Financial District",
+    "country": "India",
+    "city": "Kolkata",
+    "bank": "ICICI Bank",
+    "account_number": "ACC147508733461",
+    "account_type": "Standard Checking",
+    "balance": 201884,
+    "device_id": "dev_pixel_8_pro",
+    "home_location": "Kolkata, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 11,
+        "count": 30
+      },
+      {
+        "hour": 14,
+        "count": 20
+      }
+    ],
+    "average_transaction": 1254,
+    "trusted_devices": [
+      "dev_pixel_8_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Kolkata, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_74_1",
+      "bene_trust_74_2"
+    ],
+    "historical_risk_score": 7,
+    "current_risk_score": 18,
+    "fraud_history": "Clear",
+    "occupation": "Consultant"
+  },
+  {
+    "user_id": "usr_075",
+    "full_name": "Isabella Rossi (75)",
+    "age": 34,
+    "gender": "Male",
+    "phone": "+1 555-945-8789",
+    "email": "isabella.rossi@finspark-vault.com",
+    "address": "Suite 175, Financial District",
+    "country": "UK",
+    "city": "London",
+    "bank": "Axis Bank",
+    "account_number": "ACC132943926425",
+    "account_type": "Corporate Ledger",
+    "balance": 668209,
+    "device_id": "dev_thinkpad_x1",
+    "home_location": "London, UK",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 15,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4936,
+    "trusted_devices": [
+      "dev_thinkpad_x1",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "London, UK"
+    ],
+    "beneficiaries": [
+      "bene_trust_75_1",
+      "bene_trust_75_2"
+    ],
+    "historical_risk_score": 9,
+    "current_risk_score": 14,
+    "fraud_history": "Clear",
+    "occupation": "Medical Doctor"
+  },
+  {
+    "user_id": "usr_076",
+    "full_name": "Yash Kulkarni (76)",
+    "age": 67,
+    "gender": "Male",
+    "phone": "+91 9852326369",
+    "email": "yash.kulkarni@finspark-vault.com",
+    "address": "Suite 176, Financial District",
+    "country": "USA",
+    "city": "New York",
+    "bank": "Barclays",
+    "account_number": "ACC450419031422",
+    "account_type": "HNW Wealth",
+    "balance": 153799,
+    "device_id": "dev_samsung_ultra",
+    "home_location": "New York, USA",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 15,
+        "count": 20
+      }
+    ],
+    "average_transaction": 3449,
+    "trusted_devices": [
+      "dev_samsung_ultra",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "New York, USA"
+    ],
+    "beneficiaries": [
+      "bene_trust_76_1",
+      "bene_trust_76_2"
+    ],
+    "historical_risk_score": 7,
+    "current_risk_score": 15,
+    "fraud_history": "Clear",
+    "occupation": "Business Owner"
+  },
+  {
+    "user_id": "usr_077",
+    "full_name": "Tanvi Hegde (77)",
+    "age": 69,
+    "gender": "Male",
+    "phone": "+91 9833355351",
+    "email": "tanvi.hegde@finspark-vault.com",
+    "address": "Suite 177, Financial District",
+    "country": "France",
+    "city": "Paris",
+    "bank": "HSBC",
+    "account_number": "ACC311503035139",
+    "account_type": "Standard Checking",
+    "balance": 779889,
+    "device_id": "dev_ipad_pro_12",
+    "home_location": "Paris, France",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 8,
+        "count": 30
+      },
+      {
+        "hour": 18,
+        "count": 20
+      }
+    ],
+    "average_transaction": 1978,
+    "trusted_devices": [
+      "dev_ipad_pro_12",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Paris, France"
+    ],
+    "beneficiaries": [
+      "bene_trust_77_1",
+      "bene_trust_77_2"
+    ],
+    "historical_risk_score": 5,
+    "current_risk_score": 10,
+    "fraud_history": "Clear",
+    "occupation": "Crypto Asset Trader"
+  },
+  {
+    "user_id": "usr_078",
+    "full_name": "Rudra Pandey (78)",
+    "age": 28,
+    "gender": "Male",
+    "phone": "+91 9815107840",
+    "email": "rudra.pandey@finspark-vault.com",
+    "address": "Suite 178, Financial District",
+    "country": "Japan",
+    "city": "Tokyo",
+    "bank": "JPMorgan Chase",
+    "account_number": "ACC423353881637",
+    "account_type": "Corporate Ledger",
+    "balance": 522402,
+    "device_id": "dev_iphone_15_pro",
+    "home_location": "Tokyo, Japan",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 17,
+        "count": 20
+      }
+    ],
+    "average_transaction": 1139,
+    "trusted_devices": [
+      "dev_iphone_15_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Tokyo, Japan"
+    ],
+    "beneficiaries": [
+      "bene_trust_78_1",
+      "bene_trust_78_2"
+    ],
+    "historical_risk_score": 9,
+    "current_risk_score": 10,
+    "fraud_history": "Clear",
+    "occupation": "Freelance Designer"
+  },
+  {
+    "user_id": "usr_079",
+    "full_name": "Sanjana Malhotra (79)",
+    "age": 46,
+    "gender": "Male",
+    "phone": "+91 9892727230",
+    "email": "sanjana.malhotra@finspark-vault.com",
+    "address": "Suite 179, Financial District",
+    "country": "Singapore",
+    "city": "Singapore",
+    "bank": "Deutsche Bank",
+    "account_number": "ACC577499803668",
+    "account_type": "Standard Checking",
+    "balance": 454455,
+    "device_id": "dev_macbook_m3",
+    "home_location": "Singapore, Singapore",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 11,
+        "count": 30
+      },
+      {
+        "hour": 17,
+        "count": 20
+      }
+    ],
+    "average_transaction": 3617,
+    "trusted_devices": [
+      "dev_macbook_m3",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Singapore, Singapore"
+    ],
+    "beneficiaries": [
+      "bene_trust_79_1",
+      "bene_trust_79_2"
+    ],
+    "historical_risk_score": 18,
+    "current_risk_score": 17,
+    "fraud_history": "Clear",
+    "occupation": "Student"
+  },
+  {
+    "user_id": "usr_080",
+    "full_name": "John Smith (80)",
+    "age": 69,
+    "gender": "Female",
+    "phone": "+1 555-956-3554",
+    "email": "john.smith@finspark-vault.com",
+    "address": "Suite 180, Financial District",
+    "country": "India",
+    "city": "Mumbai",
+    "bank": "Citibank",
+    "account_number": "ACC984762096490",
+    "account_type": "HNW Wealth",
+    "balance": 610535,
+    "device_id": "dev_pixel_8_pro",
+    "home_location": "Mumbai, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 11,
+        "count": 30
+      },
+      {
+        "hour": 16,
+        "count": 20
+      }
+    ],
+    "average_transaction": 2816,
+    "trusted_devices": [
+      "dev_pixel_8_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Mumbai, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_80_1",
+      "bene_trust_80_2"
+    ],
+    "historical_risk_score": 7,
+    "current_risk_score": 14,
+    "fraud_history": "Clear",
+    "occupation": "Software Engineer"
+  },
+  {
+    "user_id": "usr_081",
+    "full_name": "Ananya Iyer (81)",
+    "age": 22,
+    "gender": "Female",
+    "phone": "+91 9852509632",
+    "email": "ananya.iyer@finspark-vault.com",
+    "address": "Suite 181, Financial District",
+    "country": "India",
+    "city": "New Delhi",
+    "bank": "State Bank of India",
+    "account_number": "ACC535537151774",
+    "account_type": "Corporate Ledger",
+    "balance": 466765,
+    "device_id": "dev_thinkpad_x1",
+    "home_location": "New Delhi, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 11,
+        "count": 30
+      },
+      {
+        "hour": 15,
+        "count": 20
+      }
+    ],
+    "average_transaction": 860,
+    "trusted_devices": [
+      "dev_thinkpad_x1",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "New Delhi, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_81_1",
+      "bene_trust_81_2"
+    ],
+    "historical_risk_score": 10,
+    "current_risk_score": 14,
+    "fraud_history": "Clear",
+    "occupation": "Financial Analyst"
+  },
+  {
+    "user_id": "usr_082",
+    "full_name": "David Miller (82)",
+    "age": 47,
+    "gender": "Female",
+    "phone": "+1 555-765-6586",
+    "email": "david.miller@finspark-vault.com",
+    "address": "Suite 182, Financial District",
+    "country": "India",
+    "city": "Bengaluru",
+    "bank": "HDFC Bank",
+    "account_number": "ACC506231018787",
+    "account_type": "Standard Checking",
+    "balance": 195829,
+    "device_id": "dev_samsung_ultra",
+    "home_location": "Bengaluru, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 17,
+        "count": 20
+      }
+    ],
+    "average_transaction": 2292,
+    "trusted_devices": [
+      "dev_samsung_ultra",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Bengaluru, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_82_1",
+      "bene_trust_82_2"
+    ],
+    "historical_risk_score": 15,
+    "current_risk_score": 14,
+    "fraud_history": "Clear",
+    "occupation": "Consultant"
+  },
+  {
+    "user_id": "usr_083",
+    "full_name": "Sophia Dubois (83)",
+    "age": 70,
+    "gender": "Female",
+    "phone": "+1 555-344-6194",
+    "email": "sophia.dubois@finspark-vault.com",
+    "address": "Suite 183, Financial District",
+    "country": "India",
+    "city": "Chennai",
+    "bank": "ICICI Bank",
+    "account_number": "ACC197088533210",
+    "account_type": "Standard Checking",
+    "balance": 90504,
+    "device_id": "dev_ipad_pro_12",
+    "home_location": "Chennai, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 10,
+        "count": 30
+      },
+      {
+        "hour": 17,
+        "count": 20
+      }
+    ],
+    "average_transaction": 3087,
+    "trusted_devices": [
+      "dev_ipad_pro_12",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Chennai, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_83_1",
+      "bene_trust_83_2"
+    ],
+    "historical_risk_score": 17,
+    "current_risk_score": 11,
+    "fraud_history": "Clear",
+    "occupation": "Medical Doctor"
+  },
+  {
+    "user_id": "usr_084",
+    "full_name": "James Wilson (84)",
+    "age": 63,
+    "gender": "Female",
+    "phone": "+1 555-863-4459",
+    "email": "james.wilson@finspark-vault.com",
+    "address": "Suite 184, Financial District",
+    "country": "India",
+    "city": "Kolkata",
+    "bank": "Axis Bank",
+    "account_number": "ACC420556468169",
+    "account_type": "HNW Wealth",
+    "balance": 127595,
+    "device_id": "dev_iphone_15_pro",
+    "home_location": "Kolkata, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 15,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4942,
+    "trusted_devices": [
+      "dev_iphone_15_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Kolkata, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_84_1",
+      "bene_trust_84_2"
+    ],
+    "historical_risk_score": 8,
+    "current_risk_score": 18,
+    "fraud_history": "Clear",
+    "occupation": "Business Owner"
+  },
+  {
+    "user_id": "usr_085",
+    "full_name": "Olivia Jones (85)",
+    "age": 41,
+    "gender": "Female",
+    "phone": "+1 555-467-6900",
+    "email": "olivia.jones@finspark-vault.com",
+    "address": "Suite 185, Financial District",
+    "country": "UK",
+    "city": "London",
+    "bank": "Barclays",
+    "account_number": "ACC162505053688",
+    "account_type": "Standard Checking",
+    "balance": 36217,
+    "device_id": "dev_macbook_m3",
+    "home_location": "London, UK",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 14,
+        "count": 20
+      }
+    ],
+    "average_transaction": 3449,
+    "trusted_devices": [
+      "dev_macbook_m3",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "London, UK"
+    ],
+    "beneficiaries": [
+      "bene_trust_85_1",
+      "bene_trust_85_2"
+    ],
+    "historical_risk_score": 10,
+    "current_risk_score": 5,
+    "fraud_history": "Clear",
+    "occupation": "Crypto Asset Trader"
+  },
+  {
+    "user_id": "usr_086",
+    "full_name": "Michael Brown (86)",
+    "age": 23,
+    "gender": "Male",
+    "phone": "+1 555-884-7691",
+    "email": "michael.brown@finspark-vault.com",
+    "address": "Suite 186, Financial District",
+    "country": "USA",
+    "city": "New York",
+    "bank": "HSBC",
+    "account_number": "ACC269579311727",
+    "account_type": "Standard Checking",
+    "balance": 474451,
+    "device_id": "dev_pixel_8_pro",
+    "home_location": "New York, USA",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 11,
+        "count": 30
+      },
+      {
+        "hour": 17,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4477,
+    "trusted_devices": [
+      "dev_pixel_8_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "New York, USA"
+    ],
+    "beneficiaries": [
+      "bene_trust_86_1",
+      "bene_trust_86_2"
+    ],
+    "historical_risk_score": 17,
+    "current_risk_score": 18,
+    "fraud_history": "Clear",
+    "occupation": "Freelance Designer"
+  },
+  {
+    "user_id": "usr_087",
+    "full_name": "Emily Taylor (87)",
+    "age": 24,
+    "gender": "Female",
+    "phone": "+1 555-782-4616",
+    "email": "emily.taylor@finspark-vault.com",
+    "address": "Suite 187, Financial District",
+    "country": "France",
+    "city": "Paris",
+    "bank": "JPMorgan Chase",
+    "account_number": "ACC565259405835",
+    "account_type": "Corporate Ledger",
+    "balance": 561001,
+    "device_id": "dev_thinkpad_x1",
+    "home_location": "Paris, France",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 10,
+        "count": 30
+      },
+      {
+        "hour": 18,
+        "count": 20
+      }
+    ],
+    "average_transaction": 1080,
+    "trusted_devices": [
+      "dev_thinkpad_x1",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Paris, France"
+    ],
+    "beneficiaries": [
+      "bene_trust_87_1",
+      "bene_trust_87_2"
+    ],
+    "historical_risk_score": 17,
+    "current_risk_score": 7,
+    "fraud_history": "Clear",
+    "occupation": "Student"
+  },
+  {
+    "user_id": "usr_088",
+    "full_name": "Daniel Davies (88)",
+    "age": 64,
+    "gender": "Female",
+    "phone": "+1 555-344-7755",
+    "email": "daniel.davies@finspark-vault.com",
+    "address": "Suite 188, Financial District",
+    "country": "Japan",
+    "city": "Tokyo",
+    "bank": "Deutsche Bank",
+    "account_number": "ACC796968163449",
+    "account_type": "HNW Wealth",
+    "balance": 576325,
+    "device_id": "dev_samsung_ultra",
+    "home_location": "Tokyo, Japan",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 10,
+        "count": 30
+      },
+      {
+        "hour": 17,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4123,
+    "trusted_devices": [
+      "dev_samsung_ultra",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Tokyo, Japan"
+    ],
+    "beneficiaries": [
+      "bene_trust_88_1",
+      "bene_trust_88_2"
+    ],
+    "historical_risk_score": 7,
+    "current_risk_score": 5,
+    "fraud_history": "Clear",
+    "occupation": "Software Engineer"
+  },
+  {
+    "user_id": "usr_089",
+    "full_name": "Kavya Reddy (89)",
+    "age": 53,
+    "gender": "Female",
+    "phone": "+91 9876431090",
+    "email": "kavya.reddy@finspark-vault.com",
+    "address": "Suite 189, Financial District",
+    "country": "Singapore",
+    "city": "Singapore",
+    "bank": "Citibank",
+    "account_number": "ACC514741990749",
+    "account_type": "Standard Checking",
+    "balance": 432819,
+    "device_id": "dev_ipad_pro_12",
+    "home_location": "Singapore, Singapore",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 11,
+        "count": 30
+      },
+      {
+        "hour": 14,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4661,
+    "trusted_devices": [
+      "dev_ipad_pro_12",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Singapore, Singapore"
+    ],
+    "beneficiaries": [
+      "bene_trust_89_1",
+      "bene_trust_89_2"
+    ],
+    "historical_risk_score": 9,
+    "current_risk_score": 16,
+    "fraud_history": "Clear",
+    "occupation": "Financial Analyst"
+  },
+  {
+    "user_id": "usr_090",
+    "full_name": "Hans Schmidt (90)",
+    "age": 68,
+    "gender": "Male",
+    "phone": "+1 555-798-5686",
+    "email": "hans.schmidt@finspark-vault.com",
+    "address": "Suite 190, Financial District",
+    "country": "India",
+    "city": "Mumbai",
+    "bank": "State Bank of India",
+    "account_number": "ACC495655872915",
+    "account_type": "Corporate Ledger",
+    "balance": 195233,
+    "device_id": "dev_iphone_15_pro",
+    "home_location": "Mumbai, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 8,
+        "count": 30
+      },
+      {
+        "hour": 18,
+        "count": 20
+      }
+    ],
+    "average_transaction": 3861,
+    "trusted_devices": [
+      "dev_iphone_15_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Mumbai, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_90_1",
+      "bene_trust_90_2"
+    ],
+    "historical_risk_score": 15,
+    "current_risk_score": 12,
+    "fraud_history": "Clear",
+    "occupation": "Consultant"
+  },
+  {
+    "user_id": "usr_091",
+    "full_name": "Priyanka Bose (91)",
+    "age": 39,
+    "gender": "Female",
+    "phone": "+91 9847684414",
+    "email": "priyanka.bose@finspark-vault.com",
+    "address": "Suite 191, Financial District",
+    "country": "India",
+    "city": "New Delhi",
+    "bank": "HDFC Bank",
+    "account_number": "ACC921903066849",
+    "account_type": "Standard Checking",
+    "balance": 178935,
+    "device_id": "dev_macbook_m3",
+    "home_location": "New Delhi, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 17,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4283,
+    "trusted_devices": [
+      "dev_macbook_m3",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "New Delhi, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_91_1",
+      "bene_trust_91_2"
+    ],
+    "historical_risk_score": 9,
+    "current_risk_score": 10,
+    "fraud_history": "Clear",
+    "occupation": "Medical Doctor"
+  },
+  {
+    "user_id": "usr_092",
+    "full_name": "Yuki Tanaka (92)",
+    "age": 32,
+    "gender": "Male",
+    "phone": "+1 555-732-1622",
+    "email": "yuki.tanaka@finspark-vault.com",
+    "address": "Suite 192, Financial District",
+    "country": "India",
+    "city": "Bengaluru",
+    "bank": "ICICI Bank",
+    "account_number": "ACC452900346139",
+    "account_type": "HNW Wealth",
+    "balance": 382536,
+    "device_id": "dev_pixel_8_pro",
+    "home_location": "Bengaluru, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 16,
+        "count": 20
+      }
+    ],
+    "average_transaction": 3206,
+    "trusted_devices": [
+      "dev_pixel_8_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Bengaluru, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_92_1",
+      "bene_trust_92_2"
+    ],
+    "historical_risk_score": 11,
+    "current_risk_score": 11,
+    "fraud_history": "Clear",
+    "occupation": "Business Owner"
+  },
+  {
+    "user_id": "usr_093",
+    "full_name": "Kenji Sato (93)",
+    "age": 36,
+    "gender": "Female",
+    "phone": "+1 555-935-5609",
+    "email": "kenji.sato@finspark-vault.com",
+    "address": "Suite 193, Financial District",
+    "country": "India",
+    "city": "Chennai",
+    "bank": "Axis Bank",
+    "account_number": "ACC362061908240",
+    "account_type": "Corporate Ledger",
+    "balance": 275659,
+    "device_id": "dev_thinkpad_x1",
+    "home_location": "Chennai, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 15,
+        "count": 20
+      }
+    ],
+    "average_transaction": 2361,
+    "trusted_devices": [
+      "dev_thinkpad_x1",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Chennai, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_93_1",
+      "bene_trust_93_2"
+    ],
+    "historical_risk_score": 14,
+    "current_risk_score": 15,
+    "fraud_history": "Clear",
+    "occupation": "Crypto Asset Trader"
+  },
+  {
+    "user_id": "usr_094",
+    "full_name": "Aditya Roy (94)",
+    "age": 66,
+    "gender": "Male",
+    "phone": "+91 9896160943",
+    "email": "aditya.roy@finspark-vault.com",
+    "address": "Suite 194, Financial District",
+    "country": "India",
+    "city": "Kolkata",
+    "bank": "Barclays",
+    "account_number": "ACC208736110145",
+    "account_type": "Standard Checking",
+    "balance": 459524,
+    "device_id": "dev_samsung_ultra",
+    "home_location": "Kolkata, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 9,
+        "count": 30
+      },
+      {
+        "hour": 16,
+        "count": 20
+      }
+    ],
+    "average_transaction": 4315,
+    "trusted_devices": [
+      "dev_samsung_ultra",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Kolkata, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_94_1",
+      "bene_trust_94_2"
+    ],
+    "historical_risk_score": 10,
+    "current_risk_score": 12,
+    "fraud_history": "Clear",
+    "occupation": "Freelance Designer"
+  },
+  {
+    "user_id": "usr_095",
+    "full_name": "Isabella Rossi (95)",
+    "age": 23,
+    "gender": "Female",
+    "phone": "+1 555-915-8737",
+    "email": "isabella.rossi@finspark-vault.com",
+    "address": "Suite 195, Financial District",
+    "country": "UK",
+    "city": "London",
+    "bank": "HSBC",
+    "account_number": "ACC434380627888",
+    "account_type": "Standard Checking",
+    "balance": 546124,
+    "device_id": "dev_ipad_pro_12",
+    "home_location": "London, UK",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 8,
+        "count": 30
+      },
+      {
+        "hour": 17,
+        "count": 20
+      }
+    ],
+    "average_transaction": 3966,
+    "trusted_devices": [
+      "dev_ipad_pro_12",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "London, UK"
+    ],
+    "beneficiaries": [
+      "bene_trust_95_1",
+      "bene_trust_95_2"
+    ],
+    "historical_risk_score": 13,
+    "current_risk_score": 17,
+    "fraud_history": "Clear",
+    "occupation": "Student"
+  },
+  {
+    "user_id": "usr_096",
+    "full_name": "Yash Kulkarni (96)",
+    "age": 67,
+    "gender": "Female",
+    "phone": "+91 9860397322",
+    "email": "yash.kulkarni@finspark-vault.com",
+    "address": "Suite 196, Financial District",
+    "country": "USA",
+    "city": "New York",
+    "bank": "JPMorgan Chase",
+    "account_number": "ACC600730602905",
+    "account_type": "HNW Wealth",
+    "balance": 80869,
+    "device_id": "dev_iphone_15_pro",
+    "home_location": "New York, USA",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 11,
+        "count": 30
+      },
+      {
+        "hour": 18,
+        "count": 20
+      }
+    ],
+    "average_transaction": 2323,
+    "trusted_devices": [
+      "dev_iphone_15_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "New York, USA"
+    ],
+    "beneficiaries": [
+      "bene_trust_96_1",
+      "bene_trust_96_2"
+    ],
+    "historical_risk_score": 9,
+    "current_risk_score": 19,
+    "fraud_history": "Clear",
+    "occupation": "Software Engineer"
+  },
+  {
+    "user_id": "usr_097",
+    "full_name": "Tanvi Hegde (97)",
+    "age": 55,
+    "gender": "Male",
+    "phone": "+91 9817241651",
+    "email": "tanvi.hegde@finspark-vault.com",
+    "address": "Suite 197, Financial District",
+    "country": "France",
+    "city": "Paris",
+    "bank": "Deutsche Bank",
+    "account_number": "ACC433161523558",
+    "account_type": "Standard Checking",
+    "balance": 359603,
+    "device_id": "dev_macbook_m3",
+    "home_location": "Paris, France",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 11,
+        "count": 30
+      },
+      {
+        "hour": 15,
+        "count": 20
+      }
+    ],
+    "average_transaction": 2121,
+    "trusted_devices": [
+      "dev_macbook_m3",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Paris, France"
+    ],
+    "beneficiaries": [
+      "bene_trust_97_1",
+      "bene_trust_97_2"
+    ],
+    "historical_risk_score": 14,
+    "current_risk_score": 15,
+    "fraud_history": "Clear",
+    "occupation": "Financial Analyst"
+  },
+  {
+    "user_id": "usr_098",
+    "full_name": "Rudra Pandey (98)",
+    "age": 26,
+    "gender": "Male",
+    "phone": "+91 9875139960",
+    "email": "rudra.pandey@finspark-vault.com",
+    "address": "Suite 198, Financial District",
+    "country": "Japan",
+    "city": "Tokyo",
+    "bank": "Citibank",
+    "account_number": "ACC901383241958",
+    "account_type": "Standard Checking",
+    "balance": 774686,
+    "device_id": "dev_pixel_8_pro",
+    "home_location": "Tokyo, Japan",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 11,
+        "count": 30
+      },
+      {
+        "hour": 16,
+        "count": 20
+      }
+    ],
+    "average_transaction": 3711,
+    "trusted_devices": [
+      "dev_pixel_8_pro",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Tokyo, Japan"
+    ],
+    "beneficiaries": [
+      "bene_trust_98_1",
+      "bene_trust_98_2"
+    ],
+    "historical_risk_score": 19,
+    "current_risk_score": 10,
+    "fraud_history": "Clear",
+    "occupation": "Consultant"
+  },
+  {
+    "user_id": "usr_099",
+    "full_name": "Zoe Wright (99)",
+    "age": 54,
+    "gender": "Male",
+    "phone": "+1 555-259-9908",
+    "email": "zoe.wright@finspark-vault.com",
+    "address": "Suite 199, Financial District",
+    "country": "Singapore",
+    "city": "Singapore",
+    "bank": "State Bank of India",
+    "account_number": "ACC682310319646",
+    "account_type": "Corporate Ledger",
+    "balance": 211211,
+    "device_id": "dev_thinkpad_x1",
+    "home_location": "Singapore, Singapore",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 8,
+        "count": 30
+      },
+      {
+        "hour": 18,
+        "count": 20
+      }
+    ],
+    "average_transaction": 776,
+    "trusted_devices": [
+      "dev_thinkpad_x1",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Singapore, Singapore"
+    ],
+    "beneficiaries": [
+      "bene_trust_99_1",
+      "bene_trust_99_2"
+    ],
+    "historical_risk_score": 15,
+    "current_risk_score": 14,
+    "fraud_history": "Clear",
+    "occupation": "Medical Doctor"
+  },
+  {
+    "user_id": "usr_100",
+    "full_name": "Aarav Mehta (100)",
+    "age": 62,
+    "gender": "Female",
+    "phone": "+91 9823609884",
+    "email": "aarav.mehta@finspark-vault.com",
+    "address": "Suite 200, Financial District",
+    "country": "India",
+    "city": "Mumbai",
+    "bank": "HDFC Bank",
+    "account_number": "ACC859138863079",
+    "account_type": "HNW Wealth",
+    "balance": 675025,
+    "device_id": "dev_samsung_ultra",
+    "home_location": "Mumbai, India",
+    "login_pattern": "Biometric MFA Verified",
+    "preferred_login_hours": [
+      {
+        "hour": 10,
+        "count": 30
+      },
+      {
+        "hour": 15,
+        "count": 20
+      }
+    ],
+    "average_transaction": 5122,
+    "trusted_devices": [
+      "dev_samsung_ultra",
+      "dev_backup_web_portal"
+    ],
+    "trusted_locations": [
+      "Mumbai, India"
+    ],
+    "beneficiaries": [
+      "bene_trust_100_1",
+      "bene_trust_100_2"
+    ],
+    "historical_risk_score": 17,
+    "current_risk_score": 19,
+    "fraud_history": "Clear",
+    "occupation": "Business Owner"
+  }
+]

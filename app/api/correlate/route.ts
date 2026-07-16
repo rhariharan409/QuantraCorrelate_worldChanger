@@ -2,6 +2,8 @@ import { NextResponse } from 'next/server';
 import { readDatabase, writeDatabase } from '@/services/db';
 import { correlateRequestSchema } from '@/lib/schemas';
 
+export const dynamic = 'force-dynamic';
+
 function generateUUID() {
   return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function (c) {
     const r = (Math.random() * 16) | 0;

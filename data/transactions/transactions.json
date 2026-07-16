@@ -95245,5 +95245,1895 @@
     "beneficiary_id": "bene_trust_57_1",
     "is_new_beneficiary": false,
     "created_at": "2026-07-16T09:14:04.822Z"
+  },
+  {
+    "id": "ecce90fe-1ed0-459a-9471-cd06b9e6448f",
+    "user_id": "usr_095",
+    "session_id": "sess_live_095_8107",
+    "amount": 23855,
+    "beneficiary_id": "bene_shady_unverified_account",
+    "is_new_beneficiary": true,
+    "created_at": "2026-07-16T09:23:58.107Z"
+  },
+  {
+    "id": "f3a5dbe8-a3f0-484b-a1d1-f75b237cd972",
+    "user_id": "usr_049",
+    "session_id": "sess_live_049_9026",
+    "amount": 32858,
+    "beneficiary_id": "bene_shady_unverified_account",
+    "is_new_beneficiary": true,
+    "created_at": "2026-07-16T09:23:59.026Z"
+  },
+  {
+    "id": "c2cb22e3-ccc5-4643-9c83-06eb497f466c",
+    "user_id": "usr_098",
+    "session_id": "sess_live_098_3962",
+    "amount": 3938,
+    "beneficiary_id": "bene_trust_98_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:24:03.962Z"
+  },
+  {
+    "id": "0b07deea-c1d8-4e32-864f-458d2caa360c",
+    "user_id": "usr_046",
+    "session_id": "sess_live_046_7864",
+    "amount": 1882,
+    "beneficiary_id": "bene_trust_46_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:24:07.864Z"
+  },
+  {
+    "id": "76f96705-6e00-4754-b902-be14a756e808",
+    "user_id": "usr_056",
+    "session_id": "sess_live_056_2922",
+    "amount": 1630,
+    "beneficiary_id": "bene_trust_56_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:24:12.922Z"
+  },
+  {
+    "id": "0f28b64f-7562-4148-8583-0171c8c88476",
+    "user_id": "usr_028",
+    "session_id": "sess_live_028_8285",
+    "amount": 1126,
+    "beneficiary_id": "bene_trust_28_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:24:18.285Z"
+  },
+  {
+    "id": "5f10f846-fb37-424b-af7c-b3500139db34",
+    "user_id": "usr_048",
+    "session_id": "sess_live_048_2873",
+    "amount": 1640,
+    "beneficiary_id": "bene_trust_48_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:24:22.873Z"
+  },
+  {
+    "id": "59d27c64-e44b-45dc-9ca8-04aeec0a416d",
+    "user_id": "usr_054",
+    "session_id": "sess_live_054_7871",
+    "amount": 3217,
+    "beneficiary_id": "bene_trust_54_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:24:27.871Z"
+  },
+  {
+    "id": "19f31930-dd0e-470f-b636-8021cb4a32f4",
+    "user_id": "usr_030",
+    "session_id": "sess_live_030_2883",
+    "amount": 1706,
+    "beneficiary_id": "bene_trust_30_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:24:32.883Z"
+  },
+  {
+    "id": "7c9c4dd7-8fc7-453d-ade3-a211f3a84b0e",
+    "user_id": "usr_097",
+    "session_id": "sess_live_097_7837",
+    "amount": 1527,
+    "beneficiary_id": "bene_trust_97_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:24:37.837Z"
+  },
+  {
+    "id": "9784c3eb-5fb6-472d-909e-566b1cef9f5a",
+    "user_id": "usr_020",
+    "session_id": "sess_live_020_2850",
+    "amount": 3729,
+    "beneficiary_id": "bene_trust_20_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:24:42.850Z"
+  },
+  {
+    "id": "dde37c76-52b7-41e9-9898-74c2ab567ced",
+    "user_id": "usr_034",
+    "session_id": "sess_live_034_7856",
+    "amount": 321,
+    "beneficiary_id": "bene_trust_34_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:24:47.856Z"
+  },
+  {
+    "id": "c526ab82-3a70-4e56-99a5-2fa34e52d174",
+    "user_id": "usr_075",
+    "session_id": "sess_live_075_2848",
+    "amount": 3033,
+    "beneficiary_id": "bene_trust_75_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:24:52.848Z"
+  },
+  {
+    "id": "f0e8e019-02d7-4750-86e7-c63aec5f361a",
+    "user_id": "usr_010",
+    "session_id": "sess_live_010_9100",
+    "amount": 2437,
+    "beneficiary_id": "bene_trust_10_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:24:59.100Z"
+  },
+  {
+    "id": "88a8dfe5-113b-49f7-8fc4-5038f5ccfc1e",
+    "user_id": "usr_047",
+    "session_id": "sess_live_047_2870",
+    "amount": 2633,
+    "beneficiary_id": "bene_trust_47_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:25:02.870Z"
+  },
+  {
+    "id": "a508ff0d-6a35-4a2d-997b-d19d85d5d88a",
+    "user_id": "usr_057",
+    "session_id": "sess_live_057_8053",
+    "amount": 713,
+    "beneficiary_id": "bene_trust_57_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:25:08.053Z"
+  },
+  {
+    "id": "18bc4b4a-56e5-46f2-981b-a363f497db0b",
+    "user_id": "usr_056",
+    "session_id": "sess_live_056_2824",
+    "amount": 943,
+    "beneficiary_id": "bene_trust_56_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:25:12.824Z"
+  },
+  {
+    "id": "b5262a1f-db1a-4b54-b53e-a1f13d724cbe",
+    "user_id": "usr_077",
+    "session_id": "sess_live_077_7935",
+    "amount": 1312,
+    "beneficiary_id": "bene_trust_77_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:25:17.935Z"
+  },
+  {
+    "id": "5ebaed1c-2216-4e36-b43b-8fc8b0007a3c",
+    "user_id": "usr_097",
+    "session_id": "sess_live_097_2887",
+    "amount": 2141,
+    "beneficiary_id": "bene_trust_97_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:25:22.887Z"
+  },
+  {
+    "id": "540ca00c-7122-4e08-ad32-5bdc62d04bcf",
+    "user_id": "usr_031",
+    "session_id": "sess_live_031_7845",
+    "amount": 347,
+    "beneficiary_id": "bene_trust_31_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:25:27.845Z"
+  },
+  {
+    "id": "2c52aa12-fb70-4da9-96ab-2deedc725d37",
+    "user_id": "usr_021",
+    "session_id": "sess_live_021_2824",
+    "amount": 17358,
+    "beneficiary_id": "bene_shady_unverified_account",
+    "is_new_beneficiary": true,
+    "created_at": "2026-07-16T09:25:32.824Z"
+  },
+  {
+    "id": "81e7cefb-b114-4255-9998-223e76d5f457",
+    "user_id": "usr_040",
+    "session_id": "sess_live_040_7850",
+    "amount": 866,
+    "beneficiary_id": "bene_trust_40_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:25:37.850Z"
+  },
+  {
+    "id": "52191801-36d4-4559-aee5-3a175edfbe78",
+    "user_id": "usr_071",
+    "session_id": "sess_live_071_2857",
+    "amount": 3420,
+    "beneficiary_id": "bene_trust_71_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:25:42.857Z"
+  },
+  {
+    "id": "f225467f-3bb9-45c7-9fba-d75825116530",
+    "user_id": "usr_051",
+    "session_id": "sess_live_051_7838",
+    "amount": 2956,
+    "beneficiary_id": "bene_trust_51_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:25:47.838Z"
+  },
+  {
+    "id": "926efa3d-092b-45d9-b080-e42868b9a936",
+    "user_id": "usr_048",
+    "session_id": "sess_live_048_2851",
+    "amount": 2305,
+    "beneficiary_id": "bene_trust_48_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:25:52.851Z"
+  },
+  {
+    "id": "51243c03-d665-492b-829f-59de7800db73",
+    "user_id": "usr_008",
+    "session_id": "sess_live_008_7935",
+    "amount": 3095,
+    "beneficiary_id": "bene_trust_8_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:25:57.935Z"
+  },
+  {
+    "id": "1bddc9cd-7b8f-4355-99c4-77dfd8f9e803",
+    "user_id": "usr_065",
+    "session_id": "sess_live_065_2873",
+    "amount": 5347,
+    "beneficiary_id": "bene_trust_65_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:26:02.873Z"
+  },
+  {
+    "id": "9fc79b22-6235-4d97-8acf-2f92537a0a1a",
+    "user_id": "usr_050",
+    "session_id": "sess_live_050_8000",
+    "amount": 32621,
+    "beneficiary_id": "bene_shady_unverified_account",
+    "is_new_beneficiary": true,
+    "created_at": "2026-07-16T09:26:08.000Z"
+  },
+  {
+    "id": "49f438a3-f910-49c4-b676-bc8c4317fe20",
+    "user_id": "usr_025",
+    "session_id": "sess_live_025_2802",
+    "amount": 43457,
+    "beneficiary_id": "bene_shady_unverified_account",
+    "is_new_beneficiary": true,
+    "created_at": "2026-07-16T09:26:12.802Z"
+  },
+  {
+    "id": "a9aca260-6ee7-44df-acce-5e652d871282",
+    "user_id": "usr_002",
+    "session_id": "sess_live_002_7904",
+    "amount": 1374,
+    "beneficiary_id": "bene_trust_2_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:26:37.904Z"
+  },
+  {
+    "id": "a598ad35-81ee-40bd-b7c2-0871b57a89f3",
+    "user_id": "usr_080",
+    "session_id": "sess_live_080_2851",
+    "amount": 1715,
+    "beneficiary_id": "bene_trust_80_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:26:42.851Z"
+  },
+  {
+    "id": "2e81b619-0d79-4bba-ac3e-6e1cfbaec2d8",
+    "user_id": "usr_091",
+    "session_id": "sess_live_091_7832",
+    "amount": 5378,
+    "beneficiary_id": "bene_trust_91_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:26:47.832Z"
+  },
+  {
+    "id": "75cd9cb3-bace-4f4f-8943-f2faed41c69c",
+    "user_id": "usr_098",
+    "session_id": "sess_live_098_2838",
+    "amount": 2839,
+    "beneficiary_id": "bene_trust_98_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:26:52.838Z"
+  },
+  {
+    "id": "868bb1b5-0d97-4487-acea-5a1726d68cc6",
+    "user_id": "usr_094",
+    "session_id": "sess_live_094_7814",
+    "amount": 3031,
+    "beneficiary_id": "bene_trust_94_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:26:57.814Z"
+  },
+  {
+    "id": "3d1b11da-9f5f-4853-86e6-f6368641d739",
+    "user_id": "usr_080",
+    "session_id": "sess_live_080_2819",
+    "amount": 3474,
+    "beneficiary_id": "bene_trust_80_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:27:02.819Z"
+  },
+  {
+    "id": "15509c79-d1db-4b5f-8cc8-50d69b14f89d",
+    "user_id": "usr_065",
+    "session_id": "sess_live_065_7834",
+    "amount": 3106,
+    "beneficiary_id": "bene_trust_65_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:27:07.834Z"
+  },
+  {
+    "id": "9f4a0a02-3a59-4cb6-a71c-f1dff95ed8f2",
+    "user_id": "usr_021",
+    "session_id": "sess_live_021_2815",
+    "amount": 2812,
+    "beneficiary_id": "bene_trust_21_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T09:27:12.815Z"
+  },
+  {
+    "id": "bd91d392-e1d3-4408-8a3e-f41eb9639bc5",
+    "user_id": "usr_064",
+    "session_id": "sess_live_064_8175",
+    "amount": 4349,
+    "beneficiary_id": "bene_trust_64_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T13:34:28.175Z"
+  },
+  {
+    "id": "0e67bec5-55dd-4b78-9ca1-c0cbfb63bfd5",
+    "user_id": "usr_034",
+    "session_id": "sess_live_034_9752",
+    "amount": 385,
+    "beneficiary_id": "bene_trust_34_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T13:34:29.752Z"
+  },
+  {
+    "id": "3716ea1f-f2a0-4896-83a9-648cec273440",
+    "user_id": "usr_067",
+    "session_id": "sess_live_067_4368",
+    "amount": 3405,
+    "beneficiary_id": "bene_trust_67_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T13:34:54.368Z"
+  },
+  {
+    "id": "c32c295a-cc0d-4fd9-a670-c2c87af2f774",
+    "user_id": "usr_073",
+    "session_id": "sess_live_073_8911",
+    "amount": 3442,
+    "beneficiary_id": "bene_trust_73_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T13:34:58.911Z"
+  },
+  {
+    "id": "a457de89-61be-4940-b4e6-47d1e917b18f",
+    "user_id": "usr_094",
+    "session_id": "sess_live_094_3906",
+    "amount": 5658,
+    "beneficiary_id": "bene_trust_94_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T13:35:03.906Z"
+  },
+  {
+    "id": "59b7d1e5-b7fa-42de-b456-34b674e7f6dc",
+    "user_id": "usr_028",
+    "session_id": "sess_live_028_8889",
+    "amount": 2091,
+    "beneficiary_id": "bene_trust_28_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T13:35:08.889Z"
+  },
+  {
+    "id": "4ef88716-56aa-4f62-9a72-8f0179b74fce",
+    "user_id": "usr_084",
+    "session_id": "sess_live_084_3895",
+    "amount": 29879,
+    "beneficiary_id": "bene_shady_unverified_account",
+    "is_new_beneficiary": true,
+    "created_at": "2026-07-16T13:35:13.895Z"
+  },
+  {
+    "id": "2d4c4297-fcdc-48fa-8740-d5960e4a17bc",
+    "user_id": "usr_100",
+    "session_id": "sess_live_100_8874",
+    "amount": 5097,
+    "beneficiary_id": "bene_trust_100_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T13:35:18.874Z"
+  },
+  {
+    "id": "b1800699-cc41-4867-876a-6fd443f66202",
+    "user_id": "usr_025",
+    "session_id": "sess_live_025_4845",
+    "amount": 2758,
+    "beneficiary_id": "bene_trust_25_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T13:35:24.845Z"
+  },
+  {
+    "id": "59fa12ca-9280-435b-a274-f65291bd0691",
+    "user_id": "usr_090",
+    "session_id": "sess_live_090_9837",
+    "amount": 3842,
+    "beneficiary_id": "bene_trust_90_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T13:35:29.837Z"
+  },
+  {
+    "id": "1fd4f9ec-6ce2-422f-bf2b-0fb9a8f59d78",
+    "user_id": "usr_042",
+    "session_id": "sess_live_042_4870",
+    "amount": 320,
+    "beneficiary_id": "bene_trust_42_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T13:35:34.870Z"
+  },
+  {
+    "id": "6e8c0d3f-7b08-4a82-b545-c747f524a2cd",
+    "user_id": "usr_034",
+    "session_id": "sess_live_034_9843",
+    "amount": 562,
+    "beneficiary_id": "bene_trust_34_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T13:35:39.843Z"
+  },
+  {
+    "id": "d161700e-41dc-4f3c-b85f-834c4fabf30d",
+    "user_id": "usr_015",
+    "session_id": "sess_live_015_4850",
+    "amount": 2145,
+    "beneficiary_id": "bene_trust_15_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T13:35:44.850Z"
+  },
+  {
+    "id": "df0666aa-5ec7-48f3-ba61-39fbee644c9d",
+    "user_id": "usr_057",
+    "session_id": "sess_live_057_9858",
+    "amount": 1283,
+    "beneficiary_id": "bene_trust_57_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T13:35:49.858Z"
+  },
+  {
+    "id": "2eda1f67-0d13-40e0-af95-76f8456b964a",
+    "user_id": "usr_052",
+    "session_id": "sess_live_052_4859",
+    "amount": 5791,
+    "beneficiary_id": "bene_trust_52_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T13:35:54.859Z"
+  },
+  {
+    "id": "421443ab-47d1-42cb-b0cd-b8eb1f5de3ae",
+    "user_id": "usr_037",
+    "session_id": "sess_live_037_9857",
+    "amount": 5516,
+    "beneficiary_id": "bene_trust_37_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T13:35:59.857Z"
+  },
+  {
+    "id": "1ec4b601-30db-447e-a235-a47103da79e8",
+    "user_id": "usr_067",
+    "session_id": "sess_live_067_4934",
+    "amount": 3230,
+    "beneficiary_id": "bene_trust_67_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T13:36:04.934Z"
+  },
+  {
+    "id": "a243f1fd-e9fb-4710-96bb-d48fbf2b7dd6",
+    "user_id": "usr_031",
+    "session_id": "sess_live_031_9862",
+    "amount": 3039,
+    "beneficiary_id": "bene_shady_unverified_account",
+    "is_new_beneficiary": true,
+    "created_at": "2026-07-16T13:36:09.862Z"
+  },
+  {
+    "id": "a8cf3596-1386-4c9d-b788-6338b193c462",
+    "user_id": "usr_047",
+    "session_id": "sess_live_047_5057",
+    "amount": 2360,
+    "beneficiary_id": "bene_trust_47_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T13:36:15.057Z"
+  },
+  {
+    "id": "9f066205-6724-46e8-a141-59a696f35853",
+    "user_id": "usr_059",
+    "session_id": "sess_live_059_9866",
+    "amount": 3350,
+    "beneficiary_id": "bene_trust_59_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T13:36:19.866Z"
+  },
+  {
+    "id": "9e01c501-a86b-4937-b8dd-14ed151f046d",
+    "user_id": "usr_051",
+    "session_id": "sess_live_051_9898",
+    "amount": 5339,
+    "beneficiary_id": "bene_trust_51_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T13:37:19.898Z"
+  },
+  {
+    "id": "34271b8b-9093-4050-897d-0f5759f5c44f",
+    "user_id": "usr_013",
+    "session_id": "sess_live_013_4849",
+    "amount": 4591,
+    "beneficiary_id": "bene_trust_13_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T13:37:24.849Z"
+  },
+  {
+    "id": "ed3ea12c-8fa7-4a39-a76c-6a4e441566e7",
+    "user_id": "usr_064",
+    "session_id": "sess_live_064_9877",
+    "amount": 2452,
+    "beneficiary_id": "bene_trust_64_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T13:38:19.877Z"
+  },
+  {
+    "id": "d47cbfb6-fcf2-459e-983d-d183a8c1b72a",
+    "user_id": "usr_076",
+    "session_id": "sess_live_076_4854",
+    "amount": 4516,
+    "beneficiary_id": "bene_trust_76_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T13:38:24.854Z"
+  },
+  {
+    "id": "2ecfe0ed-c9d7-4e7c-baa0-4590893d5aa8",
+    "user_id": "usr_053",
+    "session_id": "sess_live_053_9925",
+    "amount": 4167,
+    "beneficiary_id": "bene_trust_53_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T13:39:19.925Z"
+  },
+  {
+    "id": "a100a886-0469-4fe1-9ca5-cdb4c1fc683d",
+    "user_id": "usr_007",
+    "session_id": "sess_live_007_8925",
+    "amount": 4492,
+    "beneficiary_id": "bene_trust_7_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:20:58.925Z"
+  },
+  {
+    "id": "b5210504-8326-4933-a5e9-fbe0db0a4e9a",
+    "user_id": "usr_036",
+    "session_id": "sess_live_036_4629",
+    "amount": 2925,
+    "beneficiary_id": "bene_trust_36_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:21:04.629Z"
+  },
+  {
+    "id": "0cda6fcc-9137-441f-8297-044c39a64e3c",
+    "user_id": "usr_082",
+    "session_id": "sess_live_082_6943",
+    "amount": 2455,
+    "beneficiary_id": "bene_trust_82_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:21:06.943Z"
+  },
+  {
+    "id": "82c87303-1654-464b-b6ae-88cc410e3332",
+    "user_id": "usr_009",
+    "session_id": "sess_live_009_1234",
+    "amount": 2807,
+    "beneficiary_id": "bene_trust_9_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:21:11.234Z"
+  },
+  {
+    "id": "aa2b4f30-90e6-4289-ae92-d8ec446a203a",
+    "user_id": "usr_010",
+    "session_id": "sess_live_010_4893",
+    "amount": 1356,
+    "beneficiary_id": "bene_trust_10_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:21:14.893Z"
+  },
+  {
+    "id": "500e752d-411d-4b5c-987e-78ea45b898e7",
+    "user_id": "usr_014",
+    "session_id": "sess_live_014_1362",
+    "amount": 552,
+    "beneficiary_id": "bene_trust_14_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:21:21.362Z"
+  },
+  {
+    "id": "91bd3ee6-8d75-4902-bb19-c7c2ec7b199e",
+    "user_id": "usr_026",
+    "session_id": "sess_live_026_5049",
+    "amount": 4842,
+    "beneficiary_id": "bene_trust_26_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:21:25.049Z"
+  },
+  {
+    "id": "af67397c-8eaf-43c8-8afb-d461ba7459ac",
+    "user_id": "usr_099",
+    "session_id": "sess_live_099_9919",
+    "amount": 831,
+    "beneficiary_id": "bene_trust_99_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:21:29.919Z"
+  },
+  {
+    "id": "36774c98-b165-43a2-9fa4-6c2af62b6ee1",
+    "user_id": "usr_024",
+    "session_id": "sess_live_024_5075",
+    "amount": 4879,
+    "beneficiary_id": "bene_trust_24_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:21:35.075Z"
+  },
+  {
+    "id": "4a0c2a1f-da94-4e5a-9353-db654e35aa15",
+    "user_id": "usr_085",
+    "session_id": "sess_live_085_9953",
+    "amount": 3192,
+    "beneficiary_id": "bene_trust_85_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:21:39.953Z"
+  },
+  {
+    "id": "7ab0d0fa-7941-4c6a-a359-261fc80d61c1",
+    "user_id": "usr_039",
+    "session_id": "sess_live_039_7900",
+    "amount": 3695,
+    "beneficiary_id": "bene_trust_39_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:21:47.900Z"
+  },
+  {
+    "id": "5d5ee9ac-525c-4af9-a644-1a7bba557c20",
+    "user_id": "usr_012",
+    "session_id": "sess_live_012_1017",
+    "amount": 914,
+    "beneficiary_id": "bene_trust_12_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:21:51.017Z"
+  },
+  {
+    "id": "841511dd-a9bf-4b54-8062-cf38917a3c14",
+    "user_id": "usr_004",
+    "session_id": "sess_live_004_5109",
+    "amount": 2786,
+    "beneficiary_id": "bene_trust_4_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:21:55.109Z"
+  },
+  {
+    "id": "3bb9f77a-083a-48e5-bdaf-bd4b1290ba36",
+    "user_id": "usr_051",
+    "session_id": "sess_live_051_0312",
+    "amount": 5268,
+    "beneficiary_id": "bene_trust_51_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:22:00.312Z"
+  },
+  {
+    "id": "b3bbe357-9fd6-4226-8219-add505f886a4",
+    "user_id": "usr_056",
+    "session_id": "sess_live_056_3675",
+    "amount": 13612,
+    "beneficiary_id": "bene_shady_unverified_account",
+    "is_new_beneficiary": true,
+    "created_at": "2026-07-16T14:26:33.675Z"
+  },
+  {
+    "id": "6eeebc3c-c749-41d7-a27d-30d5f76b4d4a",
+    "user_id": "usr_009",
+    "session_id": "sess_live_009_7816",
+    "amount": 2480,
+    "beneficiary_id": "bene_trust_9_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:26:37.816Z"
+  },
+  {
+    "id": "22fe333d-a187-4b7f-baae-7a47270341a1",
+    "user_id": "usr_073",
+    "session_id": "sess_live_073_2760",
+    "amount": 4252,
+    "beneficiary_id": "bene_trust_73_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:26:42.760Z"
+  },
+  {
+    "id": "2b5d285b-6aff-4579-9b9c-dfa6ce1eb601",
+    "user_id": "usr_058",
+    "session_id": "sess_live_058_9064",
+    "amount": 5498,
+    "beneficiary_id": "bene_trust_58_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:26:49.064Z"
+  },
+  {
+    "id": "8c4b71a7-26d0-4ae0-a103-481a85d26a14",
+    "user_id": "usr_098",
+    "session_id": "sess_live_098_2760",
+    "amount": 2316,
+    "beneficiary_id": "bene_trust_98_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:26:52.760Z"
+  },
+  {
+    "id": "673c6dfd-29d9-4d68-9194-7a68d1c69dcf",
+    "user_id": "usr_026",
+    "session_id": "sess_live_026_7766",
+    "amount": 5957,
+    "beneficiary_id": "bene_trust_26_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:26:57.766Z"
+  },
+  {
+    "id": "f3cd5522-a778-4513-884f-7213c8358b37",
+    "user_id": "usr_004",
+    "session_id": "sess_live_004_2789",
+    "amount": 1393,
+    "beneficiary_id": "bene_trust_4_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:27:02.789Z"
+  },
+  {
+    "id": "788e9555-e461-4bd6-a7f5-b2ae439b4e41",
+    "user_id": "usr_052",
+    "session_id": "sess_live_052_7763",
+    "amount": 5756,
+    "beneficiary_id": "bene_trust_52_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:27:07.763Z"
+  },
+  {
+    "id": "3cc7e9d9-d2f8-46a3-83de-acfc70a75bb8",
+    "user_id": "usr_018",
+    "session_id": "sess_live_018_4713",
+    "amount": 5240,
+    "beneficiary_id": "bene_trust_18_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:27:14.713Z"
+  },
+  {
+    "id": "881bb968-e3a3-42d2-857e-3b7bf0678b42",
+    "user_id": "usr_020",
+    "session_id": "sess_live_020_0242",
+    "amount": 1884,
+    "beneficiary_id": "bene_trust_20_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:27:50.242Z"
+  },
+  {
+    "id": "95f0c8fd-b034-41e5-bb1d-51efd0a530bc",
+    "user_id": "usr_098",
+    "session_id": "sess_live_098_4888",
+    "amount": 5007,
+    "beneficiary_id": "bene_trust_98_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:27:54.888Z"
+  },
+  {
+    "id": "4909b902-6b58-415a-83a3-85d3c0ec388b",
+    "user_id": "usr_074",
+    "session_id": "sess_live_074_9870",
+    "amount": 1125,
+    "beneficiary_id": "bene_trust_74_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:27:59.870Z"
+  },
+  {
+    "id": "50f2b9af-a14b-4449-befc-9bac27188563",
+    "user_id": "usr_003",
+    "session_id": "sess_live_003_4907",
+    "amount": 3701,
+    "beneficiary_id": "bene_trust_3_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:28:04.907Z"
+  },
+  {
+    "id": "29daec0e-cf2a-47c4-83a9-924d0ad64de2",
+    "user_id": "usr_066",
+    "session_id": "sess_live_066_9879",
+    "amount": 5056,
+    "beneficiary_id": "bene_trust_66_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:28:09.879Z"
+  },
+  {
+    "id": "9eac1a77-1b06-44f1-90cf-dbf008504225",
+    "user_id": "usr_100",
+    "session_id": "sess_live_100_4860",
+    "amount": 6967,
+    "beneficiary_id": "bene_trust_100_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:28:14.860Z"
+  },
+  {
+    "id": "df9242a1-1c4e-4bfe-bcd9-9c7c1022e9a6",
+    "user_id": "usr_097",
+    "session_id": "sess_live_097_9805",
+    "amount": 1995,
+    "beneficiary_id": "bene_trust_97_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:28:19.805Z"
+  },
+  {
+    "id": "24b48929-e667-42e9-81ec-38c0357b9a20",
+    "user_id": "usr_018",
+    "session_id": "sess_live_018_4812",
+    "amount": 4869,
+    "beneficiary_id": "bene_trust_18_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:28:24.812Z"
+  },
+  {
+    "id": "973b3d32-0ba2-45a7-9db5-272bd5bc4e00",
+    "user_id": "usr_048",
+    "session_id": "sess_live_048_9860",
+    "amount": 3669,
+    "beneficiary_id": "bene_trust_48_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:28:29.860Z"
+  },
+  {
+    "id": "03944537-85f6-41ef-9b4b-50b31698bea8",
+    "user_id": "usr_092",
+    "session_id": "sess_live_092_4794",
+    "amount": 1962,
+    "beneficiary_id": "bene_trust_92_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:28:34.794Z"
+  },
+  {
+    "id": "0d646f75-3341-4860-9f9a-046ba16ec7b9",
+    "user_id": "usr_012",
+    "session_id": "sess_live_012_9814",
+    "amount": 1747,
+    "beneficiary_id": "bene_trust_12_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:28:39.814Z"
+  },
+  {
+    "id": "9b66b423-e3a4-44a4-9ecd-4ff1bca19de3",
+    "user_id": "usr_039",
+    "session_id": "sess_live_039_4839",
+    "amount": 3262,
+    "beneficiary_id": "bene_trust_39_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:28:44.839Z"
+  },
+  {
+    "id": "bb90d69b-27c5-433d-b345-a3bd822bbab8",
+    "user_id": "usr_024",
+    "session_id": "sess_live_024_4811",
+    "amount": 3605,
+    "beneficiary_id": "bene_trust_24_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:29:14.811Z"
+  },
+  {
+    "id": "fc48580d-a17a-4cff-be29-e329f09ef42e",
+    "user_id": "usr_089",
+    "session_id": "sess_live_089_9814",
+    "amount": 3279,
+    "beneficiary_id": "bene_trust_89_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:29:19.814Z"
+  },
+  {
+    "id": "e22964f4-ed67-4354-81fa-513187088096",
+    "user_id": "usr_011",
+    "session_id": "sess_live_011_9879",
+    "amount": 5011,
+    "beneficiary_id": "bene_trust_11_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:29:49.879Z"
+  },
+  {
+    "id": "5096f7fd-ae3d-4edb-abd2-3a61840e8be6",
+    "user_id": "usr_100",
+    "session_id": "sess_live_100_4800",
+    "amount": 4631,
+    "beneficiary_id": "bene_trust_100_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:29:54.800Z"
+  },
+  {
+    "id": "a73ea547-bfcc-4d96-b26f-38ce9e1a6e1a",
+    "user_id": "usr_096",
+    "session_id": "sess_live_096_9816",
+    "amount": 1968,
+    "beneficiary_id": "bene_trust_96_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:29:59.816Z"
+  },
+  {
+    "id": "98f58454-ac98-4e45-815c-6abcd8c245ca",
+    "user_id": "usr_090",
+    "session_id": "sess_live_090_6497",
+    "amount": 3715,
+    "beneficiary_id": "bene_trust_90_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:42:16.497Z"
+  },
+  {
+    "id": "16772024-3c7c-408e-8321-f77d3b332fb6",
+    "user_id": "usr_052",
+    "session_id": "sess_live_052_6714",
+    "amount": 2822,
+    "beneficiary_id": "bene_trust_52_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:42:16.714Z"
+  },
+  {
+    "id": "b1c1b042-f9b5-4035-a10c-c40b2e8d1d98",
+    "user_id": "usr_021",
+    "session_id": "sess_live_021_8594",
+    "amount": 2154,
+    "beneficiary_id": "bene_trust_21_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:42:18.594Z"
+  },
+  {
+    "id": "c5845f94-ee98-41f4-a644-95ebe3503e71",
+    "user_id": "usr_075",
+    "session_id": "sess_live_075_5626",
+    "amount": 3316,
+    "beneficiary_id": "bene_trust_75_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:42:25.626Z"
+  },
+  {
+    "id": "74b93b64-26b2-426d-9d23-1c23a887cddf",
+    "user_id": "usr_091",
+    "session_id": "sess_live_091_9536",
+    "amount": 2990,
+    "beneficiary_id": "bene_trust_91_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:42:39.536Z"
+  },
+  {
+    "id": "665e39d8-805e-4626-a53f-0dcc8f8eca87",
+    "user_id": "usr_033",
+    "session_id": "sess_live_033_6562",
+    "amount": 5066,
+    "beneficiary_id": "bene_trust_33_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:42:46.562Z"
+  },
+  {
+    "id": "cd627ab8-86dc-4620-bbdc-14b093c0bc99",
+    "user_id": "usr_028",
+    "session_id": "sess_live_028_2031",
+    "amount": 1217,
+    "beneficiary_id": "bene_trust_28_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:42:52.031Z"
+  },
+  {
+    "id": "e63dd022-b643-43db-bb92-20bc47bc6a6d",
+    "user_id": "usr_003",
+    "session_id": "sess_live_003_8011",
+    "amount": 6473,
+    "beneficiary_id": "bene_trust_3_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:52:38.011Z"
+  },
+  {
+    "id": "d704b88b-01a9-4b9a-96f5-b951d09337e0",
+    "user_id": "usr_014",
+    "session_id": "sess_live_014_2588",
+    "amount": 703,
+    "beneficiary_id": "bene_trust_14_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:52:42.588Z"
+  },
+  {
+    "id": "6287df9f-11e0-446c-9c44-f9b193a58d5f",
+    "user_id": "usr_064",
+    "session_id": "sess_live_064_6872",
+    "amount": 3213,
+    "beneficiary_id": "bene_trust_64_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:52:46.872Z"
+  },
+  {
+    "id": "cab1fdd7-aa17-44c4-97e3-46d319018d50",
+    "user_id": "usr_029",
+    "session_id": "sess_live_029_1907",
+    "amount": 4592,
+    "beneficiary_id": "bene_trust_29_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:52:51.907Z"
+  },
+  {
+    "id": "bde2b989-06be-4a50-894d-8282d517cbf1",
+    "user_id": "usr_064",
+    "session_id": "sess_live_064_7006",
+    "amount": 2242,
+    "beneficiary_id": "bene_trust_64_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:52:57.006Z"
+  },
+  {
+    "id": "bf8a1e28-6ec8-42b5-b983-f87858f0ee4b",
+    "user_id": "usr_019",
+    "session_id": "sess_live_019_1869",
+    "amount": 2029,
+    "beneficiary_id": "bene_trust_19_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:53:01.869Z"
+  },
+  {
+    "id": "cd5be4d8-142b-4fb8-958c-c7ae37a2ef6c",
+    "user_id": "usr_093",
+    "session_id": "sess_live_093_6870",
+    "amount": 20830,
+    "beneficiary_id": "bene_shady_unverified_account",
+    "is_new_beneficiary": true,
+    "created_at": "2026-07-16T14:53:06.870Z"
+  },
+  {
+    "id": "b2fd4604-536f-493a-90ff-aeaa5343382b",
+    "user_id": "usr_051",
+    "session_id": "sess_live_051_1869",
+    "amount": 4516,
+    "beneficiary_id": "bene_trust_51_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:53:11.869Z"
+  },
+  {
+    "id": "3559c8b3-81f1-4df3-b98c-aa81a138d94e",
+    "user_id": "usr_036",
+    "session_id": "sess_live_036_6927",
+    "amount": 4579,
+    "beneficiary_id": "bene_trust_36_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:53:16.927Z"
+  },
+  {
+    "id": "d4024194-c0ff-4d34-8344-58016a9cc2f9",
+    "user_id": "usr_032",
+    "session_id": "sess_live_032_1874",
+    "amount": 1171,
+    "beneficiary_id": "bene_trust_32_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:53:21.874Z"
+  },
+  {
+    "id": "2bff632e-9bb8-415f-a4bb-b2c9f819a7da",
+    "user_id": "usr_089",
+    "session_id": "sess_live_089_7921",
+    "amount": 5349,
+    "beneficiary_id": "bene_trust_89_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:53:37.921Z"
+  },
+  {
+    "id": "e778d187-8268-420b-9cb2-548560ec66f3",
+    "user_id": "usr_089",
+    "session_id": "sess_live_089_1870",
+    "amount": 3322,
+    "beneficiary_id": "bene_trust_89_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:53:41.870Z"
+  },
+  {
+    "id": "f5a6a9c4-b789-4612-942a-83e641f2a835",
+    "user_id": "usr_098",
+    "session_id": "sess_live_098_0902",
+    "amount": 36209,
+    "beneficiary_id": "bene_shady_unverified_account",
+    "is_new_beneficiary": true,
+    "created_at": "2026-07-16T14:53:50.902Z"
+  },
+  {
+    "id": "9fa797be-74f4-469c-8c59-4e6be221e019",
+    "user_id": "usr_052",
+    "session_id": "sess_live_052_7510",
+    "amount": 4261,
+    "beneficiary_id": "bene_trust_52_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:54:07.510Z"
+  },
+  {
+    "id": "49bf1621-ed26-4820-a19a-0146484020ae",
+    "user_id": "usr_021",
+    "session_id": "sess_live_021_7975",
+    "amount": 1613,
+    "beneficiary_id": "bene_trust_21_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:54:07.975Z"
+  },
+  {
+    "id": "e3cf247d-cd21-4c7d-bf46-d66e2538182e",
+    "user_id": "usr_070",
+    "session_id": "sess_live_070_2151",
+    "amount": 5119,
+    "beneficiary_id": "bene_trust_70_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T14:54:12.151Z"
+  },
+  {
+    "id": "7156378c-30e0-402e-a76f-e340deac1eab",
+    "user_id": "usr_086",
+    "session_id": "sess_live_086_0886",
+    "amount": 41826,
+    "beneficiary_id": "bene_shady_unverified_account",
+    "is_new_beneficiary": true,
+    "created_at": "2026-07-16T15:08:00.886Z"
+  },
+  {
+    "id": "803caf76-a169-4308-a5c7-f6e9475a7c5f",
+    "user_id": "usr_009",
+    "session_id": "sess_live_009_1106",
+    "amount": 1981,
+    "beneficiary_id": "bene_trust_9_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:08:01.106Z"
+  },
+  {
+    "id": "a847aaf7-1b60-4b87-ae87-ae1f879f9093",
+    "user_id": "usr_013",
+    "session_id": "sess_live_013_3947",
+    "amount": 4816,
+    "beneficiary_id": "bene_trust_13_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:08:03.947Z"
+  },
+  {
+    "id": "51bd3d80-1639-44f0-adb0-6b1fcf5f6af9",
+    "user_id": "usr_078",
+    "session_id": "sess_live_078_8621",
+    "amount": 1034,
+    "beneficiary_id": "bene_trust_78_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:08:08.621Z"
+  },
+  {
+    "id": "a9120b28-4209-4491-b686-019b7d273182",
+    "user_id": "usr_056",
+    "session_id": "sess_live_056_3649",
+    "amount": 2062,
+    "beneficiary_id": "bene_trust_56_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:08:13.649Z"
+  },
+  {
+    "id": "7670e496-85c4-42a2-84c0-414776b72c39",
+    "user_id": "usr_065",
+    "session_id": "sess_live_065_3913",
+    "amount": 3687,
+    "beneficiary_id": "bene_trust_65_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:08:23.913Z"
+  },
+  {
+    "id": "5d2491b9-bbdb-4807-859c-c4ca1fec84da",
+    "user_id": "usr_025",
+    "session_id": "sess_live_025_4104",
+    "amount": 5273,
+    "beneficiary_id": "bene_trust_25_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:08:24.104Z"
+  },
+  {
+    "id": "cf496d06-67c9-4e21-8a18-5dfbe13f7beb",
+    "user_id": "usr_050",
+    "session_id": "sess_live_050_4397",
+    "amount": 6161,
+    "beneficiary_id": "bene_trust_50_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:15:54.397Z"
+  },
+  {
+    "id": "a02bebcc-a1da-462c-8177-3bc7758bc38b",
+    "user_id": "usr_061",
+    "session_id": "sess_live_061_7521",
+    "amount": 5026,
+    "beneficiary_id": "bene_trust_61_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:15:57.521Z"
+  },
+  {
+    "id": "28ff7c75-eec6-43ee-9f8b-b99f2573ac54",
+    "user_id": "usr_058",
+    "session_id": "sess_live_058_2584",
+    "amount": 6967,
+    "beneficiary_id": "bene_trust_58_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:16:02.584Z"
+  },
+  {
+    "id": "bf96a1e4-52cf-4a12-b351-aa7004fb8287",
+    "user_id": "usr_048",
+    "session_id": "sess_live_048_8614",
+    "amount": 17481,
+    "beneficiary_id": "bene_shady_unverified_account",
+    "is_new_beneficiary": true,
+    "created_at": "2026-07-16T15:16:08.614Z"
+  },
+  {
+    "id": "75a2ab92-6292-4cc6-b713-7c8abf3cf017",
+    "user_id": "usr_068",
+    "session_id": "sess_live_068_3045",
+    "amount": 763,
+    "beneficiary_id": "bene_trust_68_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:16:13.045Z"
+  },
+  {
+    "id": "ae5a109c-8fa6-4e0d-aab2-89c1bcf12f4f",
+    "user_id": "usr_074",
+    "session_id": "sess_live_074_8499",
+    "amount": 890,
+    "beneficiary_id": "bene_trust_74_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:16:18.500Z"
+  },
+  {
+    "id": "e424ebfc-a5a5-4270-b5f4-ef21bd738696",
+    "user_id": "usr_042",
+    "session_id": "sess_live_042_4303",
+    "amount": 320,
+    "beneficiary_id": "bene_trust_42_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:16:24.303Z"
+  },
+  {
+    "id": "924f873d-eea3-4664-97df-f1b1f64b81ba",
+    "user_id": "usr_057",
+    "session_id": "sess_live_057_0001",
+    "amount": 1225,
+    "beneficiary_id": "bene_trust_57_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:16:30.001Z"
+  },
+  {
+    "id": "056080e8-88db-49d1-ab18-24c1120b3036",
+    "user_id": "usr_050",
+    "session_id": "sess_live_050_4318",
+    "amount": 5417,
+    "beneficiary_id": "bene_trust_50_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:16:34.318Z"
+  },
+  {
+    "id": "52879a35-6cf9-4e3e-93ac-303d358d2ae1",
+    "user_id": "usr_010",
+    "session_id": "sess_live_010_0083",
+    "amount": 1254,
+    "beneficiary_id": "bene_trust_10_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:17:10.083Z"
+  },
+  {
+    "id": "efe4b8d5-74ff-4b08-81f1-9fee07c57c74",
+    "user_id": "usr_074",
+    "session_id": "sess_live_074_0421",
+    "amount": 774,
+    "beneficiary_id": "bene_trust_74_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:17:10.421Z"
+  },
+  {
+    "id": "bc8225fb-50bb-45d0-b208-d8b903297ab0",
+    "user_id": "usr_083",
+    "session_id": "sess_live_083_5061",
+    "amount": 1990,
+    "beneficiary_id": "bene_trust_83_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:17:15.061Z"
+  },
+  {
+    "id": "8ccc374f-0fd1-436c-a3db-bb80e1e79db5",
+    "user_id": "usr_087",
+    "session_id": "sess_live_087_5267",
+    "amount": 1258,
+    "beneficiary_id": "bene_trust_87_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:17:15.267Z"
+  },
+  {
+    "id": "2ddd53a5-da39-4986-ab89-247d8d14c139",
+    "user_id": "usr_010",
+    "session_id": "sess_live_010_5477",
+    "amount": 2438,
+    "beneficiary_id": "bene_trust_10_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:17:15.477Z"
+  },
+  {
+    "id": "e370d017-1e49-48c8-bc49-7f85fc282635",
+    "user_id": "usr_069",
+    "session_id": "sess_live_069_5699",
+    "amount": 2921,
+    "beneficiary_id": "bene_trust_69_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:17:15.699Z"
+  },
+  {
+    "id": "29710255-4281-4fbc-a650-9ea70f5e6311",
+    "user_id": "usr_040",
+    "session_id": "sess_live_040_1904",
+    "amount": 1049,
+    "beneficiary_id": "bene_trust_40_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:17:41.904Z"
+  },
+  {
+    "id": "609ed410-070e-408f-ac5b-3dddd44216ee",
+    "user_id": "usr_007",
+    "session_id": "sess_live_007_6891",
+    "amount": 5487,
+    "beneficiary_id": "bene_trust_7_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:17:46.891Z"
+  },
+  {
+    "id": "a43030f8-19ba-4c78-b179-e99e0b237fb0",
+    "user_id": "usr_091",
+    "session_id": "sess_live_091_1799",
+    "amount": 4871,
+    "beneficiary_id": "bene_trust_91_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:17:51.799Z"
+  },
+  {
+    "id": "2e243f22-a144-46ca-9804-fed032da96b9",
+    "user_id": "usr_060",
+    "session_id": "sess_live_060_6803",
+    "amount": 1361,
+    "beneficiary_id": "bene_trust_60_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:17:56.803Z"
+  },
+  {
+    "id": "cd6ba354-5f46-487c-a263-6eec9e362384",
+    "user_id": "usr_097",
+    "session_id": "sess_live_097_1791",
+    "amount": 2002,
+    "beneficiary_id": "bene_trust_97_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:18:01.791Z"
+  },
+  {
+    "id": "8313d7aa-a9c9-4570-abef-b9a49035de47",
+    "user_id": "usr_021",
+    "session_id": "sess_live_021_6787",
+    "amount": 3633,
+    "beneficiary_id": "bene_trust_21_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:18:06.787Z"
+  },
+  {
+    "id": "b3d2f5b5-6b5d-45c2-9eb3-f063d4ee19be",
+    "user_id": "usr_011",
+    "session_id": "sess_live_011_1794",
+    "amount": 6326,
+    "beneficiary_id": "bene_trust_11_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:18:11.794Z"
+  },
+  {
+    "id": "688be997-6b8c-45b7-b342-1660b989eeee",
+    "user_id": "usr_097",
+    "session_id": "sess_live_097_6787",
+    "amount": 2638,
+    "beneficiary_id": "bene_trust_97_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:18:16.787Z"
+  },
+  {
+    "id": "05d578fc-7c45-4d05-944f-3004a1d6151f",
+    "user_id": "usr_092",
+    "session_id": "sess_live_092_1802",
+    "amount": 3266,
+    "beneficiary_id": "bene_trust_92_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:18:21.802Z"
+  },
+  {
+    "id": "d9c8fefc-f6df-4dda-be20-c2bebc2c68b7",
+    "user_id": "usr_068",
+    "session_id": "sess_live_068_6810",
+    "amount": 481,
+    "beneficiary_id": "bene_trust_68_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:18:26.810Z"
+  },
+  {
+    "id": "3074038c-f1e9-4010-9604-69854964e8e5",
+    "user_id": "usr_094",
+    "session_id": "sess_live_094_1823",
+    "amount": 3377,
+    "beneficiary_id": "bene_trust_94_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:18:31.823Z"
+  },
+  {
+    "id": "a00a0cfb-764d-4f55-b621-c1d793817f84",
+    "user_id": "usr_081",
+    "session_id": "sess_live_081_6815",
+    "amount": 684,
+    "beneficiary_id": "bene_trust_81_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:18:36.815Z"
+  },
+  {
+    "id": "e5f5bfbf-a5e9-4181-b279-5119d2b07e32",
+    "user_id": "usr_078",
+    "session_id": "sess_live_078_1819",
+    "amount": 967,
+    "beneficiary_id": "bene_trust_78_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:18:41.819Z"
+  },
+  {
+    "id": "2f686b11-93ee-4cfb-82b1-44bdd2433277",
+    "user_id": "usr_039",
+    "session_id": "sess_live_039_6820",
+    "amount": 2003,
+    "beneficiary_id": "bene_trust_39_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:18:46.820Z"
+  },
+  {
+    "id": "7b9a7a15-ce01-4cfc-8055-0bc8f78a5acd",
+    "user_id": "usr_044",
+    "session_id": "sess_live_044_1816",
+    "amount": 3706,
+    "beneficiary_id": "bene_trust_44_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:18:51.816Z"
+  },
+  {
+    "id": "3ebb7a43-2afc-4478-a147-f46762a1c133",
+    "user_id": "usr_047",
+    "session_id": "sess_live_047_6842",
+    "amount": 2817,
+    "beneficiary_id": "bene_trust_47_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:18:56.842Z"
+  },
+  {
+    "id": "ee7843f0-b5a6-41c3-94f4-31127174677f",
+    "user_id": "usr_048",
+    "session_id": "sess_live_048_1818",
+    "amount": 3609,
+    "beneficiary_id": "bene_trust_48_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:19:01.818Z"
+  },
+  {
+    "id": "b137b90c-d666-4eb3-a692-36a89288195d",
+    "user_id": "usr_007",
+    "session_id": "sess_live_007_6819",
+    "amount": 4157,
+    "beneficiary_id": "bene_trust_7_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:19:06.819Z"
+  },
+  {
+    "id": "49cbad9c-82d6-4413-93f4-cfbb23f9d846",
+    "user_id": "usr_018",
+    "session_id": "sess_live_018_1807",
+    "amount": 6659,
+    "beneficiary_id": "bene_trust_18_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:19:11.807Z"
+  },
+  {
+    "id": "b51b0b26-e3d7-4392-a7b1-c229a5053e2e",
+    "user_id": "usr_078",
+    "session_id": "sess_live_078_6829",
+    "amount": 1200,
+    "beneficiary_id": "bene_trust_78_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:19:16.829Z"
+  },
+  {
+    "id": "49c9dfa0-9dac-4a12-9f0d-ae1c9e925332",
+    "user_id": "usr_003",
+    "session_id": "sess_live_003_1822",
+    "amount": 6256,
+    "beneficiary_id": "bene_trust_3_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:19:21.822Z"
+  },
+  {
+    "id": "e1dd0f0d-0a0f-4c68-82fe-b9379c4d8778",
+    "user_id": "usr_063",
+    "session_id": "sess_live_063_6808",
+    "amount": 6714,
+    "beneficiary_id": "bene_trust_63_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:19:26.808Z"
+  },
+  {
+    "id": "121bc23c-237d-4ff8-af4e-83a0ef1f76e8",
+    "user_id": "usr_080",
+    "session_id": "sess_live_080_1803",
+    "amount": 3178,
+    "beneficiary_id": "bene_trust_80_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:19:31.803Z"
+  },
+  {
+    "id": "f9bcc37a-2ed0-4cf2-a2b8-e46512fd4f9a",
+    "user_id": "usr_056",
+    "session_id": "sess_live_056_6807",
+    "amount": 1661,
+    "beneficiary_id": "bene_trust_56_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:19:36.807Z"
+  },
+  {
+    "id": "3da79daf-0e24-4abe-90e3-26bb141b0ebb",
+    "user_id": "usr_070",
+    "session_id": "sess_live_070_1802",
+    "amount": 4463,
+    "beneficiary_id": "bene_trust_70_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:19:41.802Z"
+  },
+  {
+    "id": "dc8f7998-a247-40d1-868b-f4139bd0fda7",
+    "user_id": "usr_086",
+    "session_id": "sess_live_086_6824",
+    "amount": 34197,
+    "beneficiary_id": "bene_shady_unverified_account",
+    "is_new_beneficiary": true,
+    "created_at": "2026-07-16T15:19:46.824Z"
+  },
+  {
+    "id": "53228cd7-2ed4-4de5-93b5-f42595a9cfe7",
+    "user_id": "usr_086",
+    "session_id": "sess_live_086_1815",
+    "amount": 26865,
+    "beneficiary_id": "bene_shady_unverified_account",
+    "is_new_beneficiary": true,
+    "created_at": "2026-07-16T15:19:51.815Z"
+  },
+  {
+    "id": "8112f748-a447-4453-a260-8cdccd58c055",
+    "user_id": "usr_058",
+    "session_id": "sess_live_058_6796",
+    "amount": 5496,
+    "beneficiary_id": "bene_trust_58_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:19:56.796Z"
+  },
+  {
+    "id": "c7e6bcd9-6afb-4efe-9009-1ebcb2258203",
+    "user_id": "usr_013",
+    "session_id": "sess_live_013_1830",
+    "amount": 4215,
+    "beneficiary_id": "bene_trust_13_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:20:01.830Z"
+  },
+  {
+    "id": "39d0ec2d-8776-4ab6-8989-aac782b78080",
+    "user_id": "usr_024",
+    "session_id": "sess_live_024_6795",
+    "amount": 5879,
+    "beneficiary_id": "bene_trust_24_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:20:06.795Z"
+  },
+  {
+    "id": "f984aee8-b57a-4405-8b6a-d4b4ef58d42e",
+    "user_id": "usr_058",
+    "session_id": "sess_live_058_1818",
+    "amount": 3166,
+    "beneficiary_id": "bene_trust_58_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:20:11.818Z"
+  },
+  {
+    "id": "b7678cde-a2cb-4140-9453-dc8375eb6514",
+    "user_id": "usr_021",
+    "session_id": "sess_live_021_6787",
+    "amount": 1935,
+    "beneficiary_id": "bene_trust_21_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:20:16.787Z"
+  },
+  {
+    "id": "a3cace3f-84a7-4588-9286-03d04ce9905f",
+    "user_id": "usr_057",
+    "session_id": "sess_live_057_1783",
+    "amount": 1032,
+    "beneficiary_id": "bene_trust_57_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:20:21.783Z"
+  },
+  {
+    "id": "bdfcf460-c70d-4dad-bc42-ee3cc4599677",
+    "user_id": "usr_074",
+    "session_id": "sess_live_074_6791",
+    "amount": 1085,
+    "beneficiary_id": "bene_trust_74_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:20:26.791Z"
+  },
+  {
+    "id": "56372ed1-04f8-4550-bab2-c5967fdad9c2",
+    "user_id": "usr_056",
+    "session_id": "sess_live_056_1784",
+    "amount": 2012,
+    "beneficiary_id": "bene_trust_56_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:20:31.784Z"
+  },
+  {
+    "id": "bb7a8c21-689c-48c8-9471-d4ef73cf533e",
+    "user_id": "usr_026",
+    "session_id": "sess_live_026_6786",
+    "amount": 4770,
+    "beneficiary_id": "bene_trust_26_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:20:36.786Z"
+  },
+  {
+    "id": "d096b081-8917-4477-8545-9417cc481b03",
+    "user_id": "usr_002",
+    "session_id": "sess_live_002_1793",
+    "amount": 1261,
+    "beneficiary_id": "bene_trust_2_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:20:41.793Z"
+  },
+  {
+    "id": "7a931090-d6ca-41e2-8cf1-3b4ed4480702",
+    "user_id": "usr_046",
+    "session_id": "sess_live_046_6797",
+    "amount": 1512,
+    "beneficiary_id": "bene_trust_46_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:20:46.797Z"
+  },
+  {
+    "id": "7f82f5b9-f2fb-4f05-a9bd-60db7b27ee53",
+    "user_id": "usr_026",
+    "session_id": "sess_live_026_1803",
+    "amount": 3248,
+    "beneficiary_id": "bene_trust_26_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:20:51.803Z"
+  },
+  {
+    "id": "c76b7e30-98cd-44b8-b36b-e44c32e8efef",
+    "user_id": "usr_063",
+    "session_id": "sess_live_063_6793",
+    "amount": 37778,
+    "beneficiary_id": "bene_shady_unverified_account",
+    "is_new_beneficiary": true,
+    "created_at": "2026-07-16T15:20:56.793Z"
+  },
+  {
+    "id": "6345bab5-81b4-43f4-96e9-0864bd38041a",
+    "user_id": "usr_006",
+    "session_id": "sess_live_006_1797",
+    "amount": 2095,
+    "beneficiary_id": "bene_trust_6_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:21:01.797Z"
+  },
+  {
+    "id": "6a89e3ab-5f60-4e82-97ca-f8399b40a1d0",
+    "user_id": "usr_057",
+    "session_id": "sess_live_057_6798",
+    "amount": 898,
+    "beneficiary_id": "bene_trust_57_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:21:06.798Z"
+  },
+  {
+    "id": "2bce070e-59e2-472d-95d4-29c177a735fc",
+    "user_id": "usr_079",
+    "session_id": "sess_live_079_7093",
+    "amount": 2438,
+    "beneficiary_id": "bene_trust_79_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:26:07.093Z"
+  },
+  {
+    "id": "c587f5ae-e7b1-4c43-a231-3b6c89ad5291",
+    "user_id": "usr_039",
+    "session_id": "sess_live_039_2857",
+    "amount": 2425,
+    "beneficiary_id": "bene_trust_39_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:26:12.857Z"
+  },
+  {
+    "id": "192ed029-7a23-4cf0-ac1a-770d8f4256c3",
+    "user_id": "usr_017",
+    "session_id": "sess_live_017_4668",
+    "amount": 1161,
+    "beneficiary_id": "bene_trust_17_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:26:14.668Z"
+  },
+  {
+    "id": "cc51a275-0975-4f28-ba3a-2f8335e777be",
+    "user_id": "usr_086",
+    "session_id": "sess_live_086_8794",
+    "amount": 33157,
+    "beneficiary_id": "bene_shady_unverified_account",
+    "is_new_beneficiary": true,
+    "created_at": "2026-07-16T15:26:18.794Z"
+  },
+  {
+    "id": "e3f9567b-2d9d-4c5f-bafe-12d02ced8176",
+    "user_id": "usr_036",
+    "session_id": "sess_live_036_2248",
+    "amount": 4336,
+    "beneficiary_id": "bene_trust_36_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:26:22.248Z"
+  },
+  {
+    "id": "3d7d03e3-2dfb-4a70-9556-5854c36bec26",
+    "user_id": "usr_092",
+    "session_id": "sess_live_092_7455",
+    "amount": 3913,
+    "beneficiary_id": "bene_trust_92_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:26:27.455Z"
+  },
+  {
+    "id": "56bc449e-16c8-4ebe-8450-2946237dbe87",
+    "user_id": "usr_077",
+    "session_id": "sess_live_077_7233",
+    "amount": 2127,
+    "beneficiary_id": "bene_trust_77_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:26:47.233Z"
+  },
+  {
+    "id": "79f1348c-4204-4ffd-a3a1-35340f667a96",
+    "user_id": "usr_069",
+    "session_id": "sess_live_069_7378",
+    "amount": 2029,
+    "beneficiary_id": "bene_trust_69_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:26:47.378Z"
+  },
+  {
+    "id": "a10eb980-719e-4902-9348-bce79f34d212",
+    "user_id": "usr_017",
+    "session_id": "sess_live_017_9433",
+    "amount": 2275,
+    "beneficiary_id": "bene_trust_17_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:26:49.433Z"
+  },
+  {
+    "id": "f45307e5-6361-4fc5-bbe5-169ba6531115",
+    "user_id": "usr_058",
+    "session_id": "sess_live_058_9572",
+    "amount": 4036,
+    "beneficiary_id": "bene_trust_58_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:26:49.572Z"
+  },
+  {
+    "id": "ab85e681-363b-4fb2-8fdb-edabf2c3b683",
+    "user_id": "usr_083",
+    "session_id": "sess_live_083_0188",
+    "amount": 3888,
+    "beneficiary_id": "bene_trust_83_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:35:50.188Z"
+  },
+  {
+    "id": "a971ed28-5db1-48f9-82f0-2fae7f8e0c3f",
+    "user_id": "usr_087",
+    "session_id": "sess_live_087_0379",
+    "amount": 1356,
+    "beneficiary_id": "bene_trust_87_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:35:50.379Z"
+  },
+  {
+    "id": "e11a3d7f-2804-422b-a359-b0e2e8fd7d88",
+    "user_id": "usr_065",
+    "session_id": "sess_live_065_0574",
+    "amount": 5742,
+    "beneficiary_id": "bene_trust_65_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:35:50.575Z"
+  },
+  {
+    "id": "b7ca632b-a49b-4599-8c98-7eeeb6862bac",
+    "user_id": "usr_058",
+    "session_id": "sess_live_058_3173",
+    "amount": 4033,
+    "beneficiary_id": "bene_trust_58_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:35:53.173Z"
+  },
+  {
+    "id": "3a42ca50-1b35-4d7f-9b19-c72efe363ed9",
+    "user_id": "usr_073",
+    "session_id": "sess_live_073_7644",
+    "amount": 5915,
+    "beneficiary_id": "bene_trust_73_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:35:57.644Z"
+  },
+  {
+    "id": "f29292f1-11a9-4108-9e59-5182095f3605",
+    "user_id": "usr_100",
+    "session_id": "sess_live_100_2636",
+    "amount": 5007,
+    "beneficiary_id": "bene_trust_100_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:36:02.636Z"
+  },
+  {
+    "id": "8cf5dc8e-3576-4402-8edb-1d68fc1ae5db",
+    "user_id": "usr_005",
+    "session_id": "sess_live_005_7636",
+    "amount": 2687,
+    "beneficiary_id": "bene_trust_5_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:36:07.636Z"
+  },
+  {
+    "id": "40584990-ea61-408b-bff5-b30f987aaa6e",
+    "user_id": "usr_008",
+    "session_id": "sess_live_008_2646",
+    "amount": 2118,
+    "beneficiary_id": "bene_trust_8_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:36:12.646Z"
+  },
+  {
+    "id": "c2b319b7-1a3e-4a87-aeca-372def8479ec",
+    "user_id": "usr_042",
+    "session_id": "sess_live_042_7633",
+    "amount": 275,
+    "beneficiary_id": "bene_trust_42_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:36:17.633Z"
+  },
+  {
+    "id": "6b39766a-6018-4e42-ad77-053b5bda7e71",
+    "user_id": "usr_064",
+    "session_id": "sess_live_064_0187",
+    "amount": 3847,
+    "beneficiary_id": "bene_trust_64_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:36:30.187Z"
+  },
+  {
+    "id": "df6773a2-1503-4d66-806f-7d70876fa7bc",
+    "user_id": "usr_087",
+    "session_id": "sess_live_087_0433",
+    "amount": 745,
+    "beneficiary_id": "bene_trust_87_1",
+    "is_new_beneficiary": false,
+    "created_at": "2026-07-16T15:36:30.434Z"
   }
 ]

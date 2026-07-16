@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect, useRef } from 'react';
 import useSWR, { useSWRConfig } from 'swr';
+import { jsPDF } from 'jspdf';
 import {
   ShieldAlert,
   ShieldCheck,
@@ -17,13 +18,11 @@ import {
   Clock,
   User,
   Smartphone,
-  MapPin,
   TrendingUp,
-  Info,
   Server,
-  Network,
-  Users,
-  Search,
+  Layers,
+  HelpCircle,
+  Globe,
 } from 'lucide-react';
 
 import {
@@ -47,21 +46,22 @@ import {
   Tooltip,
   BarChart,
   Bar,
-  PieChart,
-  Pie,
   Cell,
   Legend,
 } from 'recharts';
 
 // React Flow imports
-import ReactFlow, { Background, Controls } from 'reactflow';
+import dynamicImport from 'next/dynamic';
+const ReactFlow = dynamicImport(() => import('reactflow').then((mod) => mod.default), { ssr: false });
+const Controls = dynamicImport(() => import('reactflow').then((mod) => mod.Controls), { ssr: false });
+const Background = dynamicImport(() => import('reactflow').then((mod) => mod.Background), { ssr: false });
 import 'reactflow/dist/style.css';
 
 export default function SOCDashboard() {
   const { mutate } = useSWRConfig();
   const [activeTab, setActiveTab] = useState<'dashboard' | 'risk' | 'investigate' | 'audit' | 'analytics'>('dashboard');
 
-  // SWR queries with 5-second automatic refresh intervals
+  // SWR live queries with 5-second automatic refresh intervals
   const { data: summary, isLoading: summaryLoading } = useSWR(
     'dashboard_summary',
     fetchDashboardSummary,
@@ -240,29 +240,201 @@ export default function SOCDashboard() {
     }
   };
 
-  // CSV Export utility
-  const handleExportCSV = () => {
-    if (!audit?.data || audit.data.length === 0) return;
-    const headers = ['ID', 'User ID', 'Session ID', 'Risk Score', 'Confidence Score', 'Action', 'Reasoning', 'Timestamp'];
-    const rows = audit.data.map(dec => [
-      dec.id,
-      dec.user_id,
-      dec.session_id || 'N/A',
-      dec.risk_score,
-      dec.confidence_score,
-      dec.action,
-      `"${(dec.reasoning || '').replace(/"/g, '""')}"`,
-      dec.created_at,
-    ]);
-    const csvContent = [headers.join(','), ...rows.map(r => r.join(','))].join('\n');
-    const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
-    const url = URL.createObjectURL(blob);
-    const link = document.createElement('a');
-    link.setAttribute('href', url);
-    link.setAttribute('download', `sentinelfuse-audit-${new Date().toISOString().slice(0,10)}.csv`);
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
+  // Report generation states
+  const [showReportModal, setShowReportModal] = useState(false);
+  const [reportData, setReportData] = useState<any>(null);
+  const [generatingPdf, setGeneratingPdf] = useState(false);
+
+  const handleGenerateReport = async (sid: string) => {
+    setGeneratingPdf(true);
+    try {
+      const details = await fetchSessionInvestigation(sid);
+      setReportData(details);
+      setShowReportModal(true);
+    } catch (e) {
+      alert('Could not compile report parameters: ' + e);
+    } finally {
+      setGeneratingPdf(false);
+    }
+  };
+
+  // Client-side A4 jsPDF PDF Report compiler
+  const handleDownloadPdf = (data: any) => {
+    if (!data) return;
+    const doc = new jsPDF({
+      orientation: 'portrait',
+      unit: 'mm',
+      format: 'a4',
+    });
+
+    const primaryColor = [17, 24, 39]; // Navy
+    const accentColor = [37, 99, 235]; // Blue
+    const successColor = [22, 163, 74]; // Green
+    const dangerColor = [220, 38, 38]; // Red
+
+    // PAGE 1: COVER PAGE
+    doc.setFillColor(17, 24, 39);
+    doc.rect(0, 0, 210, 297, 'F');
+
+    doc.setTextColor(255, 255, 255);
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(28);
+    doc.text('QUANTRA CORRELATE VAULT', 20, 80);
+
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(14);
+    doc.text('QUANTRA CORRELATE SECURITY DIVISION', 20, 95);
+
+    doc.setFillColor(37, 99, 235);
+    doc.rect(20, 102, 170, 2, 'F');
+
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(22);
+    doc.text('FRAUD INVESTIGATION REPORT', 20, 125);
+
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(10);
+    doc.setTextColor(156, 163, 175);
+    doc.text(`REPORT ID: RPT-${data.decision?.id?.slice(0, 8).toUpperCase() || 'GEN'}`, 20, 160);
+    doc.text(`DATE GENERATED: ${new Date().toLocaleDateString()}`, 20, 168);
+    doc.text(`INVESTIGATOR: Lead SOC Forensic Auditor`, 20, 176);
+    doc.text(`ORGANIZATION: Quantra Correlate Intelligence`, 20, 184);
+    doc.text(`CLASSIFICATION: CLASSIFIED // STRICTLY CONFIDENTIAL`, 20, 192);
+
+    doc.setFillColor(17, 24, 39);
+    doc.setDrawColor(37, 99, 235);
+    doc.rect(20, 220, 170, 30);
+    doc.setTextColor(255, 255, 255);
+    doc.setFontSize(10);
+    doc.text('LEGAL NOTIFICATION:', 25, 228);
+    doc.setFont('helvetica', 'italic');
+    doc.text('This document contains privileged bank audit data protected under regulatory mandate.', 25, 236);
+    doc.text('Unauthorized distribution will lead to immediate prosecution.', 25, 242);
+
+    // Footer - Page 1
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(8);
+    doc.setTextColor(107, 114, 128);
+    doc.text('Page 1 of 3  |  QUANTRA CORRELATE PLATFORM', 20, 285);
+
+    // PAGE 2: EXECUTIVE SUMMARY & PROFILE
+    doc.addPage();
+    doc.setTextColor(17, 24, 39);
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(18);
+    doc.text('1. EXECUTIVE SUMMARY', 20, 25);
+    doc.rect(20, 28, 170, 0.5, 'F');
+
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(10);
+    doc.text('This forensic audit report details the threat assessment parameters detected for the session.', 20, 38);
+
+    // Stats Grid
+    doc.setFillColor(243, 244, 246);
+    doc.rect(20, 45, 170, 32, 'F');
+    doc.setTextColor(17, 24, 39);
+    doc.setFont('helvetica', 'bold');
+    doc.text('ASSESSMENT SUMMARY', 25, 52);
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(9);
+    doc.text(`Target User: ${data.decision?.user_id || 'N/A'}`, 25, 60);
+    doc.text(`Session ID: ${data.decision?.session_id || 'N/A'}`, 25, 66);
+    doc.text(`Decision Action: ${data.decision?.action?.toUpperCase() || 'N/A'}`, 25, 72);
+    doc.text(`Assessed Risk Score: ${data.decision?.risk_score || 0} / 100`, 110, 60);
+    doc.text(`AI Engine Confidence: ${data.decision?.confidence_score || 0}%`, 110, 66);
+    doc.text(`Evaluation Timestamp: ${new Date(data.decision?.created_at).toLocaleString()}`, 110, 72);
+
+    // Customer Profile
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(14);
+    doc.text('2. CUSTOMER ACCOUNT FILE', 20, 92);
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(9);
+    doc.text(`Account Holder: ${data.user?.full_name || 'N/A'}`, 20, 102);
+    doc.text(`Account Type: ${data.user?.account_type || 'N/A'}`, 20, 108);
+    doc.text(`Ledger Balance: $${data.user?.account_balance?.toLocaleString() || 'N/A'}`, 20, 114);
+    doc.text(`Email: ${data.user?.email || 'N/A'}`, 110, 102);
+    doc.text(`Phone: ${data.user?.phone || 'N/A'}`, 110, 108);
+    doc.text(`Branch: Central Clearing Office`, 110, 114);
+
+    // Device & Location Telemetry
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(14);
+    doc.text('3. DEVICE & LOCATION TELEMETRY', 20, 134);
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(9);
+    doc.text(`Device Signature: ${data.telemetry?.device_id || 'N/A'}`, 20, 144);
+    doc.text(`IP Address: ${data.telemetry?.ip_address || 'N/A'}`, 20, 150);
+    doc.text(`IP Location: ${data.telemetry?.location || 'N/A'}`, 20, 156);
+    doc.text(`Device Flag: ${data.telemetry?.is_new_device ? 'NEW DEVICE DETECTED' : 'AUTHORIZED DEVICE'}`, 110, 144);
+    doc.text(`Location Flag: ${data.telemetry?.is_new_location ? 'NEW LOCATION DETECTED' : 'AUTHORIZED LOCATION'}`, 110, 150);
+
+    // AI Fraud Analysis
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(14);
+    doc.text('4. RISK MODALITY & REASONING SUMMARY', 20, 176);
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(9);
+    const reasoningText = doc.splitTextToSize(data.decision?.reasoning || 'No analysis logs recorded.', 170);
+    doc.text(reasoningText, 20, 186);
+
+    // Footer - Page 2
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(8);
+    doc.setTextColor(107, 114, 128);
+    doc.text('Page 2 of 3  |  QUANTRA CORRELATE PLATFORM', 20, 285);
+
+    // PAGE 3: COMPLIANCE STANDARDS & SIGNATURES
+    doc.addPage();
+    doc.setTextColor(17, 24, 39);
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(18);
+    doc.text('5. COMPLIANCE & REGULATORY ALIGNMENT', 20, 25);
+    doc.rect(20, 28, 170, 0.5, 'F');
+
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(10);
+    doc.text('This investigation conforms to global financial auditing guidelines:', 20, 38);
+
+    doc.setFillColor(249, 250, 251);
+    doc.rect(20, 45, 170, 40, 'F');
+    doc.setFont('helvetica', 'bold');
+    doc.text('COMPLIANCE FRAMEWORKS AUDITED', 25, 52);
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(9);
+    doc.text('- PCI DSS v4.0 Requirement 10: Log Monitoring and Core Forensic Trails', 25, 60);
+    doc.text('- ISO 27001 Annex A.12: Security of Operations and Threat Logging', 25, 66);
+    doc.text('- SOC 2 Trust Services Criteria: Confidentiality, Integrity, and Audit Control', 25, 72);
+    doc.text('- RBI Payment System Directions: Real-time fraud detection validation', 25, 78);
+
+    // Signatures
+    doc.setFont('helvetica', 'bold');
+    doc.setFontSize(14);
+    doc.text('6. AUTHORIZATION & SIGN-OFF', 20, 110);
+    doc.rect(20, 113, 170, 0.2, 'F');
+
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(9);
+    doc.text('This document has been digitally compiled and requires official analyst authorization.', 20, 122);
+
+    doc.line(20, 160, 75, 160);
+    doc.text('LEAD SOC AUDITOR', 20, 165);
+    doc.setFont('helvetica', 'italic');
+    doc.text('Authorized Signee', 20, 170);
+
+    doc.setFont('helvetica', 'normal');
+    doc.line(115, 160, 170, 160);
+    doc.text('CHIEF COMPLIANCE OFFICER', 115, 165);
+    doc.setFont('helvetica', 'italic');
+    doc.text('Authorized Signee', 115, 170);
+
+    // Footer - Page 3
+    doc.setFont('helvetica', 'normal');
+    doc.setFontSize(8);
+    doc.setTextColor(107, 114, 128);
+    doc.text('Page 3 of 3  |  QUANTRA CORRELATE PLATFORM', 20, 285);
+
+    doc.save(`quantracorrelate-investigation-${data.decision?.id?.slice(0, 8) || 'report'}.pdf`);
   };
 
   // Calculate dynamic stats from graph nodes/edges
@@ -302,65 +474,79 @@ export default function SOCDashboard() {
   const graphStats = getGraphStats();
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col font-sans">
-      {/* Main Header */}
-      <header className="border-b border-slate-800 bg-slate-900/50 backdrop-blur sticky top-0 z-50 px-6 py-4 flex flex-col md:flex-row items-center justify-between gap-4">
+    <div className="min-h-screen bg-[#181A1F] text-white flex flex-col font-sans antialiased relative">
+      {/* Dynamic Animated Blurred Blobs Background */}
+      <div className="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
+        <div className="absolute top-[20%] left-[20%] w-[60%] h-[60%] rounded-full bg-[#00C896]/5 blur-[150px] animate-blob-1" />
+        <div className="absolute bottom-[20%] right-[20%] w-[50%] h-[50%] rounded-full bg-[#3DD6D0]/5 blur-[150px] animate-blob-2" />
+      </div>
+
+      {/* Floating Glass Navbar Header */}
+      <header className="glass-panel mx-auto max-w-7xl w-[95%] px-6 py-4 flex flex-col md:flex-row items-center justify-between gap-4 mt-6 z-50">
         <div className="flex items-center gap-3">
-          <div className="p-2 bg-indigo-650 rounded-lg text-white shadow-lg shadow-indigo-600/30">
-            <ShieldAlert className="w-6 h-6 animate-pulse" />
-          </div>
+          <img
+            src="/logo.png"
+            alt="Quantra Correlate Logo"
+            className="w-10 h-10 md:w-12 md:h-12 lg:w-[56px] lg:h-[56px] object-contain hover:scale-105 transition-transform duration-[250ms] ease-in-out"
+          />
           <div>
-            <h1 className="text-xl font-bold tracking-tight text-white">SentinelFuse Command Center</h1>
-            <p className="text-xs text-indigo-400 font-mono">FINSPARK 2026 // SOC AUDIT INTERFACE</p>
+            <h1 className="text-md font-bold tracking-tight text-white font-sans uppercase">Quantra Correlate</h1>
+            <p className="text-[9px] text-slate-400 font-mono tracking-widest uppercase">AI-Powered Financial Fraud Correlation Platform</p>
           </div>
         </div>
 
-        <nav className="flex items-center flex-wrap gap-1 bg-slate-950 p-1 rounded-lg border border-slate-800">
+        <nav className="flex items-center gap-1 bg-white/5 p-1 rounded-full border border-white/5">
           <button
             onClick={() => setActiveTab('dashboard')}
-            className={`px-4 py-1.5 text-xs rounded-md font-semibold transition-all flex items-center gap-1.5 ${
-              activeTab === 'dashboard' ? 'bg-indigo-600 text-white' : 'text-slate-400 hover:text-slate-200'
+            className={`px-4 py-2 text-xs rounded-full font-bold transition-all flex items-center gap-1.5 ${
+              activeTab === 'dashboard' ? 'bg-gradient-to-r from-[#00C896] to-[#00B8A0] text-white shadow-[0_0_15px_rgba(0,200,150,0.3)]' : 'text-slate-300 hover:text-white hover:bg-white/5'
             }`}
           >
             <Activity className="w-3.5 h-3.5" /> Overview
           </button>
           <button
             onClick={() => setActiveTab('risk')}
-            className={`px-4 py-1.5 text-xs rounded-md font-semibold transition-all flex items-center gap-1.5 ${
-              activeTab === 'risk' ? 'bg-indigo-600 text-white' : 'text-slate-400 hover:text-slate-200'
+            className={`px-4 py-2 text-xs rounded-full font-bold transition-all flex items-center gap-1.5 ${
+              activeTab === 'risk' ? 'bg-gradient-to-r from-[#00C896] to-[#00B8A0] text-white shadow-[0_0_15px_rgba(0,200,150,0.3)]' : 'text-slate-300 hover:text-white hover:bg-white/5'
             }`}
           >
-            <ShieldCheck className="w-3.5 h-3.5" /> Risk Explorer
+            <ShieldAlert className="w-3.5 h-3.5" /> Risk Explorer
           </button>
           <button
             onClick={() => setActiveTab('investigate')}
-            className={`px-4 py-1.5 text-xs rounded-md font-semibold transition-all flex items-center gap-1.5 ${
-              activeTab === 'investigate' ? 'bg-indigo-600 text-white' : 'text-slate-400 hover:text-slate-200'
+            className={`px-4 py-2 text-xs rounded-full font-bold transition-all flex items-center gap-1.5 ${
+              activeTab === 'investigate' ? 'bg-gradient-to-r from-[#00C896] to-[#00B8A0] text-white shadow-[0_0_15px_rgba(0,200,150,0.3)]' : 'text-slate-300 hover:text-white hover:bg-white/5'
             }`}
           >
-            <GitBranch className="w-3.5 h-3.5" /> Money Flow Tracer
+            <Layers className="w-3.5 h-3.5" /> Money Flow Tracer
           </button>
           <button
             onClick={() => setActiveTab('audit')}
-            className={`px-4 py-1.5 text-xs rounded-md font-semibold transition-all flex items-center gap-1.5 ${
-              activeTab === 'audit' ? 'bg-indigo-600 text-white' : 'text-slate-400 hover:text-slate-200'
+            className={`px-4 py-2 text-xs rounded-full font-bold transition-all flex items-center gap-1.5 ${
+              activeTab === 'audit' ? 'bg-gradient-to-r from-[#00C896] to-[#00B8A0] text-white shadow-[0_0_15px_rgba(0,200,150,0.3)]' : 'text-slate-300 hover:text-white hover:bg-white/5'
             }`}
           >
             <FileText className="w-3.5 h-3.5" /> Audit Logs
           </button>
           <button
             onClick={() => setActiveTab('analytics')}
-            className={`px-4 py-1.5 text-xs rounded-md font-semibold transition-all flex items-center gap-1.5 ${
-              activeTab === 'analytics' ? 'bg-indigo-600 text-white' : 'text-slate-400 hover:text-slate-200'
+            className={`px-4 py-2 text-xs rounded-full font-bold transition-all flex items-center gap-1.5 ${
+              activeTab === 'analytics' ? 'bg-gradient-to-r from-[#00C896] to-[#00B8A0] text-white shadow-[0_0_15px_rgba(0,200,150,0.3)]' : 'text-slate-300 hover:text-white hover:bg-white/5'
             }`}
           >
             <ChartIcon className="w-3.5 h-3.5" /> Analytics
           </button>
+          <a
+            href="/fraud-intelligence"
+            className="px-4 py-2 text-xs rounded-full font-bold transition-all flex items-center gap-1.5 text-slate-300 hover:text-white hover:bg-white/5"
+          >
+            <Globe className="w-3.5 h-3.5" /> Global Map
+          </a>
         </nav>
 
         <div className="flex items-center gap-3">
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">
-            <Server className="w-3.5 h-3.5" /> SentinelFuse Core Online
+          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[9px] font-bold bg-[#00C896]/15 text-[#3DD6D0] border border-[#00C896]/30 uppercase tracking-widest font-mono">
+            <Server className="w-3 h-3" /> Core Secured
           </span>
         </div>
       </header>
@@ -372,95 +558,99 @@ export default function SOCDashboard() {
         {activeTab === 'dashboard' && (
           <div className="space-y-6">
             {/* Summary Statistics */}
-            <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
-              <div className="bg-slate-900 border border-slate-800 p-5 rounded-xl shadow-lg relative overflow-hidden">
-                <p className="text-xs text-slate-400 font-medium uppercase font-mono">Sessions Scanned</p>
+            <div className="grid grid-cols-1 md:grid-cols-4 gap-5">
+              <div className="glass-panel p-6 shadow-xl relative overflow-hidden group">
+                <div className="absolute top-0 right-0 w-24 h-24 bg-[#00C896]/10 rounded-full blur-2xl group-hover:bg-[#00C896]/20 transition-all" />
+                <p className="text-[10px] text-slate-400 font-bold uppercase tracking-wider">Sessions Scanned</p>
                 {summaryLoading ? (
-                  <div className="h-9 w-24 bg-slate-850 rounded animate-pulse mt-2"></div>
+                  <div className="h-9 w-24 bg-white/5 rounded animate-pulse mt-2"></div>
                 ) : (
-                  <p className="text-3xl font-extrabold mt-1">{summary?.total_sessions || 0}</p>
+                  <p className="text-3xl font-bold mt-2 text-white font-mono tracking-tight">{summary?.total_sessions || 0}</p>
                 )}
               </div>
 
-              <div className="bg-slate-900 border border-slate-800 p-5 rounded-xl shadow-lg">
-                <p className="text-xs text-emerald-400 font-medium uppercase font-mono">Allowed Logs</p>
+              <div className="glass-panel p-6 shadow-xl relative overflow-hidden group">
+                <div className="absolute top-0 right-0 w-24 h-24 bg-[#16A34A]/10 rounded-full blur-2xl group-hover:bg-[#16A34A]/20 transition-all" />
+                <p className="text-[10px] text-[#00C896] font-bold uppercase tracking-wider">Allowed Logs</p>
                 {summaryLoading ? (
-                  <div className="h-9 w-24 bg-slate-850 rounded animate-pulse mt-2"></div>
+                  <div className="h-9 w-24 bg-white/5 rounded animate-pulse mt-2"></div>
                 ) : (
-                  <p className="text-3xl font-extrabold text-emerald-400 mt-1">{summary?.allow_count || 0}</p>
+                  <p className="text-3xl font-bold text-[#00C896] mt-2 font-mono tracking-tight">{summary?.allow_count || 0}</p>
                 )}
               </div>
 
-              <div className="bg-slate-900 border border-slate-800 p-5 rounded-xl shadow-lg">
-                <p className="text-xs text-amber-400 font-medium uppercase font-mono">Step-up Challenges</p>
+              <div className="glass-panel p-6 shadow-xl relative overflow-hidden group">
+                <div className="absolute top-0 right-0 w-24 h-24 bg-[#F59E0B]/10 rounded-full blur-2xl group-hover:bg-[#F59E0B]/20 transition-all" />
+                <p className="text-[10px] text-[#F5A623] font-bold uppercase tracking-wider">Step-up Challenges</p>
                 {summaryLoading ? (
-                  <div className="h-9 w-24 bg-slate-850 rounded animate-pulse mt-2"></div>
+                  <div className="h-9 w-24 bg-white/5 rounded animate-pulse mt-2"></div>
                 ) : (
-                  <p className="text-3xl font-extrabold text-amber-400 mt-1">{summary?.step_up_count || 0}</p>
+                  <p className="text-3xl font-bold text-[#F5A623] mt-2 font-mono tracking-tight">{summary?.step_up_count || 0}</p>
                 )}
               </div>
 
-              <div className="bg-slate-900 border border-slate-800 p-5 rounded-xl shadow-lg">
-                <p className="text-xs text-rose-400 font-medium uppercase font-mono">Blocks In Force</p>
+              <div className="glass-panel p-6 shadow-xl relative overflow-hidden group">
+                <div className="absolute top-0 right-0 w-24 h-24 bg-[#FF5C6C]/10 rounded-full blur-2xl group-hover:bg-[#FF5C6C]/20 transition-all" />
+                <p className="text-[10px] text-[#FF5C6C] font-bold uppercase tracking-wider">Blocks In Force</p>
                 {summaryLoading ? (
-                  <div className="h-9 w-24 bg-slate-850 rounded animate-pulse mt-2"></div>
+                  <div className="h-9 w-24 bg-white/5 rounded animate-pulse mt-2"></div>
                 ) : (
-                  <p className="text-3xl font-extrabold text-rose-400 mt-1">{summary?.blocked_count || 0}</p>
+                  <p className="text-3xl font-bold text-[#FF5C6C] mt-2 font-mono tracking-tight">{summary?.blocked_count || 0}</p>
                 )}
               </div>
             </div>
 
             {/* Performance Indicators */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-              <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl shadow-lg">
-                <h3 className="text-sm font-semibold uppercase font-mono text-slate-400 mb-2">Confirmed Fraud Incidents</h3>
+              <div className="glass-panel p-6 shadow-xl">
+                <h3 className="text-[10px] font-bold uppercase tracking-widest text-slate-400 mb-2">Confirmed Fraud Rate</h3>
                 <div className="flex items-baseline gap-2">
-                  <span className="text-4xl font-extrabold text-rose-500">
+                  <span className="text-4xl font-extrabold text-[#FF5C6C] font-mono">
                     {summaryLoading ? '...' : `${summary?.fraud_rate || 0}%`}
                   </span>
                 </div>
-                <div className="w-full bg-slate-800 h-2 rounded-full mt-4 overflow-hidden">
-                  <div className="bg-rose-500 h-2" style={{ width: `${summary?.fraud_rate || 0}%` }}></div>
+                <div className="w-full bg-white/5 h-2 rounded-full mt-5 overflow-hidden border border-white/5">
+                  <div className="bg-gradient-to-r from-[#EF4444] to-[#7C3AED] h-full" style={{ width: `${summary?.fraud_rate || 0}%` }}></div>
                 </div>
               </div>
 
-              <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl shadow-lg">
-                <h3 className="text-sm font-semibold uppercase font-mono text-slate-400 mb-2">False Positives (Verified Legit)</h3>
+              <div className="glass-panel p-6 shadow-xl">
+                <h3 className="text-[10px] font-bold uppercase tracking-widest text-slate-400 mb-2">False Positive Rate</h3>
                 <div className="flex items-baseline gap-2">
-                  <span className="text-4xl font-extrabold text-amber-500">
+                  <span className="text-4xl font-extrabold text-[#F5A623] font-mono">
                     {summaryLoading ? '...' : `${summary?.false_positive_rate || 0}%`}
                   </span>
                 </div>
-                <div className="w-full bg-slate-800 h-2 rounded-full mt-4 overflow-hidden">
-                  <div className="bg-amber-500 h-2" style={{ width: `${summary?.false_positive_rate || 0}%` }}></div>
+                <div className="w-full bg-white/5 h-2 rounded-full mt-5 overflow-hidden border border-white/5">
+                  <div className="bg-gradient-to-r from-[#F59E0B] to-[#22D3EE] h-full" style={{ width: `${summary?.false_positive_rate || 0}%` }}></div>
                 </div>
               </div>
 
-              <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl shadow-lg">
-                <h3 className="text-sm font-semibold uppercase font-mono text-slate-400 mb-2">Decision Confidence</h3>
+              <div className="glass-panel p-6 shadow-xl">
+                <h3 className="text-[10px] font-bold uppercase tracking-widest text-slate-400 mb-2">Decision Confidence</h3>
                 <div className="flex items-baseline gap-2">
-                  <span className="text-4xl font-extrabold text-indigo-400">
+                  <span className="text-4xl font-extrabold text-[#00C896] font-mono">
                     {summaryLoading ? '...' : `${summary?.average_confidence || 0}%`}
                   </span>
                 </div>
-                <div className="w-full bg-slate-800 h-2 rounded-full mt-4 overflow-hidden">
-                  <div className="bg-indigo-500 h-2" style={{ width: `${summary?.average_confidence || 0}%` }}></div>
+                <div className="w-full bg-white/5 h-2 rounded-full mt-5 overflow-hidden border border-white/5">
+                  <div className="bg-gradient-to-r from-[#00C896] to-[#00B8A0] h-full" style={{ width: `${summary?.average_confidence || 0}%` }}></div>
                 </div>
               </div>
             </div>
 
             {/* Recent Decisions Table */}
-            <div className="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden shadow-xl">
-              <div className="p-5 border-b border-slate-800 flex justify-between items-center bg-slate-900/40">
-                <h3 className="text-sm font-bold text-white flex items-center gap-2">
-                  <Clock className="w-4 h-4 text-indigo-400" /> Monitored Transaction Feeds (Live Autorefresh)
+            <div className="glass-panel overflow-hidden shadow-2xl">
+              <div className="p-5 border-b border-white/5 flex justify-between items-center bg-white/5">
+                <h3 className="text-xs font-bold text-white flex items-center gap-2 uppercase tracking-wider font-sans">
+                  <Clock className="w-4 h-4 text-[#00C896]" /> Monitored Transaction Feeds
                 </h3>
               </div>
 
               <div className="overflow-x-auto">
                 <table className="w-full text-left">
                   <thead>
-                    <tr className="bg-slate-950 border-b border-slate-800 text-[10px] font-bold font-mono uppercase text-slate-400">
+                    <tr className="bg-white/5 border-b border-white/5 text-[10px] font-bold text-slate-300 font-mono uppercase tracking-wider">
                       <th className="p-4">User ID</th>
                       <th className="p-4">Session ID</th>
                       <th className="p-4">Risk Score</th>
@@ -469,16 +659,16 @@ export default function SOCDashboard() {
                       <th className="p-4">Timestamp</th>
                     </tr>
                   </thead>
-                  <tbody className="divide-y divide-slate-800/60 text-xs">
+                  <tbody className="divide-y divide-white/5 text-xs text-slate-300">
                     {recentLoading ? (
                       <tr>
-                        <td colSpan={6} className="p-8 text-center text-slate-500 animate-pulse">
+                        <td colSpan={6} className="p-8 text-center text-slate-400 animate-pulse">
                           Fetching determinations...
                         </td>
                       </tr>
                     ) : recent?.decisions?.length === 0 ? (
                       <tr>
-                        <td colSpan={6} className="p-8 text-center text-slate-500">
+                        <td colSpan={6} className="p-8 text-center text-slate-400">
                           No transaction records evaluated.
                         </td>
                       </tr>
@@ -493,30 +683,30 @@ export default function SOCDashboard() {
                               handleSearchSession(dec.session_id);
                             }
                           }}
-                          className="hover:bg-slate-800/40 cursor-pointer transition-colors"
+                          className="hover:bg-white/5 cursor-pointer transition-colors"
                         >
-                          <td className="p-4 font-bold text-slate-200">{dec.user_id}</td>
+                          <td className="p-4 font-bold text-white">{dec.user_id}</td>
                           <td className="p-4 font-mono text-slate-400">{dec.session_id}</td>
-                          <td className="p-4 font-mono font-bold text-white">
-                            <span className={`px-2 py-0.5 rounded ${dec.risk_score > 70 ? 'text-rose-400 bg-rose-500/10' : dec.risk_score > 30 ? 'text-amber-400 bg-amber-500/10' : 'text-emerald-400 bg-emerald-500/10'}`}>
+                          <td className="p-4 font-mono font-bold">
+                            <span className={`px-2.5 py-0.5 rounded-full ${dec.risk_score > 70 ? 'text-[#FF5C6C] bg-[#FF5C6C]/15' : dec.risk_score > 30 ? 'text-[#F5A623] bg-[#F5A623]/15' : 'text-[#00C896] bg-[#00C896]/15'}`}>
                               {dec.risk_score}
                             </span>
                           </td>
-                          <td className="p-4 font-mono text-slate-400">{dec.confidence_score}%</td>
+                          <td className="p-4 font-mono text-slate-450">{dec.confidence_score}%</td>
                           <td className="p-4">
                             <span
-                              className={`px-2.5 py-0.5 rounded text-[10px] font-bold border uppercase ${
+                              className={`px-2.5 py-0.5 rounded-full text-[10px] font-bold border uppercase ${
                                 dec.action === 'allow'
-                                  ? 'bg-emerald-500/10 text-emerald-400 border-emerald-500/20'
+                                  ? 'bg-[#00C896]/15 text-[#00C896] border-[#00C896]/30'
                                   : dec.action === 'block'
-                                  ? 'bg-rose-500/10 text-rose-400 border-rose-500/20'
-                                  : 'bg-amber-500/10 text-amber-400 border-amber-500/20'
+                                  ? 'bg-[#FF5C6C]/15 text-[#FF5C6C] border-[#FF5C6C]/30'
+                                  : 'bg-[#F5A623]/15 text-[#F5A623] border-[#F5A623]/30'
                               }`}
                             >
                               {dec.action}
                             </span>
                           </td>
-                          <td className="p-4 text-slate-500">{new Date(dec.created_at).toLocaleString()}</td>
+                          <td className="p-4 text-slate-450 font-mono">{new Date(dec.created_at).toLocaleString()}</td>
                         </tr>
                       ))
                     )}
@@ -530,8 +720,8 @@ export default function SOCDashboard() {
         {/* TAB 2: RISK ANALYSIS EXPLORER */}
         {activeTab === 'risk' && (
           <div className="space-y-6">
-            <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl shadow-lg space-y-4">
-              <h2 className="text-lg font-bold text-white">Advanced Risk Analyzer</h2>
+            <div className="glass-panel p-6 shadow-xl space-y-4">
+              <h2 className="text-xs font-bold text-white uppercase tracking-wider font-sans">Advanced Risk Analyzer</h2>
               
               <div className="flex gap-3 max-w-xl relative" ref={sessionRef}>
                 <input
@@ -543,17 +733,17 @@ export default function SOCDashboard() {
                     setShowSessionDropdown(true);
                   }}
                   onFocus={() => setShowSessionDropdown(true)}
-                  className="bg-slate-950 border border-slate-800 rounded-lg px-4 py-2.5 text-sm text-slate-200 placeholder-slate-600 focus:outline-none focus:border-indigo-500 flex-1"
+                  className="glass-input px-4 py-2.5 text-sm w-full font-mono focus:outline-none"
                 />
                 
                 {/* Autocomplete dropdown */}
                 {showSessionDropdown && sessionSuggestions.length > 0 && (
-                  <div className="absolute top-12 left-0 right-0 bg-slate-900 border border-slate-800 rounded-lg shadow-xl z-55 overflow-hidden">
+                  <div className="absolute top-13 left-0 right-0 bg-[#181A1F]/90 border border-white/5 rounded-xl shadow-2xl z-50 overflow-hidden backdrop-blur-md">
                     {sessionSuggestions.map((sig) => (
                       <div
                         key={sig}
                         onClick={() => handleSearchSession(sig)}
-                        className="px-4 py-2 text-xs hover:bg-slate-800 cursor-pointer text-slate-350 font-mono"
+                        className="px-4 py-2.5 text-xs hover:bg-white/10 cursor-pointer text-slate-350 font-mono border-b border-white/5"
                       >
                         {sig}
                       </div>
@@ -564,38 +754,38 @@ export default function SOCDashboard() {
                 <button
                   onClick={() => handleSearchSession()}
                   disabled={loadingDetail}
-                  className="px-6 py-2.5 bg-indigo-650 hover:bg-indigo-655 disabled:bg-slate-850 rounded-lg text-white font-medium transition-colors"
+                  className="glass-btn-primary px-6 py-2.5 text-white font-bold text-xs uppercase tracking-wider shrink-0"
                 >
                   {loadingDetail ? 'Inspecting...' : 'Investigate'}
                 </button>
               </div>
-              {detailError && <p className="text-xs text-rose-400 font-medium">{detailError}</p>}
+              {detailError && <p className="text-xs text-[#FF5C6C] font-semibold">{detailError}</p>}
             </div>
 
             {sessionDetail && sessionDetail.decision && (
               <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 animate-fadeIn">
                 <div className="lg:col-span-2 space-y-6">
                   {/* Detailed summary */}
-                  <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl shadow-lg space-y-6">
+                  <div className="glass-panel p-6 shadow-xl space-y-6">
                     
                     {/* User profile details */}
                     {sessionDetail.user && (
-                      <div className="p-4 bg-indigo-950/20 border border-indigo-900/30 rounded-lg space-y-3">
-                        <h4 className="text-xs font-bold font-mono text-indigo-400 uppercase tracking-wider flex items-center gap-1.5">
+                      <div className="p-5 bg-white/5 border border-white/5 rounded-2xl space-y-3">
+                        <h4 className="text-xs font-bold font-sans text-[#3DD6D0] uppercase tracking-wider flex items-center gap-1.5">
                           <User className="w-3.5 h-3.5" /> Customer Account File
                         </h4>
-                        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+                        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs text-slate-300">
                           <div>
-                            <span className="text-slate-400">Name:</span>
-                            <p className="font-bold text-slate-200 mt-0.5">{sessionDetail.user.full_name}</p>
+                            <span className="text-slate-450 block">Name:</span>
+                            <p className="font-bold text-white mt-0.5">{sessionDetail.user.full_name}</p>
                           </div>
                           <div>
-                            <span className="text-slate-400">Account Type:</span>
-                            <p className="font-bold text-slate-200 mt-0.5">{sessionDetail.user.account_type}</p>
+                            <span className="text-slate-450 block">Account Type:</span>
+                            <p className="font-semibold text-white mt-0.5">{sessionDetail.user.account_type}</p>
                           </div>
                           <div>
-                            <span className="text-slate-400">Ledger Balance:</span>
-                            <p className="font-mono font-bold text-emerald-400 mt-0.5">
+                            <span className="text-slate-450 block">Ledger Balance:</span>
+                            <p className="font-mono font-bold text-[#00C896] mt-0.5">
                               ${sessionDetail.user.account_balance?.toLocaleString()}
                             </p>
                           </div>
@@ -603,35 +793,35 @@ export default function SOCDashboard() {
                       </div>
                     )}
 
-                    <div className="flex items-center justify-between border-b border-slate-800 pb-4">
+                    <div className="flex items-center justify-between border-b border-white/5 pb-4">
                       <div>
-                        <span className="text-[10px] text-slate-400 uppercase font-mono">User ID</span>
-                        <p className="text-lg font-extrabold text-white">{sessionDetail.decision.user_id}</p>
+                        <span className="text-[10px] text-slate-450 uppercase tracking-widest font-bold">User ID</span>
+                        <p className="text-md font-bold text-white font-mono">{sessionDetail.decision.user_id}</p>
                       </div>
                       <div>
-                        <span className="text-[10px] text-slate-400 uppercase font-mono">Session ID</span>
-                        <p className="text-sm font-mono text-indigo-400">{sessionDetail.decision.session_id}</p>
+                        <span className="text-[10px] text-slate-455 uppercase tracking-widest font-bold">Session ID</span>
+                        <p className="text-xs font-mono text-[#00C896]">{sessionDetail.decision.session_id}</p>
                       </div>
                     </div>
 
                     <div className="grid grid-cols-3 gap-4">
-                      <div className="p-4 bg-slate-950 rounded-lg border border-slate-800 text-center">
-                        <div className="text-xs text-slate-400 font-mono">Risk Level</div>
-                        <div className="text-3xl font-extrabold mt-1 text-white">{sessionDetail.decision.risk_score}</div>
+                      <div className="p-4 bg-white/5 rounded-2xl border border-white/5 text-center">
+                        <div className="text-[10px] text-slate-400 uppercase font-bold tracking-wider">Risk Level</div>
+                        <div className="text-3xl font-extrabold mt-1 text-white font-mono">{sessionDetail.decision.risk_score}</div>
                       </div>
-                      <div className="p-4 bg-slate-950 rounded-lg border border-slate-800 text-center">
-                        <div className="text-xs text-slate-400 font-mono">Confidence</div>
-                        <div className="text-3xl font-extrabold mt-1 text-indigo-400">{sessionDetail.decision.confidence_score}%</div>
+                      <div className="p-4 bg-white/5 rounded-2xl border border-white/5 text-center">
+                        <div className="text-[10px] text-slate-400 uppercase font-bold tracking-wider">Confidence</div>
+                        <div className="text-3xl font-extrabold mt-1 text-[#00C896] font-mono">{sessionDetail.decision.confidence_score}%</div>
                       </div>
-                      <div className="p-4 bg-slate-950 rounded-lg border border-slate-800 text-center flex flex-col items-center justify-center">
-                        <div className="text-xs text-slate-400 mb-1 font-mono">Determination</div>
+                      <div className="p-4 bg-white/5 rounded-2xl border border-white/5 text-center flex flex-col items-center justify-center">
+                        <div className="text-[10px] text-slate-400 mb-1 uppercase font-bold tracking-wider">Verdict</div>
                         <span
                           className={`px-3 py-0.5 text-xs font-bold rounded-full border uppercase ${
                             sessionDetail.decision.action === 'allow'
-                              ? 'bg-emerald-500/10 text-emerald-400 border-emerald-500/20'
+                              ? 'bg-[#00C896]/15 text-[#00C896] border-[#00C896]/30'
                               : sessionDetail.decision.action === 'block'
-                              ? 'bg-rose-500/10 text-rose-400 border-rose-500/20'
-                              : 'bg-amber-500/10 text-amber-400 border-amber-500/20'
+                              ? 'bg-[#FF5C6C]/15 text-[#FF5C6C] border-[#FF5C6C]/30'
+                              : 'bg-[#F5A623]/15 text-[#F5A623] border-[#F5A623]/30'
                           }`}
                         >
                           {sessionDetail.decision.action}
@@ -641,70 +831,70 @@ export default function SOCDashboard() {
 
                     {/* AI reasoning and customer notification */}
                     <div className="space-y-4">
-                      <div className="space-y-1">
-                        <h3 className="text-xs font-bold text-white uppercase font-mono">AI Reasoning Summary</h3>
-                        <div className="p-4 bg-slate-950 border border-slate-800 rounded-lg text-slate-350 leading-relaxed text-sm">
+                      <div className="space-y-1.5">
+                        <h3 className="text-xs font-bold text-white uppercase tracking-wider font-sans">AI Reasoning Summary</h3>
+                        <div className="p-4 bg-white/5 border border-white/5 rounded-2xl text-slate-300 leading-relaxed text-xs">
                           {sessionDetail.decision.reasoning}
                         </div>
                       </div>
 
-                      <div className="space-y-1">
-                        <h3 className="text-xs font-bold text-white uppercase font-mono">Alert Notification Text</h3>
-                        <div className="p-4 bg-slate-950 border border-slate-800 rounded-lg text-indigo-300 leading-relaxed text-sm font-mono italic">
+                      <div className="space-y-1.5">
+                        <h3 className="text-xs font-bold text-white uppercase tracking-wider font-sans">Alert Notification Text</h3>
+                        <div className="p-4 bg-white/5 border border-white/5 rounded-2xl text-[#3DD6D0] leading-relaxed text-xs font-mono italic">
                           "{sessionDetail.decision.customer_facing_message}"
                         </div>
                       </div>
                     </div>
 
-                    {/* Manual Override Actions */}
-                    <div className="border-t border-slate-800 pt-4 space-y-3">
-                      <h3 className="text-xs font-bold text-white uppercase font-mono">Override Action Controls</h3>
+                    {/* Override Action Controls */}
+                    <div className="border-t border-white/5 pt-4 space-y-3">
+                      <h3 className="text-xs font-bold text-white uppercase tracking-wider font-sans">Override Action Controls</h3>
                       <div className="flex gap-4">
                         <button
                           onClick={() => handleFeedback(true)}
                           disabled={submittingFeedback}
-                          className="flex-1 py-3 bg-emerald-600/10 border border-emerald-500/30 hover:bg-emerald-600/20 text-emerald-400 font-bold rounded-lg transition-colors flex items-center justify-center gap-2"
+                          className="flex-1 py-3 bg-[#00C896]/10 border border-[#10B981]/20 hover:bg-[#00C896]/20 text-[#00C896] font-bold text-xs uppercase tracking-wider rounded-2xl transition-colors flex items-center justify-center gap-2"
                         >
-                          <CheckCircle className="w-4 h-4" /> Confirm Legitimate (Decay Risk Weight)
+                          <CheckCircle className="w-4 h-4" /> Confirm Legitimate
                         </button>
                         <button
                           onClick={() => handleFeedback(false)}
                           disabled={submittingFeedback}
-                          className="flex-1 py-3 bg-rose-600/10 border border-rose-500/30 hover:bg-rose-600/20 text-rose-400 font-bold rounded-lg transition-colors flex items-center justify-center gap-2"
+                          className="flex-1 py-3 bg-[#FF5C6C]/10 border border-[#EF4444]/20 hover:bg-[#FF5C6C]/20 text-[#FF5C6C] font-bold text-xs uppercase tracking-wider rounded-2xl transition-colors flex items-center justify-center gap-2"
                         >
-                          <XCircle className="w-4 h-4" /> Flag Fraud Threat (Increase Risk Weight)
+                          <XCircle className="w-4 h-4" /> Flag Fraud Threat
                         </button>
                       </div>
                       {feedbackStatus && (
-                        <p className="text-xs text-center font-bold text-indigo-400">{feedbackStatus}</p>
+                        <p className="text-xs text-center font-bold text-[#00C896] font-mono">{feedbackStatus}</p>
                       )}
                     </div>
                   </div>
                 </div>
 
-                {/* Telemetry and baseline verification details */}
+                {/* Telemetry and baseline details */}
                 <div className="space-y-6">
                   {sessionDetail.telemetry && (
-                    <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl shadow-lg space-y-4">
-                      <h3 className="text-sm font-bold text-white uppercase font-mono border-b border-slate-850 pb-2 flex items-center gap-1.5">
-                        <Smartphone className="w-4 h-4 text-indigo-400" /> Device Telemetry
+                    <div className="glass-panel p-6 shadow-xl space-y-4">
+                      <h3 className="text-xs font-bold text-white uppercase tracking-wider font-sans border-b border-white/5 pb-2 flex items-center gap-1.5">
+                        <Smartphone className="w-4 h-4 text-[#00C896]" /> Device Telemetry
                       </h3>
-                      <div className="space-y-3 text-xs">
+                      <div className="space-y-3 text-xs text-slate-300">
                         <div className="flex justify-between">
                           <span className="text-slate-400">Device ID:</span>
-                          <span className="font-mono text-slate-200">{sessionDetail.telemetry.device_id}</span>
+                          <span className="font-mono text-white">{sessionDetail.telemetry.device_id}</span>
                         </div>
                         <div className="flex justify-between">
                           <span className="text-slate-400">IP Location:</span>
-                          <span className="text-slate-200">{sessionDetail.telemetry.location}</span>
+                          <span className="text-white">{sessionDetail.telemetry.location}</span>
                         </div>
                         <div className="flex justify-between">
                           <span className="text-slate-400">IP Address:</span>
-                          <span className="font-mono text-slate-200">{sessionDetail.telemetry.ip_address}</span>
+                          <span className="font-mono text-white">{sessionDetail.telemetry.ip_address}</span>
                         </div>
                         <div className="flex justify-between">
                           <span className="text-slate-400">Device Anomaly:</span>
-                          <span className={`font-bold ${sessionDetail.telemetry.is_new_device ? 'text-rose-400' : 'text-emerald-400'}`}>
+                          <span className={`font-bold ${sessionDetail.telemetry.is_new_device ? 'text-[#FF5C6C]' : 'text-[#00C896]'}`}>
                             {sessionDetail.telemetry.is_new_device ? 'YES' : 'NO'}
                           </span>
                         </div>
@@ -713,22 +903,22 @@ export default function SOCDashboard() {
                   )}
 
                   {sessionDetail.transaction && (
-                    <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl shadow-lg space-y-4">
-                      <h3 className="text-sm font-bold text-white uppercase font-mono border-b border-slate-850 pb-2 flex items-center gap-1.5">
-                        <TrendingUp className="w-4 h-4 text-indigo-400" /> Transaction details
+                    <div className="glass-panel p-6 shadow-xl space-y-4">
+                      <h3 className="text-xs font-bold text-white uppercase tracking-wider font-sans border-b border-white/5 pb-2 flex items-center gap-1.5">
+                        <TrendingUp className="w-4 h-4 text-[#00C896]" /> Transaction Details
                       </h3>
-                      <div className="space-y-3 text-xs">
+                      <div className="space-y-3 text-xs text-slate-300">
                         <div className="flex justify-between">
-                          <span className="text-slate-400">Amount requested:</span>
+                          <span className="text-slate-400">Amount Requested:</span>
                           <span className="font-mono font-bold text-white">${sessionDetail.transaction.amount}</span>
                         </div>
                         <div className="flex justify-between">
-                          <span className="text-slate-400">Beneficiary:</span>
-                          <span className="font-mono text-slate-200">{sessionDetail.transaction.beneficiary_id}</span>
+                          <span className="text-slate-400">Beneficiary ID:</span>
+                          <span className="font-mono text-white">{sessionDetail.transaction.beneficiary_id}</span>
                         </div>
                         <div className="flex justify-between">
-                          <span className="text-slate-400">Beneficiary Verification:</span>
-                          <span className={`font-bold ${sessionDetail.transaction.is_new_beneficiary ? 'text-rose-450' : 'text-emerald-400'}`}>
+                          <span className="text-slate-400">Status Verification:</span>
+                          <span className={`font-bold ${sessionDetail.transaction.is_new_beneficiary ? 'text-[#FF5C6C]' : 'text-[#00C896]'}`}>
                             {sessionDetail.transaction.is_new_beneficiary ? 'New Beneficiary' : 'Authorized'}
                           </span>
                         </div>
@@ -744,10 +934,10 @@ export default function SOCDashboard() {
         {/* TAB 3: MONEY MULE TRACE */}
         {activeTab === 'investigate' && (
           <div className="space-y-6">
-            <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl shadow-lg">
-              <h2 className="text-lg font-bold text-white mb-2">Money Flow Tracer</h2>
-              <p className="text-xs text-slate-400 mb-4 leading-relaxed">
-                Trace complex transational network nodes. Highlight suspect chains, shell companies, and offshore hops.
+            <div className="glass-panel p-6 shadow-xl">
+              <h2 className="text-xs font-bold text-white mb-2 uppercase tracking-wider font-sans">Money Flow Tracer</h2>
+              <p className="text-xs text-slate-400 mb-4 leading-relaxed font-sans">
+                Trace complex transactional networks. Highlight suspect chains, shell companies, and offshore hops.
               </p>
               
               <div className="flex gap-3 max-w-xl relative" ref={muleRef}>
@@ -760,17 +950,17 @@ export default function SOCDashboard() {
                     setShowMuleDropdown(true);
                   }}
                   onFocus={() => setShowMuleDropdown(true)}
-                  className="bg-slate-950 border border-slate-800 rounded-lg px-4 py-2.5 text-sm text-slate-200 placeholder-slate-650 focus:outline-none focus:border-indigo-500 flex-1 font-mono"
+                  className="glass-input px-4 py-2.5 text-sm w-full font-mono focus:outline-none"
                 />
 
                 {/* Autocomplete suggestions */}
                 {showMuleDropdown && muleSuggestions.length > 0 && (
-                  <div className="absolute top-12 left-0 right-0 bg-slate-905 border border-slate-800 rounded-lg shadow-xl z-55 overflow-hidden max-h-60 overflow-y-auto">
+                  <div className="absolute top-13 left-0 right-0 bg-[#181A1F]/90 border border-white/5 rounded-xl shadow-2xl z-55 overflow-hidden max-h-60 overflow-y-auto backdrop-blur-md">
                     {muleSuggestions.map((m) => (
                       <div
                         key={m.user_id}
                         onClick={() => handleMuleTrace(m.user_id)}
-                        className="px-4 py-2 text-xs hover:bg-slate-800 cursor-pointer text-slate-200 flex justify-between"
+                        className="px-4 py-2.5 text-xs hover:bg-white/10 cursor-pointer text-slate-300 flex justify-between border-b border-white/5"
                       >
                         <span className="font-bold font-mono">{m.user_id}</span>
                         <span className="text-slate-400">{m.full_name}</span>
@@ -782,60 +972,83 @@ export default function SOCDashboard() {
                 <button
                   onClick={() => handleMuleTrace()}
                   disabled={loadingMule}
-                  className="px-6 py-2.5 bg-emerald-600 hover:bg-emerald-550 disabled:bg-slate-850 rounded-lg text-white font-medium transition-colors"
+                  className="glass-btn-primary px-6 py-2.5 text-white font-bold text-xs uppercase tracking-wider shrink-0"
                 >
                   {loadingMule ? 'Mapping...' : 'Trace'}
                 </button>
               </div>
-              {muleError && <p className="text-xs text-rose-400 font-medium mt-2">{muleError}</p>}
+              {muleError && <p className="text-xs text-[#FF5C6C] font-semibold mt-2">{muleError}</p>}
             </div>
 
             {muleGraph && (
               <div className="grid grid-cols-1 lg:grid-cols-4 gap-6 animate-fadeIn">
                 {/* Visual Graph View */}
-                <div className="lg:col-span-3 bg-slate-900 border border-slate-800 rounded-xl overflow-hidden shadow-xl p-4 h-[550px] relative">
+                <div className="lg:col-span-3 glass-panel overflow-hidden shadow-xl p-4 h-[550px] relative">
                   <ReactFlow
-                    nodes={muleGraph.nodes}
-                    edges={muleGraph.edges}
+                    key={muleInput}
+                    nodes={muleGraph.nodes.map((node: any) => {
+                      const isHighlighted = node.data?.risk_score > 50 || node.data?.is_mule;
+                      return {
+                        ...node,
+                        style: {
+                          ...node.style,
+                          background: isHighlighted ? '#00C896' : 'rgba(38, 43, 54, 0.9)',
+                          border: isHighlighted ? '1px solid #00C896' : '1px solid rgba(255, 255, 255, 0.08)',
+                          color: isHighlighted ? '#181A1F' : '#F7F9FC',
+                          fontWeight: 'bold',
+                        }
+                      };
+                    })}
+                    edges={muleGraph.edges.map((edge: any) => {
+                      const isBlocked = edge.data?.risk > 70;
+                      return {
+                        ...edge,
+                        style: {
+                          ...edge.style,
+                          stroke: isBlocked ? '#FF5C6C' : '#8C96A8',
+                          strokeWidth: isBlocked ? 3 : 1.5,
+                        }
+                      };
+                    })}
                     onNodeClick={(evt, node) => setSelectedNode(node.data)}
                     onEdgeMouseEnter={(evt, edge) => setHoveredEdge(edge.data)}
                     onEdgeMouseLeave={() => setHoveredEdge(null)}
                     fitView
                   >
-                    <Background color="#334155" gap={16} />
+                    <Background color="#3A404B" gap={16} />
                     <Controls />
                   </ReactFlow>
 
                   {/* Suspicious warning status overlay */}
                   {muleGraph.muleDetected && (
-                    <div className="absolute top-4 right-4 bg-rose-500/10 border border-rose-500/20 text-rose-400 text-[10px] px-3 py-1.5 rounded font-mono font-bold uppercase animate-pulse">
+                    <div className="absolute top-4 right-4 bg-[#FF5C6C]/15 border border-[#EF4444]/30 text-[#FF5C6C] text-[10px] px-3 py-1.5 rounded-full font-mono font-bold uppercase">
                       Flagged Fraud Route
                     </div>
                   )}
 
                   {/* Graph layout indication badge */}
                   {muleGraph.layout && (
-                    <div className="absolute top-4 left-4 bg-slate-950/80 border border-slate-850 text-indigo-400 text-[10px] px-2.5 py-1 rounded font-mono">
+                    <div className="absolute top-4 left-4 bg-white/5 border border-white/5 text-white text-[10px] px-2.5 py-1 rounded-full font-mono">
                       Layout: {muleGraph.layout.toUpperCase()}
                     </div>
                   )}
 
                   {/* Hover edge tooltip */}
                   {hoveredEdge && (
-                    <div className="absolute bottom-4 left-4 bg-slate-950 border border-slate-855 p-3 rounded-lg shadow-xl text-xs max-w-xs space-y-1 z-50">
-                      <p className="font-bold text-white border-b border-slate-800 pb-1 mb-1">Transaction Details</p>
-                      <div className="grid grid-cols-2 gap-x-3 gap-y-0.5">
-                        <span className="text-slate-400">Amount:</span>
-                        <span className="font-mono text-rose-400">${hoveredEdge.amount?.toLocaleString()}</span>
-                        <span className="text-slate-400">Transfer ID:</span>
-                        <span className="font-mono text-slate-300">{hoveredEdge.transfer_id}</span>
-                        <span className="text-slate-400">Bank:</span>
-                        <span className="text-slate-350">{hoveredEdge.bank}</span>
-                        <span className="text-slate-400">Location:</span>
-                        <span className="text-slate-350">{hoveredEdge.country}</span>
-                        <span className="text-slate-400">Type:</span>
-                        <span className="text-slate-350">{hoveredEdge.type}</span>
-                        <span className="text-slate-400">Time:</span>
+                    <div className="absolute bottom-4 left-4 bg-[#181A1F]/90 border border-white/5 p-3 rounded-2xl shadow-2xl text-xs max-w-xs space-y-1 z-50 backdrop-blur-md">
+                      <p className="font-bold text-white border-b border-white/5 pb-1 mb-1 font-sans">Transaction Details</p>
+                      <div className="grid grid-cols-2 gap-x-3 gap-y-0.5 text-slate-300 font-mono">
+                        <span className="text-slate-450">Amount:</span>
+                        <span className="text-[#FF5C6C] font-bold">${hoveredEdge.amount?.toLocaleString()}</span>
+                        <span className="text-slate-450">Transfer ID:</span>
+                        <span className="text-white">{hoveredEdge.transfer_id}</span>
+                        <span className="text-slate-450">Bank:</span>
+                        <span className="text-white font-sans">{hoveredEdge.bank}</span>
+                        <span className="text-slate-450">Location:</span>
+                        <span className="text-white font-sans">{hoveredEdge.country}</span>
+                        <span className="text-slate-455">Type:</span>
+                        <span className="text-white font-sans">{hoveredEdge.type}</span>
+                        <span className="text-slate-455">Time:</span>
                         <span className="text-slate-400">{hoveredEdge.time}</span>
                       </div>
                     </div>
@@ -844,96 +1057,96 @@ export default function SOCDashboard() {
 
                 {/* Graph stats and Node detail sidebar */}
                 <div className="space-y-6">
-                  {/* Selected Node Drawer */}
+                  {/* Selected Node Details */}
                   {selectedNode ? (
-                    <div className="bg-slate-900 border border-slate-800 p-5 rounded-xl shadow-lg space-y-4">
-                      <div className="flex justify-between items-center border-b border-slate-800 pb-2">
-                        <h3 className="text-xs font-bold text-indigo-400 font-mono uppercase tracking-wider">Node Details</h3>
-                        <button onClick={() => setSelectedNode(null)} className="text-slate-500 hover:text-slate-300 text-xs">Close</button>
+                    <div className="glass-panel p-5 shadow-xl space-y-4">
+                      <div className="flex justify-between items-center border-b border-white/5 pb-2">
+                        <h3 className="text-xs font-bold text-[#3DD6D0] font-mono uppercase tracking-wider">Node Details</h3>
+                        <button onClick={() => setSelectedNode(null)} className="text-slate-450 hover:text-white text-xs">Close</button>
                       </div>
-                      <div className="space-y-2.5 text-xs">
+                      <div className="space-y-2.5 text-xs text-slate-350">
                         <div>
                           <span className="text-slate-400 block">Account Holder / Entity:</span>
                           <span className="text-white font-bold">{selectedNode.account_holder}</span>
                         </div>
                         <div>
                           <span className="text-slate-400 block">Account ID:</span>
-                          <span className="text-slate-200 font-mono">{selectedNode.account_id}</span>
+                          <span className="text-white font-mono">{selectedNode.account_id}</span>
                         </div>
                         <div className="grid grid-cols-2 gap-2">
                           <div>
                             <span className="text-slate-400 block">Country:</span>
-                            <span className="text-slate-200">{selectedNode.country}</span>
+                            <span className="text-white">{selectedNode.country}</span>
                           </div>
                           <div>
                             <span className="text-slate-400 block">Bank:</span>
-                            <span className="text-slate-200">{selectedNode.bank}</span>
+                            <span className="text-white">{selectedNode.bank}</span>
                           </div>
                         </div>
                         <div className="grid grid-cols-2 gap-2">
                           <div>
                             <span className="text-slate-400 block">Risk Score:</span>
-                            <span className={`font-bold ${selectedNode.risk_score > 70 ? 'text-rose-400' : 'text-emerald-400'}`}>{selectedNode.risk_score}</span>
+                            <span className={`font-bold ${selectedNode.risk_score > 70 ? 'text-[#FF5C6C]' : 'text-[#00C896]'}`}>{selectedNode.risk_score}</span>
                           </div>
                           <div>
                             <span className="text-slate-400 block">Relationship:</span>
-                            <span className="text-slate-350">{selectedNode.relationship}</span>
+                            <span className="text-white">{selectedNode.relationship}</span>
                           </div>
                         </div>
-                        <div className="grid grid-cols-2 gap-2 border-t border-slate-805 pt-2">
+                        <div className="grid grid-cols-2 gap-2 border-t border-white/5 pt-2 font-mono">
                           <div>
                             <span className="text-slate-400 block">Incoming:</span>
-                            <span className="text-emerald-400 font-mono">${selectedNode.incoming_amount?.toLocaleString()}</span>
+                            <span className="text-[#00C896] font-bold">${selectedNode.incoming_amount?.toLocaleString()}</span>
                           </div>
                           <div>
                             <span className="text-slate-400 block">Outgoing:</span>
-                            <span className="text-rose-450 font-mono">${selectedNode.outgoing_amount?.toLocaleString()}</span>
+                            <span className="text-[#FF5C6C] font-bold">${selectedNode.outgoing_amount?.toLocaleString()}</span>
                           </div>
                         </div>
                         <div className="flex flex-wrap gap-1.5 pt-2">
-                          {selectedNode.is_mule && <span className="bg-rose-500/10 text-rose-450 border border-rose-500/25 px-1.5 py-0.5 rounded text-[9px] font-bold">MULE ACCOUNT</span>}
-                          {selectedNode.is_shell && <span className="bg-purple-500/10 text-purple-400 border border-purple-500/25 px-1.5 py-0.5 rounded text-[9px] font-bold">SHELL COMPANY</span>}
-                          {selectedNode.is_offshore && <span className="bg-amber-500/10 text-amber-400 border border-amber-500/25 px-1.5 py-0.5 rounded text-[9px] font-bold">OFFSHORE ENTITY</span>}
+                          {selectedNode.is_mule && <span className="bg-[#FF5C6C]/15 text-[#FF5C6C] border border-[#EF4444]/30 px-2 py-0.5 rounded-full text-[9px] font-bold">MULE ACCOUNT</span>}
+                          {selectedNode.is_shell && <span className="bg-[#7C3AED]/15 text-[#7C3AED] border border-[#7C3AED]/30 px-2 py-0.5 rounded-full text-[9px] font-bold">SHELL COMPANY</span>}
+                          {selectedNode.is_offshore && <span className="bg-[#F59E0B]/15 text-[#F5A623] border border-[#F59E0B]/30 px-2 py-0.5 rounded-full text-[9px] font-bold">OFFSHORE</span>}
                         </div>
                       </div>
                     </div>
                   ) : (
                     /* Graph Stats Summary Card */
                     graphStats && (
-                      <div className="bg-slate-900 border border-slate-800 p-5 rounded-xl shadow-lg space-y-4">
-                        <h3 className="text-xs font-bold text-white font-mono uppercase tracking-wider border-b border-slate-800 pb-2">Network Statistics</h3>
-                        <div className="space-y-2 text-xs">
+                      <div className="glass-panel p-5 shadow-xl space-y-4">
+                        <h3 className="text-xs font-bold text-white font-mono uppercase tracking-wider border-b border-white/5 pb-2">Network Statistics</h3>
+                        <div className="space-y-2.5 text-xs text-slate-300">
                           <div className="flex justify-between">
-                            <span className="text-slate-400">Total Hops:</span>
-                            <span className="font-bold text-slate-200">{graphStats.connectedCount}</span>
+                            <span className="text-slate-400 font-sans">Total Hops:</span>
+                            <span className="font-bold text-white">{graphStats.connectedCount}</span>
                           </div>
                           <div className="flex justify-between">
-                            <span className="text-slate-400">Suspicious Nodes:</span>
-                            <span className="font-bold text-amber-400">{graphStats.suspiciousCount}</span>
+                            <span className="text-slate-400 font-sans">Suspicious Nodes:</span>
+                            <span className="font-bold text-[#F5A623]">{graphStats.suspiciousCount}</span>
                           </div>
                           <div className="flex justify-between">
-                            <span className="text-slate-400">Flagged Mules:</span>
-                            <span className="font-bold text-rose-400">{graphStats.muleCount}</span>
+                            <span className="text-slate-400 font-sans">Flagged Mules:</span>
+                            <span className="font-bold text-[#FF5C6C]">{graphStats.muleCount}</span>
                           </div>
                           <div className="flex justify-between">
-                            <span className="text-slate-400">Shell Corporate:</span>
-                            <span className="font-bold text-purple-450">{graphStats.shellCount}</span>
+                            <span className="text-slate-400 font-sans">Shell Entities:</span>
+                            <span className="font-bold text-[#7C3AED]">{graphStats.shellCount}</span>
                           </div>
                           <div className="flex justify-between">
-                            <span className="text-slate-400">Offshore Hops:</span>
-                            <span className="font-bold text-slate-200">{graphStats.offshoreCount}</span>
+                            <span className="text-slate-400 font-sans">Offshore Hops:</span>
+                            <span className="font-bold text-white">{graphStats.offshoreCount}</span>
                           </div>
-                          <div className="flex justify-between border-t border-slate-850 pt-2">
-                            <span className="text-slate-400">Largest Wire:</span>
-                            <span className="font-mono font-bold text-white">${graphStats.largestTransfer.toLocaleString()}</span>
+                          <div className="flex justify-between border-t border-white/5 pt-2 font-mono">
+                            <span className="text-slate-400 font-sans">Largest Wire:</span>
+                            <span className="font-bold text-white">${graphStats.largestTransfer.toLocaleString()}</span>
                           </div>
-                          <div className="flex justify-between">
-                            <span className="text-slate-400">Avg Wire:</span>
-                            <span className="font-mono text-slate-300">${graphStats.avgTransfer.toLocaleString()}</span>
+                          <div className="flex justify-between font-mono">
+                            <span className="text-slate-400 font-sans">Avg Wire:</span>
+                            <span className="text-white">${graphStats.avgTransfer.toLocaleString()}</span>
                           </div>
-                          <div className="flex justify-between">
-                            <span className="text-slate-400">Total Flow:</span>
-                            <span className="font-mono text-indigo-400">${graphStats.totalFlow.toLocaleString()}</span>
+                          <div className="flex justify-between font-mono">
+                            <span className="text-slate-400 font-sans">Total Flow:</span>
+                            <span className="font-bold text-[#00C896]">${graphStats.totalFlow.toLocaleString()}</span>
                           </div>
                         </div>
                       </div>
@@ -948,24 +1161,24 @@ export default function SOCDashboard() {
         {/* TAB 4: AUDIT COMPLIANCE LOGS */}
         {activeTab === 'audit' && (
           <div className="space-y-6">
-            <div className="bg-slate-900 border border-slate-800 p-5 rounded-xl shadow-lg flex flex-wrap gap-4 items-end animate-fadeIn">
+            <div className="glass-panel p-5 shadow-xl flex flex-wrap gap-4 items-end animate-fadeIn">
               <div className="space-y-1.5 flex-1 min-w-[200px]">
-                <label className="text-xs font-bold text-slate-400 font-mono uppercase">User ID filter</label>
+                <label className="text-[10px] font-bold text-slate-400 font-mono uppercase tracking-wider">User ID filter</label>
                 <input
                   type="text"
                   placeholder="Enter User ID..."
                   value={auditUserId}
                   onChange={(e) => setAuditUserId(e.target.value)}
-                  className="bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-sm text-slate-200 placeholder-slate-600 focus:outline-none focus:border-indigo-500 w-full"
+                  className="glass-input px-3 py-2 text-sm w-full font-mono focus:outline-none"
                 />
               </div>
 
               <div className="space-y-1.5 min-w-[150px]">
-                <label className="text-xs font-bold text-slate-400 font-mono uppercase">Action Type</label>
+                <label className="text-[10px] font-bold text-slate-400 font-mono uppercase tracking-wider">Action Type</label>
                 <select
                   value={auditAction}
                   onChange={(e: any) => setAuditAction(e.target.value)}
-                  className="bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-sm text-slate-200 focus:outline-none focus:border-indigo-500 w-full"
+                  className="glass-input px-3 py-2 text-sm w-full font-sans focus:outline-none"
                 >
                   <option value="">All Actions</option>
                   <option value="allow">Allow</option>
@@ -976,35 +1189,45 @@ export default function SOCDashboard() {
 
               <div className="flex gap-2">
                 <button
-                  onClick={handleExportCSV}
-                  className="px-5 py-2 bg-slate-800 hover:bg-slate-700 rounded-lg text-white text-sm font-semibold flex items-center gap-1.5"
+                  onClick={() => {
+                    if (auditUserId) {
+                      const matchingSession = audit?.data?.find((d: any) => d.user_id === auditUserId)?.session_id;
+                      if (matchingSession) handleGenerateReport(matchingSession);
+                    } else if (audit?.data?.[0]?.session_id) {
+                      handleGenerateReport(audit.data[0].session_id);
+                    } else {
+                      alert('Select a session log entry to compile details.');
+                    }
+                  }}
+                  className="glass-btn-primary px-5 py-2 text-white text-xs font-semibold uppercase tracking-wider flex items-center gap-1.5 transition-all"
                 >
-                  <Download className="w-4 h-4" /> Export CSV
+                  <FileText className="w-4 h-4" /> Generate Report
                 </button>
               </div>
             </div>
 
-            <div className="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden shadow-xl">
+            <div className="glass-panel overflow-hidden shadow-2xl">
               <div className="overflow-x-auto">
                 <table className="w-full text-left border-collapse">
                   <thead>
-                    <tr className="bg-slate-950 border-b border-slate-800 text-[10px] font-bold font-mono uppercase text-slate-400">
+                    <tr className="bg-white/5 border-b border-white/5 text-[10px] font-bold text-slate-350 font-mono uppercase tracking-wider">
                       <th className="p-4">User ID</th>
                       <th className="p-4">Session ID</th>
                       <th className="p-4">Risk Score</th>
                       <th className="p-4">AI Confidence</th>
                       <th className="p-4">Action</th>
                       <th className="p-4">Timestamp</th>
+                      <th className="p-4">Report</th>
                     </tr>
                   </thead>
-                  <tbody className="divide-y divide-slate-800/50 text-xs">
+                  <tbody className="divide-y divide-white/5 text-xs text-slate-300">
                     {auditLoading ? (
                       <tr>
-                        <td colSpan={6} className="p-8 text-center text-slate-500">Loading audit records...</td>
+                        <td colSpan={7} className="p-8 text-center text-slate-400">Loading audit records...</td>
                       </tr>
                     ) : !audit?.data || audit.data.length === 0 ? (
                       <tr>
-                        <td colSpan={6} className="p-8 text-center text-slate-500">No logs found matching filters.</td>
+                        <td colSpan={7} className="p-8 text-center text-slate-400">No logs found matching filters.</td>
                       </tr>
                     ) : (
                       audit.data.map((log) => (
@@ -1017,26 +1240,39 @@ export default function SOCDashboard() {
                               handleSearchSession(log.session_id);
                             }
                           }}
-                          className="hover:bg-slate-800/40 cursor-pointer transition-colors"
+                          className="hover:bg-white/5 cursor-pointer transition-colors"
                         >
                           <td className="p-4 font-mono font-bold text-white">{log.user_id}</td>
                           <td className="p-4 font-mono text-slate-400">{log.session_id}</td>
-                          <td className="p-4 font-mono font-semibold text-slate-200">{log.risk_score}</td>
+                          <td className="p-4 font-mono font-semibold text-white">{log.risk_score}</td>
                           <td className="p-4 font-mono text-slate-400">{log.confidence_score}%</td>
                           <td className="p-4">
                             <span
-                              className={`px-2.5 py-0.5 rounded text-[10px] font-bold border uppercase ${
+                              className={`px-2.5 py-0.5 rounded-full text-[10px] font-bold border uppercase ${
                                 log.action === 'allow'
-                                  ? 'bg-emerald-500/10 text-emerald-400 border-emerald-500/20'
+                                  ? 'bg-[#00C896]/15 text-[#00C896] border-[#00C896]/30'
                                   : log.action === 'block'
-                                  ? 'bg-rose-500/10 text-rose-400 border-rose-500/20'
-                                  : 'bg-amber-500/10 text-amber-400 border-amber-500/20'
+                                  ? 'bg-[#FF5C6C]/15 text-[#FF5C6C] border-[#FF5C6C]/30'
+                                  : 'bg-[#F5A623]/15 text-[#F5A623] border-[#F5A623]/30'
                               }`}
                             >
                               {log.action}
                             </span>
                           </td>
-                          <td className="p-4 text-slate-500">{new Date(log.created_at).toLocaleString()}</td>
+                          <td className="p-4 text-slate-400 font-mono">{new Date(log.created_at).toLocaleString()}</td>
+                          <td className="p-4">
+                            <button
+                              onClick={(evt) => {
+                                evt.stopPropagation();
+                                if (log.session_id) {
+                                  handleGenerateReport(log.session_id);
+                                }
+                              }}
+                              className="glass-btn-primary px-3.5 py-1.5 text-white rounded-lg text-[10px] font-bold uppercase tracking-wider transition-all"
+                            >
+                              Generate
+                            </button>
+                          </td>
                         </tr>
                       ))
                     )}
@@ -1044,22 +1280,22 @@ export default function SOCDashboard() {
                 </table>
               </div>
 
-              <div className="p-4 border-t border-slate-855 flex justify-between items-center bg-slate-900/50">
-                <span className="text-xs text-slate-400">
+              <div className="p-4 border-t border-white/5 flex justify-between items-center bg-white/5">
+                <span className="text-xs text-slate-450 font-mono">
                   Page {auditPage} of {audit?.pages || 1}
                 </span>
                 <div className="flex gap-2">
                   <button
                     onClick={() => setAuditPage((p) => Math.max(1, p - 1))}
                     disabled={auditPage === 1}
-                    className="p-2 bg-slate-800 hover:bg-slate-700 disabled:opacity-40 rounded-lg text-white"
+                    className="p-2 bg-white/5 border border-white/5 hover:bg-white/15 disabled:opacity-40 rounded-lg text-white"
                   >
                     <ChevronLeft className="w-4 h-4" />
                   </button>
                   <button
                     onClick={() => setAuditPage((p) => Math.min(audit?.pages || 1, p + 1))}
                     disabled={auditPage === (audit?.pages || 1)}
-                    className="p-2 bg-slate-800 hover:bg-slate-700 disabled:opacity-40 rounded-lg text-white"
+                    className="p-2 bg-white/5 border border-white/5 hover:bg-white/15 disabled:opacity-40 rounded-lg text-white"
                   >
                     <ChevronRight className="w-4 h-4" />
                   </button>
@@ -1075,20 +1311,20 @@ export default function SOCDashboard() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 animate-fadeIn">
               
               {/* Risk Distribution Chart */}
-              <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl shadow-lg space-y-4">
-                <h3 className="text-sm font-bold text-white uppercase font-mono">Risk Decision Distribution</h3>
-                <div className="h-64">
+              <div className="glass-panel p-6 shadow-xl space-y-4">
+                <h3 className="text-xs font-bold text-white uppercase tracking-wider font-sans">Risk Decision Distribution</h3>
+                <div className="h-64 font-mono text-white">
                   {analyticsLoading ? (
-                    <div className="w-full h-full bg-slate-850 rounded animate-pulse"></div>
+                    <div className="w-full h-full bg-white/5 rounded-2xl animate-pulse"></div>
                   ) : (
                     <ResponsiveContainer width="100%" height="100%">
                       <BarChart data={analytics?.distribution || []}>
-                        <XAxis dataKey="range" stroke="#94a3b8" fontSize={10} />
-                        <YAxis stroke="#94a3b8" fontSize={10} />
-                        <Tooltip contentStyle={{ background: '#0f172a', border: '1px solid #1e293b', borderRadius: '8px' }} />
-                        <Bar dataKey="count" fill="#4f46e5" radius={[4, 4, 0, 0]}>
+                        <XAxis dataKey="range" stroke="#94A3B8" fontSize={10} />
+                        <YAxis stroke="#94A3B8" fontSize={10} />
+                        <Tooltip contentStyle={{ background: '#2B313B', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '12px', fontSize: '12px', color: '#fff' }} />
+                        <Bar dataKey="count" fill="#00C896" radius={[4, 4, 0, 0]}>
                           {(analytics?.distribution || []).map((entry, index) => (
-                            <Cell key={`cell-${index}`} fill={index === 0 ? '#10b981' : index === 1 ? '#f59e0b' : '#ef4444'} />
+                            <Cell key={`cell-${index}`} fill={index === 0 ? '#00C896' : index === 1 ? '#F5A623' : '#FF5C6C'} />
                           ))}
                         </Bar>
                       </BarChart>
@@ -1098,19 +1334,19 @@ export default function SOCDashboard() {
               </div>
 
               {/* Engine Confidence Trend */}
-              <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl shadow-lg space-y-4">
-                <h3 className="text-sm font-bold text-white uppercase font-mono">Risk and Confidence Timeline</h3>
-                <div className="h-64">
+              <div className="glass-panel p-6 shadow-xl space-y-4">
+                <h3 className="text-xs font-bold text-white uppercase tracking-wider font-sans">Risk and Confidence Timeline</h3>
+                <div className="h-64 font-mono text-white">
                   {analyticsLoading ? (
-                    <div className="w-full h-full bg-slate-850 rounded animate-pulse"></div>
+                    <div className="w-full h-full bg-white/5 rounded-2xl animate-pulse"></div>
                   ) : (
                     <ResponsiveContainer width="100%" height="100%">
                       <AreaChart data={analytics?.trends || []}>
-                        <XAxis dataKey="date" stroke="#94a3b8" fontSize={10} />
-                        <YAxis stroke="#94a3b8" fontSize={10} />
-                        <Tooltip contentStyle={{ background: '#0f172a', border: '1px solid #1e293b', borderRadius: '8px' }} />
-                        <Area type="monotone" dataKey="avg_confidence" stroke="#6366f1" fillOpacity={0.1} fill="#6366f1" name="Avg Confidence %" />
-                        <Area type="monotone" dataKey="avg_risk" stroke="#ef4444" fillOpacity={0.05} fill="#ef4444" name="Avg Risk %" />
+                        <XAxis dataKey="date" stroke="#94A3B8" fontSize={10} />
+                        <YAxis stroke="#94A3B8" fontSize={10} />
+                        <Tooltip contentStyle={{ background: '#2B313B', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '12px', fontSize: '12px', color: '#fff' }} />
+                        <Area type="monotone" dataKey="avg_confidence" stroke="#3DD6D0" fillOpacity={0.08} fill="#3DD6D0" name="Avg Confidence %" />
+                        <Area type="monotone" dataKey="avg_risk" stroke="#FF5C6C" fillOpacity={0.08} fill="#FF5C6C" name="Avg Risk %" />
                       </AreaChart>
                     </ResponsiveContainer>
                   )}
@@ -1120,20 +1356,20 @@ export default function SOCDashboard() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {/* Fraud and False Positive Rate Trend */}
-              <div className="bg-slate-900 border border-slate-800 p-6 rounded-xl shadow-lg space-y-4 col-span-2">
-                <h3 className="text-sm font-bold text-white uppercase font-mono">Fraud & False Positive Trends (%)</h3>
-                <div className="h-72">
+              <div className="glass-panel p-6 shadow-xl space-y-4 col-span-2">
+                <h3 className="text-xs font-bold text-white uppercase tracking-wider font-sans">Fraud & False Positive Trends (%)</h3>
+                <div className="h-72 font-mono text-white">
                   {analyticsLoading ? (
-                    <div className="w-full h-full bg-slate-850 rounded animate-pulse"></div>
+                    <div className="w-full h-full bg-white/5 rounded-2xl animate-pulse"></div>
                   ) : (
                     <ResponsiveContainer width="100%" height="100%">
                       <AreaChart data={analytics?.trends || []}>
-                        <XAxis dataKey="date" stroke="#94a3b8" fontSize={10} />
-                        <YAxis stroke="#94a3b8" fontSize={10} />
-                        <Tooltip contentStyle={{ background: '#0f172a', border: '1px solid #1e293b', borderRadius: '8px' }} />
+                        <XAxis dataKey="date" stroke="#94A3B8" fontSize={10} />
+                        <YAxis stroke="#94A3B8" fontSize={10} />
+                        <Tooltip contentStyle={{ background: '#2B313B', border: '1px solid rgba(255,255,255,0.08)', borderRadius: '12px', fontSize: '12px', color: '#fff' }} />
                         <Legend wrapperStyle={{ fontSize: '10px' }} />
-                        <Area type="monotone" dataKey="fraud_rate" stroke="#ef4444" fillOpacity={0.08} fill="#ef4444" name="Confirmed Fraud" />
-                        <Area type="monotone" dataKey="false_positive_rate" stroke="#f59e0b" fillOpacity={0.08} fill="#f59e0b" name="False Positives" />
+                        <Area type="monotone" dataKey="fraud_rate" stroke="#FF5C6C" fillOpacity={0.08} fill="#FF5C6C" name="Confirmed Fraud" />
+                        <Area type="monotone" dataKey="false_positive_rate" stroke="#F5A623" fillOpacity={0.08} fill="#F5A623" name="False Positives" />
                       </AreaChart>
                     </ResponsiveContainer>
                   )}
@@ -1143,6 +1379,215 @@ export default function SOCDashboard() {
           </div>
         )}
       </main>
+
+      {/* Global Forensic Report Modal */}
+      {showReportModal && reportData && (
+        <div className="fixed inset-0 z-50 bg-[#181A1F]/80 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto no-print">
+          <div className="bg-[#181A1F] rounded-3xl border border-white/5 shadow-2xl max-w-4xl w-full max-h-[85vh] flex flex-col overflow-hidden animate-fadeIn">
+            {/* Header controls */}
+            <div className="p-5 border-b border-white/5 flex items-center justify-between bg-white/5">
+              <div className="flex items-center gap-2 text-white">
+                <FileText className="w-5 h-5 text-[#00C896]" />
+                <span className="font-bold text-sm uppercase tracking-wider font-sans">QuantraCorrelate Audit Bureau</span>
+              </div>
+              <div className="flex gap-2">
+                <button
+                  onClick={() => handleDownloadPdf(reportData)}
+                  className="glass-btn-primary px-4 py-2 text-white text-xs font-semibold uppercase tracking-wider rounded-xl transition-all"
+                >
+                  Download Investigation PDF
+                </button>
+                <button
+                  onClick={() => window.print()}
+                  className="px-4 py-2 bg-[#00C896] hover:bg-[#059669] text-white text-xs font-semibold uppercase tracking-wider rounded-xl transition-colors"
+                >
+                  Print Investigation Report
+                </button>
+                <button
+                  onClick={() => {
+                    setShowReportModal(false);
+                    setReportData(null);
+                  }}
+                  className="glass-btn-secondary px-4 py-2 text-xs font-semibold uppercase tracking-wider rounded-xl transition-all"
+                >
+                  Close
+                </button>
+              </div>
+            </div>
+
+            {/* Print style overrides injection */}
+            <style>{`
+              @media print {
+                body * {
+                  visibility: hidden;
+                }
+                .print-report-container, .print-report-container * {
+                  visibility: visible;
+                }
+                .print-report-container {
+                  position: absolute;
+                  left: 0;
+                  top: 0;
+                  width: 100%;
+                  background: white !important;
+                  color: black !important;
+                  padding: 20mm !important;
+                }
+                .no-print {
+                  display: none !important;
+                }
+              }
+            `}</style>
+
+            {/* Scrollable Report Content View */}
+            <div className="flex-1 p-8 overflow-y-auto space-y-8 bg-white text-slate-900 print-report-container" id="printable-report-body">
+              {/* PAGE 1: COVER PAGE */}
+              <div className="min-h-[260mm] flex flex-col justify-between border-4 border-[#111827] p-8 rounded-xl bg-[#22262E] text-white">
+                <div className="space-y-6">
+                  <div className="flex items-center gap-2">
+                    <ShieldCheck className="w-8 h-8 text-[#00C896]" />
+                    <span className="text-xl font-bold tracking-wider">QuantraCorrelate SOC</span>
+                  </div>
+                  
+                  <div className="h-0.5 bg-[#00C896] my-4"></div>
+
+                  <div className="space-y-2">
+                    <span className="text-xs uppercase tracking-widest text-slate-400 font-mono">Forensic Threat Directory</span>
+                    <h1 className="text-4xl font-extrabold tracking-tight">FRAUD INVESTIGATION REPORT</h1>
+                    <p className="text-sm text-slate-300">Automated session assessment and rules enforcement data audit.</p>
+                  </div>
+                </div>
+
+                <div className="space-y-4 font-mono text-xs">
+                  <div className="grid grid-cols-2 gap-y-2 border-t border-[#374151] pt-6 text-slate-300">
+                    <div>REPORT ID:</div>
+                    <div className="font-bold text-white uppercase">RPT-{reportData.decision?.id?.slice(0, 8) || 'GEN'}</div>
+                    
+                    <div>CLASSIFICATION:</div>
+                    <div className="font-bold text-rose-500 uppercase">CLASSIFIED // STRICTLY CONFIDENTIAL</div>
+                    
+                    <div>GENERATED DATE:</div>
+                    <div className="font-bold text-white">{new Date().toLocaleDateString()}</div>
+                    
+                    <div>INVESTIGATOR:</div>
+                    <div className="font-bold text-white">Quantra Correlate Security Operations Unit</div>
+                    
+                    <div>TARGET USER:</div>
+                    <div className="font-bold text-white">{reportData.decision?.user_id || 'N/A'}</div>
+                  </div>
+                </div>
+              </div>
+
+              {/* PAGE 2: EXECUTIVE SUMMARY & PROFILE */}
+              <div className="space-y-6 pt-12 border-t border-slate-200">
+                <div className="flex justify-between items-baseline border-b border-slate-900 pb-2">
+                  <h2 className="text-lg font-bold text-[#00C896] uppercase tracking-wider">1. Executive Summary & Assessment</h2>
+                  <span className="text-[10px] font-mono text-slate-400">Section 01</span>
+                </div>
+
+                <div className="grid grid-cols-2 gap-4 text-xs">
+                  <div className="p-4 bg-slate-50 border border-slate-200 rounded-xl space-y-2">
+                    <span className="font-bold text-[#111827]">DECISION CRITERIA</span>
+                    <div className="space-y-1">
+                      <p><span className="text-slate-500">Risk Score:</span> <span className="font-mono font-bold text-[#DC2626]">{reportData.decision?.risk_score} / 100</span></p>
+                      <p><span className="text-slate-500">AI Confidence:</span> <span className="font-mono">{reportData.decision?.confidence_score}%</span></p>
+                      <p><span className="text-slate-500">Enforcement Action:</span> <span className="font-bold uppercase text-[#DC2626]">{reportData.decision?.action}</span></p>
+                    </div>
+                  </div>
+
+                  <div className="p-4 bg-slate-50 border border-slate-200 rounded-xl space-y-2">
+                    <span className="font-bold text-[#111827]">CUSTOMER RECORD</span>
+                    <div className="space-y-1">
+                      <p><span className="text-slate-500">Holder Name:</span> <span className="font-semibold">{reportData.user?.full_name}</span></p>
+                      <p><span className="text-slate-500">Email Contact:</span> <span>{reportData.user?.email}</span></p>
+                      <p><span className="text-slate-500">Ledger Balance:</span> <span className="font-mono text-emerald-700">${reportData.user?.account_balance?.toLocaleString()}</span></p>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="space-y-2 text-xs">
+                  <span className="font-bold text-[#111827] uppercase">Device & Network Location Signature</span>
+                  <div className="grid grid-cols-3 gap-2 p-3 border border-slate-200 rounded-lg text-[11px]">
+                    <p><span className="text-slate-500">Device Signature:</span> <br/><span className="font-mono font-bold">{reportData.telemetry?.device_id}</span></p>
+                    <p><span className="text-slate-500">Access IP:</span> <br/><span className="font-mono font-bold">{reportData.telemetry?.ip_address}</span></p>
+                    <p><span className="text-slate-500">Location Name:</span> <br/><span className="font-bold">{reportData.telemetry?.location}</span></p>
+                  </div>
+                </div>
+              </div>
+
+              {/* PAGE 3: TRANSACTION AUDIT & AI LOGS */}
+              <div className="space-y-6 pt-12 border-t border-slate-200">
+                <div className="flex justify-between items-baseline border-b border-slate-900 pb-2">
+                  <h2 className="text-lg font-bold text-[#00C896] uppercase tracking-wider">2. Transaction Details & AI Analysis</h2>
+                  <span className="text-[10px] font-mono text-slate-400">Section 02</span>
+                </div>
+
+                <div className="overflow-hidden border border-slate-200 rounded-xl">
+                  <table className="w-full text-left text-xs border-collapse">
+                    <thead>
+                      <tr className="bg-slate-50 border-b border-slate-200 font-mono font-semibold uppercase text-slate-500 text-[10px]">
+                        <th className="p-3">Beneficiary</th>
+                        <th className="p-3">Amount Requested</th>
+                        <th className="p-3">Status</th>
+                        <th className="p-3">Is New Bene</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr className="border-b border-slate-100">
+                        <td className="p-3 font-mono">{reportData.transaction?.beneficiary_id || 'N/A'}</td>
+                        <td className="p-3 font-mono font-semibold text-rose-600">${reportData.transaction?.amount?.toLocaleString()}</td>
+                        <td className="p-3 uppercase font-bold text-[#DC2626]">{reportData.decision?.action}</td>
+                        <td className="p-3">{reportData.transaction?.is_new_beneficiary ? 'YES' : 'NO'}</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <div className="space-y-2">
+                  <span className="text-xs font-bold text-[#111827] uppercase">AI Forensics Reasoning Transcript</span>
+                  <div className="p-4 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-700 leading-relaxed">
+                    {reportData.decision?.reasoning}
+                  </div>
+                </div>
+              </div>
+
+              {/* PAGE 4: COMPLIANCE STANDARDS & SIGN-OFF */}
+              <div className="space-y-6 pt-12 border-t border-slate-200">
+                <div className="flex justify-between items-baseline border-b border-slate-900 pb-2">
+                  <h2 className="text-lg font-bold text-[#00C896] uppercase tracking-wider">3. Compliance Standards & Authorizations</h2>
+                  <span className="text-[10px] font-mono text-slate-400">Section 03</span>
+                </div>
+
+                <div className="p-4 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-700 space-y-2.5">
+                  <p className="font-bold text-[#111827]">Compliance & Certification Audit Verification:</p>
+                  <p>- **PCI DSS v4.0 Requirement 10**: Log storage and network tracing trails successfully saved.</p>
+                  <p>- **ISO 27001 Annex A.12**: Operation security and event response standards adhered to.</p>
+                  <p>- **SOC 2 Trust Principles**: Confidentiality, integrity, and operational audit trails enforced.</p>
+                </div>
+
+                <div className="grid grid-cols-2 gap-8 pt-8 text-xs">
+                  <div className="space-y-4">
+                    <div className="h-0.2 bg-slate-900"></div>
+                    <p className="font-bold uppercase">Lead SOC Forensic Investigator</p>
+                    <p className="text-slate-400 italic">Signature Authority</p>
+                  </div>
+                  <div className="space-y-4">
+                    <div className="h-0.2 bg-slate-900"></div>
+                    <p className="font-bold uppercase">Chief Compliance Officer</p>
+                    <p className="text-slate-400 italic">Signature Authority</p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Page footer disclaimer */}
+              <div className="border-t border-slate-200 pt-6 text-[10px] text-slate-400 text-center leading-relaxed">
+                This report was automatically compiled by the Quantra Correlate Fraud Intelligence Platform. 
+                This document is strictly confidential and prepared solely for authorized regulatory and compliance audit panels.
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
